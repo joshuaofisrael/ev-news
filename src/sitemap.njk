@@ -7,7 +7,8 @@ sitemapIgnore: true
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {% for item in collections.all %}
 {% set released = true if item.data.status != "HOLD_REVIEW" else (item.page.inputPath | holdApproved) %}
-{% if item.url and released and item.data.draft != true and item.data.sitemapIgnore != true and item.data.thin != true %}
+{% set robotsDirective = item.data.robots or "" %}
+{% if item.url and released and item.data.draft != true and item.data.sitemapIgnore != true and item.data.thin != true and item.data.noindex != true and ("noindex" not in robotsDirective) %}
   <url>
     <loc>{{ item.url | absoluteUrl }}</loc>
     {% set stamp = (item.data.updatedAt or item.data.date) | isoDate %}
