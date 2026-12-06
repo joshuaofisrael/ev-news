@@ -1,7 +1,7 @@
 ---
 title: Tesla's first Texas Megacharger is open, but its Semi network is at 7 sites with six weeks to hit 37
 date: '2026-11-19T17:20:00.000Z'
-updatedAt: '2026-11-19T17:20:00.000Z'
+updatedAt: 2026-12-06
 category: Charging
 summary: Tesla has opened an eight-stall Semi Megacharger in Mesquite, near Dallas. Electrek counts seven public sites and 44 stalls, far short of the roughly 37 sites Tesla planned for 2026.
 description: Tesla has opened an eight-stall Semi Megacharger in Mesquite, near Dallas. Electrek counts seven public sites and 44 stalls, far short of the roughly 37 sites Tesla planned for 2026.
@@ -64,3 +64,12 @@ Tesla began volume production of the Semi in September, and the first 50 trucks 
 ## Our read
 
 Analysis: one site every two weeks is real progress, but it is a fraction of the plan. Watch the other Texas sites marked "coming soon", because Texas freight routes are where a public truck network has to prove itself.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+An open site is not a finished network. This story says Tesla has opened an eight stall Semi Megacharger in Mesquite, near Dallas, and that Electrek counts seven public sites and 44 stalls. The same story says that is far short of the roughly 37 sites Tesla planned for 2026. The 37 figure is a plan Electrek attributes to Tesla, not a count of sites the desk visited.
+
+## Context from the desk
+
+The desk has a separate story on the first 50 Tesla Semi trucks tied to a Chicago order. Trucks handed over and chargers switched on are different milestones. Seven sites do not become 37 by adding that truck order. See [the Chicago Semi story](/articles/2026-11-12-tesla-semi-first-50-trucks-chicago/). The stall math in this story is the one to use: eight stalls at Mesquite, and 44 stalls across the seven sites Electrek counted.

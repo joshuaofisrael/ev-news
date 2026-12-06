@@ -1,7 +1,7 @@
 ---
 title: Aptera's first customer solar EV is finished, and it is going to the man who invested the most
 date: '2026-11-19T17:20:00.000Z'
-updatedAt: '2026-11-19T17:20:00.000Z'
+updatedAt: 2026-12-06
 category: Industry/Business
 summary: Aptera has completed its first solar electric vehicle for a customer, a matte black car for its biggest community investor. It has $9.2 million in cash against the roughly $25 million it says it needs for series production.
 description: Aptera has completed its first solar electric vehicle for a customer, a matte black car for its biggest community investor. It has $9.2 million in cash against the roughly $25 million it says it needs for series production.
@@ -67,3 +67,12 @@ In August, TÜV Rheinland measured 4.23 to 4.75 kWh a day going into the battery
 ## Our read
 
 Analysis: one car for the biggest investor is a milestone, not a production line. The test is the first 40 cars and whether they reach ordinary reservation holders, and that depends on raising most of the $25 million first.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+One finished car for a customer is not the start of series production. The story says the first customer solar electric vehicle is complete and is going to the largest community investor. It also says the company has 9.2 million dollars in cash against the roughly 25 million dollars it says it needs for series production. The production cost is the company's estimate. The desk is not judging whether the gap closes.
+
+## Context from the desk
+
+Solar panels on a car and a factory that can repeat the car are different subjects. This story is about the first customer vehicle and the cash the company reported. It does not set a yearly build rate, because that rate is not settled in the sources used here. How a single finished vehicle differs from a reservation book or a registration total is in [how to read an EV sales figure](/guides/how-to-read-an-ev-sales-figure/).

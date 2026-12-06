@@ -1,7 +1,7 @@
 ---
 title: The Cybertruck is now America’s fastest-selling used pickup, and it beats the average truck by nearly four weeks
 date: '2026-11-22T14:10:00.000Z'
-updatedAt: '2026-11-22T14:10:00.000Z'
+updatedAt: 2026-12-06
 category: Cars
 summary: An iSeeCars study of 1.1 million used-car sales in October 2026 found the Tesla Cybertruck sold in an average of 39.1 days, against 65.5 days for all used trucks. Electric pickups took three of the top four spots, but the Chevrolet Silverado EV came last.
 description: An iSeeCars study of 1.1 million used-car sales in October 2026 found the Tesla Cybertruck sold in an average of 39.1 days, against 65.5 days for all used trucks. Electric pickups took three of the top four spots, but the Chevrolet Silverado EV came last.
@@ -68,3 +68,12 @@ Three Teslas made that overall top 25: the Cybertruck in 16th, the Model 3 in 18
 ## What it means if you are buying or selling
 
 Days on market measures how quickly cars sell, not what they sell for. A fast sale can mean strong demand, or prices that have already fallen enough to attract buyers. If you are selling a used Cybertruck, the data suggests you will not wait long. If you are shopping for one, expect competition for good examples.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+Days on the market are not a price and not a verdict on the truck. The iSeeCars study, as reported above, puts the Cybertruck at 39.1 days against 65.5 days for used trucks overall, a gap of 26.4 days. The Silverado EV is last of 24 trucks in that study, at 107.5 days. Electric power shows up at both ends of the same table. The desk does not treat "electric" as one used market.
+
+## Context from the desk
+
+The same study puts used electric vehicles at 45.6 days, hybrids at 54.5, gasoline vehicles at 61.0, and the overall average at 59.5. Three Teslas appear in the overall top 25, with the Model 3 at 39.5 days and the Model Y at 39.8. Those figures are already in this story. They describe October 2026 sales of one to five year old vehicles. They do not say what any truck sold for. How a days on market rank differs from a registration or a delivery is in [how to read an EV sales figure](/guides/how-to-read-an-ev-sales-figure/).

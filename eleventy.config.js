@@ -9,6 +9,7 @@ import { insertFollowOn, selectFollowOn } from "./lib/follow-on.js";
 import { heroThumbReady, heroThumbSrc } from "./lib/thumbnails.js";
 import { metaDescription } from "./lib/meta-description.js";
 import { presentDashboard, validateDashboard } from "./lib/dashboard.js";
+import { getTagIndex, MIN_TAG_STORIES } from "./lib/tag-index.js";
 import { formatValidationErrors, validatePostsDir } from "./lib/validate-posts.js";
 import { formatHoldReport, isHoldReview, isReleasedFile, reviewDirectory } from "./lib/legal-hold.js";
 import dashboard from "./src/_data/dashboard.js";
@@ -158,15 +159,11 @@ export default function (eleventyConfig) {
       .filter((post) => !withheldPost(post))
       .sort(byNewestPublish),
   );
-  eleventyConfig.addCollection("publicTagList", (api) => {
-    const tags = new Set();
-    for (const post of api.getFilteredByGlob("src/content/posts/**/*.md")) {
-      if (post.data.draft === true || scheduledLater(post) || withheldPost(post)) continue;
-      for (const tag of post.data.tags || []) {
-        if (typeof tag === "string" && tag.trim() && tag !== "post") tags.add(tag.trim());
-      }
-    }
-    return [...tags].sort((a, b) => a.localeCompare(b, "en"));
+  eleventyConfig.addCollection("publicTagList", () => {
+    const index = getTagIndex();
+    return Object.keys(index)
+      .filter((tag) => index[tag].stories.length >= MIN_TAG_STORIES)
+      .sort((a, b) => a.localeCompare(b, "en"));
   });
 
   eleventyConfig.addTransform("prefix-root-urls", (content, outputPath) => {

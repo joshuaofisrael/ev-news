@@ -1,7 +1,7 @@
 ---
 title: Battery maker Our Next Energy agrees to go public through a SPAC deal valuing it at about $1 billion
 date: '2026-11-17T14:10:00.000Z'
-updatedAt: '2026-11-17T14:10:00.000Z'
+updatedAt: 2026-12-06
 category: Industry/Business
 summary: The Michigan LFP cell maker would list on Nasdaq as ONEE after combining with Wen Acquisition Corp. The deal includes up to $400 million in gross proceeds and is expected to close in the first half of 2027.
 description: The Michigan LFP cell maker would list on Nasdaq as ONEE after combining with Wen Acquisition Corp. The deal includes up to $400 million in gross proceeds and is expected to close in the first half of 2027.
@@ -51,3 +51,12 @@ Founder and chief executive Mujeeb Ijaz said LFP has grown from roughly 20% to 6
 ## What happens next
 
 Both boards have approved the deal, which is expected to close in the first half of 2027, subject to shareholder votes and the SEC declaring Wen's registration statement effective. For EV buyers the link is indirect: ONE's current business is stationary and heavy-duty batteries rather than passenger cars, but more US LFP cell capacity matters for the whole battery supply chain. SPAC deals also often see high redemptions, so the final cash raised could be well below the headline figure.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+A signed combination is not a completed listing. The story says Our Next Energy would list on Nasdaq as ONEE after combining with Wen Acquisition Corp, at a value of about 1 billion dollars, with up to 400 million dollars in gross proceeds, and a close expected in the first half of 2027. "Up to" is part of the figure. The desk does not treat the high end as cash already received.
+
+## Context from the desk
+
+Lithium iron phosphate is also the chemistry in Ford's Marshall story, where cells licensed from CATL are shipping to Fathom prototypes. See [Ford's cells](/articles/2026-11-19-ford-lfp-cells-marshall-michigan-shipping-fathom-prototypes/). Our Next Energy is a different company, and this story is about a SPAC, not about Ford's plant. Similar chemistry is not shared ownership. The 1 billion dollar figure does not move onto the Ford plant, and Ford's 40 cells a minute line does not move onto this deal.

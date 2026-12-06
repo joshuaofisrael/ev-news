@@ -1,7 +1,7 @@
 ---
 title: BYD sets 24 November launch for the third-generation Tang electric SUV, with up to 850 km of CLTC range
 date: '2026-11-16T14:00:00.000Z'
-updatedAt: '2026-11-16T14:00:00.000Z'
+updatedAt: 2026-12-06
 category: Cars
 summary: Pre-sales opened on 13 November from 225,000 yuan ($33,510). The five-seat SUV uses BYD's second-generation Blade Battery and flash charging, and joins the seven-seat Da Tang as a twin flagship.
 description: Pre-sales opened on 13 November from 225,000 yuan ($33,510). The five-seat SUV uses BYD's second-generation Blade Battery and flash charging, and joins the seven-seat Da Tang as a twin flagship.
@@ -57,3 +57,12 @@ The five-seat Tang sits alongside the seven-seat Da Tang launched in June as a p
 ## Our read
 
 Analysis: the price undercuts many rival large electric SUVs in China, and five-minute charging claims are now a central selling point for BYD. The launch-day configuration list will show how much of that hardware is standard on the cheapest version.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+The launch date, the range, and the price are pre sale information. BYD set 24 November for the third generation Tang electric SUV. Pre sales opened on 13 November from 225,000 yuan, which the story gives as 33,510 dollars using the source's conversion. The range figure is up to 850 kilometres on the CLTC cycle. CLTC is a Chinese laboratory test. This desk does not rewrite it as an EPA range, because the sources did not publish that conversion.
+
+## Context from the desk
+
+The five seat Tang EV and the seven seat Da Tang are described as twin flagships, not as the same vehicle. Flash charging and the second generation Blade Battery are BYD's descriptions of the hardware. A laboratory range and a charging claim still need the test conditions in the source. The story links those claims to the launch material rather than treating them as a road test by this desk.

@@ -9,6 +9,9 @@ kind: topic
 permalink: "/topics/{{ desk.slug }}/"
 layout: layouts/section.njk
 ---
+<div class="prose desk-essay">
+  {{ deskEssays[desk.slug].topic | safe }}
+</div>
 {% set stories = collections.posts | whereCategory(desk.name) %}
 {% set emptyNote = "No story has been published in " ~ desk.name ~ " yet." %}
 {% include "partials/story-list.njk" %}

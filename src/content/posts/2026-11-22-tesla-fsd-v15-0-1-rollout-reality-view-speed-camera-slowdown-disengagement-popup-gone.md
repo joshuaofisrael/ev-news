@@ -1,7 +1,7 @@
 ---
 title: Tesla FSD v15 is landing in cars now, and early owners say the “why did you disengage” popup is gone for good
 date: '2026-11-22T14:00:00.000Z'
-updatedAt: '2026-11-22T14:00:00.000Z'
+updatedAt: 2026-12-06
 category: Cars
 summary: Tesla has started rolling out FSD (Supervised) v15.0.1 in software update 2026.38.6.11, starting with HW4 Model Y cars. It adds Tesla Reality View, Speed Camera Slowdown and Bike Rack Mode, and removes the disengagement feedback menu.
 description: Tesla has started rolling out FSD (Supervised) v15.0.1 in software update 2026.38.6.11, starting with HW4 Model Y cars. It adds Tesla Reality View, Speed Camera Slowdown and Bike Rack Mode, and removes the disengagement feedback menu.
@@ -77,3 +77,12 @@ Owners also get a map mode that hides the FSD visualisation, and a Calm Mode, ca
 ## The fine print
 
 This is still FSD (Supervised). The driver must pay attention and be ready to take over at all times. Elon Musk had said v15 would get a wide release in December, so expect more cars and models to join over the coming weeks.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+This story is a software rollout, not a claim that the car drives itself. The version, the update code, the limit to HW4 Model Y cars, and the named features come from the sources already listed. The line about the disengagement menu is what early owners reported. That is not the same document as a Tesla release note. The desk has not seen a note from Tesla that defines "wide" as a count of cars.
+
+## Context from the desk
+
+A day earlier, the desk reported Elon Musk's post that FSD V15 would go to wide release in December, with no feature list. This story is the first account here of a numbered build, v15.0.1 in update 2026.38.6.11, reaching cars. Italy's approval, covered in a separate story, is about where the supervised system may be used. It is not this build. A schedule post, a build number on some cars, and a country approval are three facts. The [wide release post](/articles/2026-11-21-musk-tesla-fsd-v15-wide-release-december-something-special/) and the [Italy approval](/articles/2026-11-21-tesla-fsd-supervised-approved-italy-12th-european-country-assisted-driving/) stay separate from this page.

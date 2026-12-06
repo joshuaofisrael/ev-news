@@ -1,7 +1,7 @@
 ---
 title: Tesla’s steering-wheel-free Cybercab just reached its second city, and the Dallas cars come with Starlink
 date: '2026-11-20T13:45:00.000Z'
-updatedAt: '2026-11-20T13:45:00.000Z'
+updatedAt: 2026-12-06
 category: Cars
 summary: Tesla has started public Cybercab rides in Dallas, the first city after Austin to get the two-seat robotaxi with no steering wheel or pedals. Other Tesla robotaxi cities still use the Model Y.
 description: Tesla has started public Cybercab rides in Dallas, the first city after Austin to get the two-seat robotaxi with no steering wheel or pedals. Other Tesla robotaxi cities still use the Model Y.
@@ -62,3 +62,12 @@ The Cybercab is the vehicle Tesla's robotaxi plans depend on. Elon Musk has talk
 Tesla has also offered the Cybercab to private buyers, tied to a $299-a-month autonomy subscription, as covered in our [Cybercab orders story](/articles/2026-11-15-tesla-cybercab-personal-orders-29990-299-subscription/). How a car without manual controls meets federal safety standards is still unclear.
 
 Tesla has not said how many Cybercabs are running in Dallas or how large the service area is.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+Dallas is the second city for the Cybercab, after Austin, in this story. The cars are described as two seat robotaxis with no steering wheel or pedals, and the Dallas cars come with Starlink. Other Tesla robotaxi cities still use the Model Y. A second city is a start. It is not a national fleet, and the story does not supply a ride count.
+
+## Context from the desk
+
+A separate story covers invitation orders for a personal Cybercab at 29,990 dollars plus a required 299 dollars a month, with an estimated December delivery in Austin and operation limited to robotaxi service areas. Public rides in Dallas and a personal order page are different offers. The prices stay on [the order story](/articles/2026-11-15-tesla-cybercab-personal-orders-29990-299-subscription/). The city list stays on this page. A Model Y in another city is a third setup, which this story already distinguishes.

@@ -5,7 +5,8 @@ summary: Send a message to EV News Desk. No street address is published.
 permalink: /contact/
 formAction: "https://formsubmit.co"
 ---
-<p>Send a message to {{ site.name }}. We do not publish a street address.</p>
+<p>Send a message to {{ site.name }}. We do not publish a street address. The form is the working contact path. Your note is emailed to the desk so we can reply. The inbox address is not printed on this page.</p>
+<p>Spam is filtered without a street address and without an account. A hidden field must stay empty. When scripts run, the form also asks you to wait a few seconds before sending. If scripts are blocked, the form still submits. Read how messages are handled in the <a href="{{ '/privacy/' | url }}">privacy policy</a>.</p>
 <form id="contact-form" class="contact-form" action="{{ site.contactFormEndpoint }}" method="post" accept-charset="UTF-8">
   <input type="hidden" name="_subject" value="EV News Desk message">
   <input type="hidden" name="_captcha" value="false">
