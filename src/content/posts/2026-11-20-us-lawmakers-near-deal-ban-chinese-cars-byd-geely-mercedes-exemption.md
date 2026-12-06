@@ -1,7 +1,7 @@
 ---
 title: Congress is reportedly days from a deal to ban Chinese cars, with a carve-out for Mercedes
 date: '2026-11-20T14:15:00.000Z'
-updatedAt: '2026-11-20T14:15:00.000Z'
+updatedAt: 2026-12-06
 category: Policy
 summary: US lawmakers are close to a deal on legislation that would ban Chinese cars, shutting out brands such as BYD and Geely, Bloomberg reports. Negotiators are adjusting the bill so Mercedes-Benz, nearly 20% owned by Chinese investors, is not caught.
 description: US lawmakers are close to a deal on legislation that would ban Chinese cars, shutting out brands such as BYD and Geely, Bloomberg reports. Negotiators are adjusting the bill so Mercedes-Benz, nearly 20% owned by Chinese investors, is not caught.
@@ -56,3 +56,12 @@ Bloomberg says Republican Senator Bernie Moreno briefed carmakers on Wednesday a
 ## Why it matters
 
 The US would be going the opposite way from Europe, where Chinese brands have grown fast, as we covered in our [story on Chinese brands overtaking Japanese ones in Europe](/articles/2026-10-27-chinese-brands-overtake-japanese-europe/). Details are still being worked out, and the bill has to pass before the new Congress starts in January.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+This is a negotiation story. Bloomberg reports that lawmakers are close to a deal that would ban Chinese cars, with brands such as BYD and Geely named, and that negotiators are adjusting the text so Mercedes Benz is not caught. The story gives nearly 20 percent Chinese ownership as the reason for that carve out. A deal that is close is not a statute. The desk does not describe the ban as law.
+
+## Context from the desk
+
+Another policy story on this desk, about a House bill that would raise an electric vehicle tax credit, says in the headline that the bill is not law. The same rule applies here. See [the Vehicle Choice Act story](/articles/2026-10-28-vehicle-choice-act-ev-credit/). Committee text, exemptions, and comments from offices are what the sources support. They are not a start date, and they are not a list of models already blocked at the border.

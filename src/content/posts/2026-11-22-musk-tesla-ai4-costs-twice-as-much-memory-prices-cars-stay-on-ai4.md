@@ -1,7 +1,7 @@
 ---
 title: Musk says the computer in every new Tesla now costs twice as much, and cars are not getting the next chip
 date: '2026-11-22T14:05:00.000Z'
-updatedAt: '2026-11-22T14:05:00.000Z'
+updatedAt: 2026-12-06
 category: Cars
 summary: Elon Musk says Tesla's AI4 self-driving computer now costs twice as much because of higher memory and storage prices. In a separate reply, he said the next-generation AI5 chip is going to Optimus and that cars will remain on AI4.
 description: Elon Musk says Tesla's AI4 self-driving computer now costs twice as much because of higher memory and storage prices. In a separate reply, he said the next-generation AI5 chip is going to Optimus and that cars will remain on AI4.
@@ -68,3 +68,12 @@ His claim that AI4 is "enough to solve superhuman driving" is a goal, not a resu
 ## What it means for buyers
 
 If you are waiting for an "AI5 Tesla" before buying, Musk's answer is that there is no such car planned for now. Cars sold today ship with AI4, the same hardware getting v15 first.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+The cost line and the chip line are two posts, and this story keeps them apart. Musk said the AI4 computer now costs twice as much because of memory and storage prices. He did not give a dollar figure, and the story does not invent one. In another reply he said the next chip is going to Optimus and that cars remain on AI4. Nothing here is a change to the price a buyer pays for a car.
+
+## Context from the desk
+
+Full Self Driving stories on this desk, including the [v15.0.1 rollout](/articles/2026-11-22-tesla-fsd-v15-0-1-rollout-reality-view-speed-camera-slowdown-disengagement-popup-gone/) and the [Italy approval](/articles/2026-11-21-tesla-fsd-supervised-approved-italy-12th-european-country-assisted-driving/), are about software. This story is about the computer in the car. A higher parts cost for AI4 does not, on these sources, mean a new chip in new cars. The sources say the opposite. Cars stay on AI4. A guide to how the desk separates these claim types is [supervised driving and robotaxi claims](/guides/supervised-driving-and-robotaxi-claims/).

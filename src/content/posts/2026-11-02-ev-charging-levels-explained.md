@@ -3,7 +3,7 @@ title: "EV charging levels explained: Level 1, Level 2 and DC fast charging"
 seoTitle: "EV charging levels explained: Level 1 vs Level 2 vs DC fast"
 date: 2026-11-02
 publishAt: 2026-11-02T11:00:00Z
-updatedAt: 2026-11-02
+updatedAt: 2026-12-06
 category: Charging
 summary: "Electric cars in the U.S. charge at three broad levels. Level 1 uses a household outlet, Level 2 uses 240 V or 208 V service and suits overnight charging, and DC fast charging bypasses the car's onboard charger for road trips. Here is what each one delivers, using federal Alternative Fuels Data Center figures."
 description: "Level 1, Level 2 and DC fast charging compared: voltage, power, range added per hour and where each one fits."
@@ -65,3 +65,14 @@ Level 1 and Level 2 in the U.S. mostly use the J1772 connector. DC fast charging
 ## Which one do you need?
 
 For most drivers with off street parking, Level 2 at home covers daily use, and DC fast charging fills in on long trips. Level 1 suits low mileage drivers or plug in hybrids. Renters and apartment dwellers depend more on workplace and public Level 2 charging, which is where planning by employers, landlords and local utilities matters most, according to the AFDC's [infrastructure guidance](https://afdc.energy.gov/fuels/electricity-infrastructure-development).
+## How to use these figures
+
+The ranges above are federal examples, not a measurement of a car parked outside. A kilowatt is a rate. A kilowatt hour is an amount. The "about 25 miles" Level 2 example is an illustration through an assumed efficiency. It is not a winter trip, and it is not your tariff. Level 1 and Level 2 still pass through the car's onboard charger, which is why an 11 kilowatt car does not speed up on a 19.2 kilowatt wall unit. DC fast charging moves that conversion into the station, then the battery's state of charge pulls the rate back down. The desk does not fill in a curve the Alternative Fuels Data Center page did not print.
+
+A plug name is not a level, and a payment feature is not a speed. J1772, CCS, CHAdeMO, and NACS describe connectors. Plug and charge describes who gets billed. A later story on GM Energy Pass puts GM's own test at about 45 seconds to energy flow at Electrify America, on native CCS ports now and native NACS ports in early 2027. That stopwatch result stays on [the GM story](/articles/2026-11-18-gm-energy-pass-electrify-america-plug-and-charge/). It is not a new definition of these three levels.
+
+Home electricity and a public session are different bills. The desk's separate account of home cost is [what it costs to charge at home](/articles/2026-10-26-ev-charging-cost/). A longer reading of how not to mix rate, energy, plug, and payment is [how to read an EV charging claim](/guides/how-to-read-an-ev-charging-claim/).
+
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account. The kilowatt ranges, the example miles, and the 2023 share of public ports are the Alternative Fuels Data Center figures already cited. The desk has not road tested a station for this explainer.

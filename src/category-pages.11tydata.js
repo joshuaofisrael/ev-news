@@ -10,7 +10,7 @@ export default {
       return data.desk?.description || "";
     },
     updatedAt() {
-      return "2026-10-27";
+      return "2026-12-06";
     },
   },
 };

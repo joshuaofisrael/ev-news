@@ -1,7 +1,7 @@
 ---
 title: 'Musk just put a date on Tesla FSD V15: wide release next month, and he says "it will be something special"'
 date: '2026-11-21T14:00:00.000Z'
-updatedAt: '2026-11-21T14:00:00.000Z'
+updatedAt: 2026-12-06
 category: Cars
 summary: Elon Musk says Tesla's Full Self-Driving V15 will go to wide release in December. He gave no feature list or rollout details, and the software remains a supervised driver-assistance system.
 description: Elon Musk says Tesla's Full Self-Driving V15 will go to wide release in December. He gave no feature list or rollout details, and the software remains a supervised driver-assistance system.
@@ -56,3 +56,12 @@ He did not say which cars, countries or hardware versions get V15 first, what "w
 Whatever V15 brings, FSD in customer cars is still a supervised system: the driver has to watch the road and be ready to take over. That matters as Tesla pushes FSD into new markets in Europe and Asia, where regulators approve it country by country. Our earlier story on [how many Tesla buyers pay for FSD](/articles/2026-10-23-tesla-fsd-supervised-attach-rate/) shows why each new version matters to the company's revenue.
 
 The thing to watch is whether V15 reaches customer cars before the end of December, and what Tesla says it can do.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+The sentence that carries this story is a post, not a specification. Musk said FSD V15 goes to wide release next month and that it will be something special. He did not name cars, countries, hardware, or features. Until Tesla publishes release notes, the post is a schedule claim.
+
+## Context from the desk
+
+The following day's story records a narrower fact. FSD Supervised v15.0.1, in software update 2026.38.6.11, had started to reach cars, beginning with HW4 Model Y vehicles, with Reality View, Speed Camera Slowdown, and Bike Rack Mode named, and owners reporting that the disengagement menu was gone. That story does not say the wide release is finished. It says a numbered build has started to land. Read [the rollout](/articles/2026-11-22-tesla-fsd-v15-0-1-rollout-reality-view-speed-camera-slowdown-disengagement-popup-gone/).

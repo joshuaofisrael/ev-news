@@ -5,6 +5,10 @@ seoTitle: Published EV story archive
 summary: Every published EV News Desk story, newest first, across cars, batteries, charging, policy, and industry.
 permalink: /archive/
 ---
+<div class="prose">
+  <p>This archive is every published EV News Desk story, newest first. It is not a ranking and not a live wire. A story appears after it leaves draft status and passes the source check. Drafts, items held for review, and stories whose publication time has not arrived are left off.</p>
+  <p>The date on each card is the publication date. The summary is the desk's summary. Figures and the public pages behind them are on the article, in the sources list. Use the <a href="{{ '/topics/' | url }}">topic hubs</a> when you want one beat, and this page when you want the whole file. The <a href="{{ '/editorial-policy/' | url }}">editorial policy</a> says how a story earns a place here.</p>
+</div>
 {% set stories = collections.publishedPosts %}
 {% set emptyNote = "No story has been published yet." %}
 {% include "partials/story-list.njk" %}

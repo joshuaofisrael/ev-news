@@ -1,7 +1,7 @@
 ---
 title: Zoox’s pod-shaped robotaxi is now driving around Los Angeles, but you can’t ride it yet
 date: '2026-11-20T14:00:00.000Z'
-updatedAt: '2026-11-20T14:00:00.000Z'
+updatedAt: 2026-12-06
 category: Cars
 summary: Zoox has started robotaxi operations in Los Angeles, beginning in Santa Monica with rides limited to employees, their families and friends. The Amazon-owned company plans to open a public waitlist next year.
 description: Zoox has started robotaxi operations in Los Angeles, beginning in Santa Monica with rides limited to employees, their families and friends. The Amazon-owned company plans to open a public waitlist next year.
@@ -58,3 +58,12 @@ Los Angeles is the latest market for the Amazon-owned company this year. Zoox sa
 ## Why it matters
 
 LA is already one of the busiest robotaxi markets in the US. Zoox enters it with a purpose-built design, which may help it stand out but means it cannot scale by converting cars off a production line. The company has not said how many vehicles are in LA or when paid public rides will start.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+Driving in Los Angeles and opening the service to the public are not the same claim. This story says operations began in Santa Monica and that rides are limited to employees, their families, and friends. A public waitlist is described as a plan for next year, not as a current service. The sources used here do not give a fare, a fleet size, or a rider count, so the story does not add them.
+
+## Context from the desk
+
+The desk has a separate story on Zoox employee rides in Atlanta, with that city's own waitlist language and an early rider programme planned for 2027. Employee access in one city does not describe the other city. See [Atlanta](/articles/2026-11-14-zoox-robotaxi-atlanta-employee-rides/). Both stories are about who may ride now. That limit is what keeps a robotaxi item from reading like a public launch. The claim types are mapped in [supervised driving and robotaxi claims](/guides/supervised-driving-and-robotaxi-claims/).

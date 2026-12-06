@@ -1,7 +1,7 @@
 ---
 title: BYD took two wheels off a Denza B5, then towed a 180-tonne Boeing 747 on electric power alone
 date: '2026-11-19T17:00:00.000Z'
-updatedAt: '2026-11-19T17:00:00.000Z'
+updatedAt: 2026-12-06
 category: Cars
 summary: The plug-in hybrid SUV pulled a retired 747-400 at Dunsfold Aerodrome on four, three and finally two wheels, with up to 4,500kg of ballast inside. Denza says it is the first production car to tow a 747 on electric power alone.
 description: The plug-in hybrid SUV pulled a retired 747-400 at Dunsfold Aerodrome on four, three and finally two wheels, with up to 4,500kg of ballast inside. Denza says it is the first production car to tow a 747 on electric power alone.
@@ -64,3 +64,12 @@ As [Auto Trader NZ points out](https://autotrader.co.nz/news/watch-denza-b5-towa
 ## Our read
 
 Analysis: the two-wheel run is a clever way to show off the B5's separate front and rear motors, which can send all their torque to whatever wheels remain. It says more about traction control and torque than about everyday towing.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+The demonstration is sourced to Denza's account of runs at Dunsfold. A retired 747-400 of about 180 tonnes was towed on four wheels, then three, then two. Denza says it is the first production car to tow a 747 on electric power alone. That "first" is the company's claim. The two wheel run shows torque and traction control more than it shows everyday towing, which the story already notes.
+
+## Context from the desk
+
+The B5 in this story is a plug in hybrid. Electric power in the demonstration is not the same phrase as a battery electric car. The desk does not convert a tow test into a range, a price, or a safety rating. None of those figures are the subject of the sources for this item. A company demonstration and a laboratory range test are different documents, and this page only has the demonstration.

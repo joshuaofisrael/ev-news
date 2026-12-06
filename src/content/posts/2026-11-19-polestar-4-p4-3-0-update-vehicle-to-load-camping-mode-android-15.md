@@ -1,7 +1,7 @@
 ---
 title: Polestar 4 owners get Vehicle-to-Load, Camping mode and Android 15 in the biggest update yet
 date: '2026-11-19T14:10:00.000Z'
-updatedAt: '2026-11-19T14:10:00.000Z'
+updatedAt: 2026-12-06
 category: Cars
 summary: The free P4.3.0 over-the-air update adds up to 3.3 kW of Vehicle-to-Load power, Camping and Valet modes and an Android phone key. Vehicle-to-Load will not be offered in the US, Canada or South Korea.
 description: The free P4.3.0 over-the-air update adds up to 3.3 kW of Vehicle-to-Load power, Camping and Valet modes and an Android phone key. Vehicle-to-Load will not be offered in the US, Canada or South Korea.
@@ -55,3 +55,12 @@ There are also more home-screen shortcuts, revised climate controls and easier s
 "Polestar 4 is our best-selling model with over sixteen and half thousand on the road today," Galvin said in the announcement.
 
 For where Polestar goes next, see our look at its [Formula 2030 concept](/articles/2026-11-11-polestar-formula-2030-concept/).
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+P4.3.0 is a free over the air update. The power figure in the story is up to 3.3 kilowatts of Vehicle to Load. Camping mode, Valet mode, and an Android phone key are part of the same update. Vehicle to Load will not be offered in the United States, Canada, or South Korea. That exclusion is a product limit stated in the story, not a guess about demand.
+
+## Context from the desk
+
+Vehicle to Load here means power from the car to a device, capped at the figure Polestar gave. It is not a claim that the car runs a house. Ford's Fathom story is a different company saying a pickup can send AC power to a home without a wall mounted inverter, with a starting price the company stated at 28,350 dollars. See [the Fathom home power story](/articles/2026-10-28-ford-fathom-home-power/). The hardware, the power, and the countries are not interchangeable.

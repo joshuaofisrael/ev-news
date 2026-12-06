@@ -1,7 +1,7 @@
 ---
 title: Electric motorcycle maker Stark Future raises more than €150 million at a €1.2 billion valuation
 date: '2026-11-16T13:50:00.000Z'
-updatedAt: '2026-11-16T13:50:00.000Z'
+updatedAt: 2026-12-06
 category: Industry/Business
 summary: Highland Europe led the round in the Barcelona company, maker of the VARG off-road bikes, with Morgan Stanley Investment Management's 1GT strategy and Axon Partners. A second close remains open.
 description: Highland Europe led the round in the Barcelona company, maker of the VARG off-road bikes, with Morgan Stanley Investment Management's 1GT strategy and Axon Partners. A second close remains open.
@@ -51,3 +51,12 @@ Founded in 2020, Stark designs and builds the VARG range of motocross, enduro an
 ## Our read
 
 Analysis: several electric motorcycle start-ups have struggled to raise money or have closed. A round of this size, and Stark's claim of profitability, stand out. The harder test is whether its approach carries over to road bikes, where range and price matter more than in off-road racing.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+The funding figures are the company's announcement. Highland Europe led a round of more than 150 million euros at a 1.2 billion euro valuation, with the other investors named in the story, and a second close still open. Where the story repeats a market share or a best selling line, that line is Stark's, and the announcement did not include an independent check. The desk leaves it labeled that way.
+
+## Context from the desk
+
+An electric motorcycle company and a passenger car maker do not share a sales table. This round is for Stark Future and the VARG off road bikes, built near Barcelona. The valuation is the valuation in the round, not a price for a bike and not a forecast the desk is adopting. How a funding announcement differs from registrations or deliveries is in [how to read an EV sales figure](/guides/how-to-read-an-ev-sales-figure/).

@@ -7,6 +7,9 @@ pagination:
 permalink: "/category/{{ desk.slug }}/"
 layout: layouts/section.njk
 ---
+<div class="prose desk-essay">
+  {{ deskEssays[desk.slug].category | safe }}
+</div>
 {% set stories = collections.posts | whereCategory(desk.name) %}
 {% set emptyNote = "No story has been published in " ~ desk.name ~ " yet." %}
 {% include "partials/story-list.njk" %}

@@ -6,7 +6,8 @@ summary: "Browse EV News Desk by beat: cars, batteries, charging, policy, and in
 updatedAt: 2026-11-12
 permalink: /topics/
 ---
-<p>These pages group our reporting by desk. The figures, and the public source for each claim, live on the story.</p>
+<p>These pages group our reporting by desk. The figures, and the public source for each claim, live on the story. Each hub has its own explanation of what that beat files and what it leaves to the other desks. The category path for the same beat is a dated shelf with a different introduction, not a second copy of this text.</p>
+<p>A tag page exists only when at least three published stories share the tag. A narrower tag redirects to the desk those stories belong to. The <a href="{{ '/guides/' | url }}">guides</a> explain how to read a charging claim, a sales or delivery figure, and a robotaxi or assisted driving claim. The <a href="{{ '/editorial-policy/' | url }}">editorial policy</a> is the full account of how a story is made.</p>
 <ul class="story-list">
 {% for item in site.categories %}
   {% set stories = collections.posts | whereCategory(item.name) %}

@@ -1,7 +1,7 @@
 ---
 title: Tesla FSD just won approval in Italy, and that makes 12 European countries in its growing list
 date: '2026-11-21T14:05:00.000Z'
-updatedAt: '2026-11-21T14:05:00.000Z'
+updatedAt: 2026-12-06
 category: Cars
 summary: Tesla Europe says its supervised Full Self-Driving system, branded Tesla Assisted Driving in Europe, is now approved in Italy with rollout "soon". Sawyer Merritt counts Italy as the 12th European country.
 description: Tesla Europe says its supervised Full Self-Driving system, branded Tesla Assisted Driving in Europe, is now approved in Italy with rollout "soon". Sawyer Merritt counts Italy as the 12th European country.
@@ -56,3 +56,12 @@ In Europe, approval comes country by country, and the system is a supervised one
 ## What to watch
 
 The next questions are when Italian owners actually get the update, what it costs there, and which large market follows. Tesla also says a new major version of the software is coming: Elon Musk says FSD V15 goes to wide release in December, as we report in our [FSD V15 story](/articles/2026-11-21-musk-tesla-fsd-v15-wide-release-december-something-special/).
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+Italy's approval, as Tesla Europe described it, is for supervised assisted driving, with rollout described as soon. The count of 12 European countries is attributed to Sawyer Merritt, not presented as a Tesla specification. The desk does not treat a country approval as a statement that the car can be left in charge of a trip.
+
+## Context from the desk
+
+An earlier story on Latvia said Teslarati called Latvia the tenth European Union country for Tesla Assisted Driving, and that the system was still described as Level 2. Tenth European Union country and twelfth European country are not the same list and not the same source. They should not be added together. See [Latvia](/articles/2026-10-28-latvia-tesla-assisted-driving/). A separate story records Musk's December line for V15, which is a software schedule, not this approval: [wide release](/articles/2026-11-21-musk-tesla-fsd-v15-wide-release-december-something-special/).

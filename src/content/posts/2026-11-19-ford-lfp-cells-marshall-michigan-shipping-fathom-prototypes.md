@@ -1,7 +1,7 @@
 ---
 title: 'Ford is "officially in the battery business": its first Michigan-made LFP cells ship to Fathom prototypes'
 date: '2026-11-19T14:15:00.000Z'
-updatedAt: '2026-11-19T14:15:00.000Z'
+updatedAt: 2026-12-06
 category: Batteries
 summary: Cells from the Marshall plant, built with technology licensed from CATL, are shipping to Louisville for Fathom pickup prototypes. Ford says the plant can make 40 cells a minute once it ramps up.
 description: Cells from the Marshall plant, built with technology licensed from CATL, are shipping to Louisville for Fathom pickup prototypes. Ford says the plant can make 40 cells a minute once it ramps up.
@@ -62,3 +62,12 @@ The cells use technology licensed from CATL. Alan Clarke, Ford's vice president 
 [electrive](https://www.electrive.com/2026/11/19/ford-delivers-first-lfp-batteries-for-test-fitting-in-fathom-prototypes/) reports that Ford plans to add battery pack assembly in Marshall before the Fathom goes on sale in 2027, and that the pack will be built into the vehicle structure. Ford has announced a base price of $28,350 for the Standard-Range Fathom, or $29,945 with the destination charge, electrive says. CNBC puts the Fathom's launch in the fourth quarter of 2027.
 
 We have followed the Fathom from its [first test vehicles in Louisville](/articles/2026-11-10-ford-fathom-louisville-test-vehicles/) to its [home power feature](/articles/2026-10-28-ford-fathom-home-power/). Cells from Ford's own plant are the piece that has to arrive for the sub-$30,000 price to hold.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+"Officially in the battery business" is Ford's phrase for a shipping milestone, not a market share. Cells from the Marshall, Michigan plant, built with technology licensed from CATL, are going to Louisville for Fathom prototypes. The rate Ford states is 40 cells a minute once the plant ramps. Prototype shipments are not customer deliveries of the pickup.
+
+## Context from the desk
+
+The Fathom also appears in a charging story. Ford says the 2027 truck can send power to a home without a wall mounted inverter, and that it starts at 28,350 dollars. See [home power](/articles/2026-10-28-ford-fathom-home-power/). Cell shipments and a home power feature are separate claims. Our Next Energy is a different company in a SPAC story about lithium iron phosphate cells. See [that listing story](/articles/2026-11-17-our-next-energy-wen-acquisition-spac-lfp-battery-nasdaq/). A license and a stock ticker are not the same project.

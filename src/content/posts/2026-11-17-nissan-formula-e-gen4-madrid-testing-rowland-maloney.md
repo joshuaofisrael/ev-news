@@ -1,7 +1,7 @@
 ---
 title: Nissan starts Formula E's GEN4 era at Madrid testing with Rowland and new team-mate Maloney
 date: '2026-11-17T14:20:00.000Z'
-updatedAt: '2026-11-17T14:20:00.000Z'
+updatedAt: 2026-12-06
 category: Industry/Business
 summary: Three days of official pre-season running at the Jarama circuit on 16, 18 and 20 November open a 21-race 2027 season. Nissan will reveal its full 2027 livery at Fuji Speedway on 6 December.
 description: Three days of official pre-season running at the Jarama circuit on 16, 18 and 20 November open a 21-race 2027 season. Nissan will reveal its full 2027 livery at Fuji Speedway on 6 December.
@@ -51,3 +51,12 @@ Maloney, from Barbados, makes his first official outing for the team and will ra
 ## Why it matters for road cars
 
 Nissan says knowledge from racing feeds into its road EVs, and that by the early 2030s all new Nissan models in key markets will be electrified. Testing times in Madrid will give the first real sense of how the new cars compare, though teams often run different programmes in pre-season, so the times are only a rough guide.
+## Desk note
+
+Desk note. This is a reading of the sources on this page, not a firsthand account.
+
+This is a testing calendar, not a race result. The story says three days of official pre season running at Jarama, on 16, 18, and 20 November, open a 21 race season in 2027. The drivers named are Rowland and Maloney. The full 2027 livery is to be shown at Fuji Speedway on 6 December. The sources used here are about the start of running, not a classification, so the story has no lap times.
+
+## Context from the desk
+
+Formula E is a championship for electric race cars. It is not a consumer model launch and not a statement about Nissan road car range. The desk files it on the industry beat because it is a manufacturer program. A livery date is a communications plan. It is not a performance claim, and it should not be read as one.

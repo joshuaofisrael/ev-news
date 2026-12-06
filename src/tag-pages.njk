@@ -9,4 +9,7 @@ layout: layouts/section.njk
 ---
 {% set stories = collections.publishedPosts | whereTag(tag) %}
 {% set emptyNote = "No published story uses this tag." %}
+<div class="prose tag-essay">
+  {{ tagEssays[tag].html | safe }}
+</div>
 {% include "partials/story-list.njk" %}

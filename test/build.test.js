@@ -290,14 +290,29 @@ test("production build omits drafts and the sources gate fails closed", { timeou
     `${site.url}/topics/policy/`,
     `${site.url}/topics/industry/`,
     `${site.url}/ads.txt`,
+    `${site.url}/editorial-policy/`,
+    `${site.url}/guides/`,
+    `${site.url}/guides/how-to-read-an-ev-charging-claim/`,
+    `${site.url}/guides/how-to-read-an-ev-sales-figure/`,
+    `${site.url}/guides/supervised-driving-and-robotaxi-claims/`,
   ]) {
     assert.match(sitemap, new RegExp(url.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   }
   assert.doesNotMatch(sitemap, /Sample draft|404\.html/);
+  assert.match(sitemap, /^<\?xml version="1.0" encoding="UTF-8"\?>/);
+  assert.match(sitemap, /<urlset xmlns="http:\/\/www.sitemaps.org\/schemas\/sitemap\/0.9">/);
+  assert.doesNotMatch(sitemap, /&(?!amp;|lt;|gt;|quot;|apos;|#)/);
   for (const loc of [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1])) {
     const pathname = new URL(loc).pathname;
     const relative = pathname.endsWith("/") ? `${pathname.slice(1)}index.html` : pathname.slice(1);
     assert.equal(fs.existsSync(path.join(root, "_site", relative)), true, loc);
+  }
+  for (const file of walk(path.join(root, "_site")).filter((name) => name.endsWith(".html"))) {
+    const html = fs.readFileSync(file, "utf8");
+    if (/noindex/i.test(html)) continue;
+    const rel = path.relative(path.join(root, "_site"), file).split(path.sep).join("/");
+    const urlPath = rel === "index.html" ? "/" : `/${rel.replace(/index\.html$/, "")}`;
+    assert.equal(sitemap.includes(`<loc>${site.url}${urlPath}</loc>`), true, urlPath);
   }
   assert.match(sitemap, /<loc>https:\/\/evnewsdesk\.com\/articles\/2026-10-25-ev-range-cold-weather\/<\/loc>/);
   assert.match(sitemap, /<loc>https:\/\/evnewsdesk\.com\/articles\/2026-10-26-bmw-ix5-460kw-charging\/<\/loc>/);
@@ -374,6 +389,38 @@ test("production build omits drafts and the sources gate fails closed", { timeou
     assert.equal((page.match(new RegExp(esc(legalNotice), "g")) || []).length, 1);
   }
   assert.match(about, /One sourced story a day on the electric-vehicle beat/);
+  const proseWords = (html) => {
+    const block = html.match(/<div class="prose">([\s\S]*?)<\/div>/);
+    assert.ok(block, "missing prose");
+    return block[1]
+      .replace(/<[^>]+>/g, " ")
+      .replace(/&amp;/g, " and ")
+      .replace(/&#39;/g, "'")
+      .replace(/&[a-z]+;/g, " ")
+      .split(/\s+/)
+      .filter(Boolean).length;
+  };
+  assert.ok(proseWords(about) >= 600, `about words ${proseWords(about)}`);
+  const policy = read("_site", "editorial-policy/index.html");
+  assert.match(policy, /Editorial policy/);
+  assert.match(policy, /name="robots" content="index, follow"/);
+  assert.ok(proseWords(policy) >= 600, `policy words ${proseWords(policy)}`);
+  for (const guide of [
+    "guides/how-to-read-an-ev-charging-claim/index.html",
+    "guides/how-to-read-an-ev-sales-figure/index.html",
+    "guides/supervised-driving-and-robotaxi-claims/index.html",
+  ]) {
+    const guideHtml = read("_site", guide);
+    assert.match(guideHtml, /name="robots" content="index, follow"/, guide);
+    assert.ok(proseWords(guideHtml) >= 800, `${guide} words ${proseWords(guideHtml)}`);
+  }
+  for (const slug of [
+    "2026-11-22-tesla-fsd-v15-0-1-rollout-reality-view-speed-camera-slowdown-disengagement-popup-gone",
+    "2026-11-22-cybertruck-fastest-selling-used-truck-iseecars-39-days-silverado-ev-last",
+    "2026-11-15-tesla-cybercab-personal-orders-29990-299-subscription",
+  ]) {
+    assert.match(read("_site", `articles/${slug}/index.html`), /Desk note/, slug);
+  }
   assert.match(contact, /do not publish a street address/i);
   assert.doesNotMatch(contact, /Suite|P\.O\. Box|streetAddress/);
   assert.match(home, /href="\/contact\/"/);
@@ -547,22 +594,25 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   const tagRoot = path.join(root, "_site/tags");
   const tagSlugs = fs.readdirSync(tagRoot);
   assert.ok(tagSlugs.length > 10);
-  const thinTags = [];
   for (const slug of tagSlugs) {
     const tagHtml = read("_site", `tags/${slug}/index.html`);
     const stories = (tagHtml.match(/class="story-card"/g) || []).length;
     const loc = `${site.url}/tags/${slug}/`;
-    if (stories < 3) {
-      thinTags.push(slug);
-      assert.match(tagHtml, /name="robots" content="noindex,follow"/, slug);
-      assert.doesNotMatch(tagHtml, /name="robots" content="index, follow"/, slug);
-      assert.equal(sitemap.includes(`<loc>${loc}</loc>`), false, loc);
-    } else {
-      assert.match(tagHtml, /name="robots" content="index, follow"/, slug);
-      assert.equal(sitemap.includes(`<loc>${loc}</loc>`), true, loc);
-    }
+    assert.ok(stories >= 3, `${slug} has ${stories} stories`);
+    assert.match(tagHtml, /class="prose tag-essay"/, slug);
+    assert.match(tagHtml, /does not add facts/, slug);
+    assert.match(tagHtml, /name="robots" content="index, follow"/, slug);
+    assert.doesNotMatch(tagHtml, /noindex/, slug);
+    assert.equal(sitemap.includes(`<loc>${loc}</loc>`), true, loc);
   }
-  assert.ok(thinTags.length > 0);
+  const redirects = read("_site", "_redirects");
+  assert.match(redirects, /\/tags\/audi\/\s+\/topics\/industry\/\s+301/);
+  assert.doesNotMatch(redirects, /\/tags\/tesla\//);
+  for (const line of redirects.split("\n")) {
+    if (!line.startsWith("/tags/")) continue;
+    const target = line.split(/\s+/)[1];
+    assert.match(target, /^\/topics\/(cars|batteries|charging|policy|industry)\/$/, line);
+  }
   for (const desk of site.categories) {
     for (const prefix of ["topics", "category"]) {
       const deskHtml = read("_site", `${prefix}/${desk.slug}/index.html`);
