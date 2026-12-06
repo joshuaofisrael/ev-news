@@ -278,7 +278,6 @@ test("production build omits drafts and the sources gate fails closed", { timeou
     `${site.url}/sources-ethics/`,
     `${site.url}/archive/`,
     `${site.url}/data/`,
-    `${site.url}/dashboard/`,
     `${site.url}/category/cars/`,
     `${site.url}/category/batteries/`,
     `${site.url}/category/charging/`,
@@ -294,6 +293,8 @@ test("production build omits drafts and the sources gate fails closed", { timeou
     assert.match(sitemap, new RegExp(url.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   }
   assert.doesNotMatch(sitemap, /Sample draft|404\.html/);
+  assert.doesNotMatch(sitemap, /<loc>https:\/\/evnewsdesk\.com\/dashboard\/<\/loc>/);
+  assert.match(llms, /Newsroom list of published stories\. This page is not indexed\./);
   for (const loc of [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1])) {
     const pathname = new URL(loc).pathname;
     const relative = pathname.endsWith("/") ? `${pathname.slice(1)}index.html` : pathname.slice(1);
@@ -659,6 +660,9 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   assert.ok(roomTitle.length <= 60, roomTitle);
   assert.equal(roomTitle, "Newsroom dashboard — EV News Desk");
   assert.deepEqual(metaDescriptions(room), [roomSummary, roomSummary, roomSummary]);
+  assert.match(room, /name="robots" content="noindex,follow"/);
+  assert.doesNotMatch(room, /name="robots" content="index, follow"/);
+  assert.match(room, /It is a newsroom tool, so search engines are asked not to index it/);
   assert.match(room, /rel="canonical" href="https:\/\/evnewsdesk\.com\/dashboard\/"/);
   assert.match(room, /property="og:url" content="https:\/\/evnewsdesk\.com\/dashboard\/"/);
   assert.match(room, /property="og:title" content="Newsroom dashboard — EV News Desk"/);
@@ -698,6 +702,15 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   assert.match(room, /href="\/sources-ethics\/"/);
   assert.match(room, /href="\/corrections\/"/);
   assert.match(room, /src="\/assets\/js\/newsroom\.js"/);
+  const dashboardBackup = fs.readFileSync(
+    path.join(root, "archive/newsroom-dashboard/2026-12-06-indexable-dashboard.njk"),
+    "utf8",
+  );
+  assert.match(dashboardBackup, /permalink: \/dashboard\//);
+  assert.match(dashboardBackup, /Published stories, newest first/);
+  assert.doesNotMatch(dashboardBackup, /^robots:/m);
+  assert.doesNotMatch(dashboardBackup, /^sitemapIgnore:/m);
+  assert.doesNotMatch(dashboardBackup, /^noindex:/m);
   assert.doesNotMatch(room, /Sample draft|sample-cars-hero/);
   assert.doesNotMatch(room, /\sstyle="/);
   const roomHeader = room.match(/<header class="site-header">[\s\S]*?<\/header>/)[0];

@@ -15,7 +15,7 @@ Search and AI crawlers may read this site. Published articles list public source
 
 - [Home]({{ "/" | absoluteUrl }}): Latest stories
 - [Topics]({{ "/topics/" | absoluteUrl }}): Hubs for cars, batteries, charging, policy, and industry
-- [Newsroom dashboard]({{ "/dashboard/" | absoluteUrl }}): Published stories, newest first
+- [Newsroom dashboard]({{ "/dashboard/" | absoluteUrl }}): Newsroom list of published stories. This page is not indexed.
 {% for item in site.categories %}
 - [{{ item.name | safe }}]({{ ("/topics/" ~ item.slug ~ "/") | absoluteUrl }}): {{ item.hubIntro | safe }}
 {% endfor %}

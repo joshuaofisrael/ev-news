@@ -5,7 +5,12 @@ title: Newsroom dashboard
 summary: "Published stories, newest first: a lead photo, a dated list, each category's latest, and recent updates."
 kind: newsroom
 date: 2026-10-23
-updatedAt: 2026-10-27
+updatedAt: 2026-12-06
+# Automated list of published titles and summaries. No original commentary.
+# noindex,follow keeps the links crawlable. Left out of the sitemap.
+# Indexable copy: archive/newsroom-dashboard/2026-12-06-indexable-dashboard.njk
+robots: "noindex,follow"
+sitemapIgnore: true
 ---
 {% set stories = collections.posts | newsroomPosts %}
 {% set updates = stories | byUpdated | limit(5) %}
@@ -14,6 +19,7 @@ updatedAt: 2026-10-27
 <header class="page-head">
   <h1>Newsroom dashboard</h1>
   <p>Published stories, newest first. A story appears here after it leaves draft status.</p>
+  <p>This page repeats titles and summaries from stories the desk has already published. It is a newsroom tool, so search engines are asked not to index it.</p>
 </header>
 
 {% if stories and stories.length %}
