@@ -492,7 +492,13 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   assert.match(privacy, /Visitors in the EU and the UK see a consent choice/);
   assert.match(privacy, /Google Analytics 4/);
   assert.match(privacy, new RegExp(`measurement ID ${esc(site.gaMeasurementId)}`));
-  assert.match(privacy, /runs only after you accept/);
+  assert.match(privacy, /loads on every visit/);
+  assert.match(privacy, /only cookieless pings are sent/);
+  assert.match(privacy, /analytics is on by default/);
+  assert.match(privacy, /EEA, the UK, and Switzerland/);
+  assert.doesNotMatch(privacy, /runs only after you accept/);
+  assert.doesNotMatch(privacy, /loads only after you accept/);
+  assert.doesNotMatch(privacy, /does not load/);
   assert.match(privacy, /Cookie choices button in the footer/);
   assert.match(privacy, /https:\/\/tools\.google\.com\/dlpage\/gaoptout/);
   assert.match(privacy, /ad storage, ad user data, and ad personalization/);
@@ -505,9 +511,9 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   }
   assert.doesNotMatch(read("_site", "ads.txt"), /pub-5681559774142917/);
 
-  // GA4 is consent-gated: the hosts are in CSP and the inline loader, and the
-  // tag is not a parser-fetched script until the visitor accepts. AdSense stays
-  // the only advertising script. Other advertising hosts and font CDNs stay banned.
+  // GA4 loads on every page under Consent Mode v2. The tag is a parser-fetched
+  // script in the head. Ad storage stays denied. Other advertising hosts and
+  // font CDNs stay banned.
   const banned = [
     "doubleclick",
     "facebook.net",
@@ -531,11 +537,24 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   for (const host of banned) assert.equal(built.toLowerCase().includes(host), false, host);
   assert.match(built, /https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=/);
   assert.match(built, /https:\/\/www\.google-analytics\.com/);
-  assert.doesNotMatch(built, /<script[^>]*\ssrc=["'][^"']*(?:googletagmanager|google-analytics)\.com/);
+  assert.doesNotMatch(built, /ga-disable-/);
+  assert.doesNotMatch(built, /createElement\("script"\)/);
+  assert.doesNotMatch(built, /type="text\/plain"/);
+  assert.doesNotMatch(built, /"ad_storage": "granted"/);
+  assert.doesNotMatch(built, /"ad_user_data": "granted"/);
+  assert.doesNotMatch(built, /"ad_personalization": "granted"/);
+  assert.doesNotMatch(built, /stays off until you accept/);
+  const consentRegions = [
+    "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR",
+    "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL",
+    "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO",
+    "GB", "CH",
+  ];
   const htmlPages = walk(path.join(root, "_site")).filter((file) => file.endsWith(".html"));
   assert.ok(htmlPages.length > 10);
   for (const file of htmlPages) {
     const pageHtml = fs.readFileSync(file, "utf8");
+    const head = pageHtml.slice(0, pageHtml.indexOf("</head>"));
     assert.match(pageHtml, new RegExp(esc(site.gaMeasurementId)), file);
     assert.match(pageHtml, /mtm-analytics-consent/, file);
     assert.match(pageHtml, /data-consent-open/, file);
@@ -543,6 +562,27 @@ test("production build omits drafts and the sources gate fails closed", { timeou
     assert.match(pageHtml, /"analytics_storage": "denied"/, file);
     assert.match(pageHtml, /"ad_user_data": "denied"/, file);
     assert.match(pageHtml, /"ad_personalization": "denied"/, file);
+    assert.match(
+      head,
+      new RegExp(
+        `<script async src="https://www\\.googletagmanager\\.com/gtag/js\\?id=${esc(site.gaMeasurementId)}"></script>`,
+      ),
+      file,
+    );
+    const defaults = [...head.matchAll(/gtag\("consent", "default", \{[\s\S]*?\}\);/g)];
+    assert.equal(defaults.length, 2, file);
+    assert.match(defaults[0][0], /"analytics_storage": "denied"/, file);
+    assert.match(defaults[0][0], /"wait_for_update": 500/, file);
+    assert.doesNotMatch(defaults[1][0], /"region"/, file);
+    assert.match(defaults[1][0], /"analytics_storage": "granted"/, file);
+    for (const code of consentRegions) {
+      assert.match(defaults[0][0], new RegExp(`"${code}"`), `${file} missing ${code}`);
+    }
+    const regionAt = head.indexOf(defaults[0][0]);
+    const grantedAt = head.indexOf(defaults[1][0]);
+    const storedAt = head.indexOf('if (choice === "denied")');
+    const configAt = head.indexOf('gtag("config"');
+    assert.ok(regionAt > 0 && regionAt < grantedAt && grantedAt < storedAt && storedAt < configAt, file);
   }
   const tagRoot = path.join(root, "_site/tags");
   const tagSlugs = fs.readdirSync(tagRoot);

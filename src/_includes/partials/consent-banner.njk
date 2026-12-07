@@ -35,16 +35,16 @@
       banner.id = "mtm-consent";
       banner.setAttribute("role", "region");
       banner.setAttribute("aria-label", "Cookie choices");
-      banner.innerHTML = '<div class="wrap mtm-consent-bar"><p>Google Analytics 4 stays off until you accept. Accept also allows the advertising cookies this site uses with Google AdSense. Reject leaves analytics and those ad signals off.</p><div class="mtm-consent-actions"><button type="button" class="acc">Accept</button><button type="button" class="rej">Reject</button></div></div>';
+      banner.innerHTML = '<div class="wrap mtm-consent-bar"><p>Google Analytics loads on every visit. In the EEA, the UK, and Switzerland, analytics cookies are set only after Accept. Elsewhere, analytics is on until you choose Reject. Advertising cookies stay off.</p><div class="mtm-consent-actions"><button type="button" class="acc">Accept</button><button type="button" class="rej">Reject</button></div></div>';
       place(banner);
       banner.querySelector(".acc").addEventListener("click", function () {
         api.write("granted");
-        api.loadGa();
+        api.grantAnalytics();
         closeBanner(fromFooter);
       });
       banner.querySelector(".rej").addEventListener("click", function () {
         api.write("denied");
-        api.denyGa();
+        api.denyAnalytics();
         closeBanner(fromFooter);
       });
       if (fromFooter) banner.querySelector(".acc").focus();
