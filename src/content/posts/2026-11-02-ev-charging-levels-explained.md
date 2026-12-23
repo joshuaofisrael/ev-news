@@ -3,7 +3,7 @@ title: "EV charging levels explained: Level 1, Level 2 and DC fast charging"
 seoTitle: "EV charging levels explained: Level 1 vs Level 2 vs DC fast"
 date: 2026-11-02
 publishAt: 2026-11-02T11:00:00Z
-updatedAt: 2026-11-02
+updatedAt: 2026-12-23
 category: Charging
 summary: "Electric cars in the U.S. charge at three broad levels. Level 1 uses a household outlet, Level 2 uses 240 V or 208 V service and suits overnight charging, and DC fast charging bypasses the car's onboard charger for road trips. Here is what each one delivers, using federal Alternative Fuels Data Center figures."
 description: "Level 1, Level 2 and DC fast charging compared: voltage, power, range added per hour and where each one fits."
@@ -65,3 +65,5 @@ Level 1 and Level 2 in the U.S. mostly use the J1772 connector. DC fast charging
 ## Which one do you need?
 
 For most drivers with off street parking, Level 2 at home covers daily use, and DC fast charging fills in on long trips. Level 1 suits low mileage drivers or plug in hybrids. Renters and apartment dwellers depend more on workplace and public Level 2 charging, which is where planning by employers, landlords and local utilities matters most, according to the AFDC's [infrastructure guidance](https://afdc.energy.gov/fuels/electricity-infrastructure-development).
+
+The [EV charging break-even calculator](/ev-charging-break-even/) uses that home and public split to compare an EPA-listed electric trim with a gasoline car. It counts energy cost only.

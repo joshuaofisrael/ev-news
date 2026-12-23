@@ -279,6 +279,7 @@ test("production build omits drafts and the sources gate fails closed", { timeou
     `${site.url}/archive/`,
     `${site.url}/data/`,
     `${site.url}/dashboard/`,
+    `${site.url}/ev-charging-break-even/`,
     `${site.url}/category/cars/`,
     `${site.url}/category/batteries/`,
     `${site.url}/category/charging/`,
@@ -455,6 +456,7 @@ test("production build omits drafts and the sources gate fails closed", { timeou
     "/topics/policy/",
     "/topics/industry/",
     "/data/",
+    "/ev-charging-break-even/",
   ]);
   assert.equal((header.match(/href="\/dashboard\/"/g) || []).length, 1);
   assert.match(topics, /class="nav-dashboard" href="\/dashboard\/"/);
@@ -470,9 +472,12 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   assert.doesNotMatch(read("_site", "assets/js/header.js"), /https?:\/\//);
   assert.ok(coverage.indexOf("/topics/industry/") < coverage.indexOf('href="/dashboard/"'));
   assert.ok(coverage.indexOf('href="/dashboard/"') < coverage.indexOf('href="/data/"'));
-  assert.ok(coverage.indexOf('href="/data/"') < coverage.indexOf('href="/archive/"'));
+  assert.ok(coverage.indexOf('href="/data/"') < coverage.indexOf('href="/ev-charging-break-even/"'));
+  assert.ok(coverage.indexOf('href="/ev-charging-break-even/"') < coverage.indexOf('href="/archive/"'));
   assert.match(coverage, /EV data<\/a>/);
+  assert.match(coverage, /Charging break-even<\/a>/);
   assert.match(llms, /\/data\//);
+  assert.match(llms, /\/ev-charging-break-even\//);
 
   const beacon = `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${site.cloudflareAnalyticsToken}"}'></script>`;
   for (const page of [home, about, privacy, contact, thanks]) {
@@ -704,6 +709,32 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   const roomMain = room.match(/<main\b[^>]*>([\s\S]*)<\/main>/)[1];
   assert.doesNotMatch(`${roomHeader}\n${roomMain}`, /Joshua|Joshua Israel Ventures LLC/);
   assert.doesNotMatch(read("_site", "assets/js/newsroom.js"), /https?:\/\//);
+
+  const calc = read("_site", "ev-charging-break-even/index.html");
+  const calcTitle = decodeAttr(calc.match(/<title>([^<]*)<\/title>/)[1]);
+  assert.ok(calcTitle.length <= 60, calcTitle);
+  assert.equal(calcTitle, "EV charging break-even calculator — EV News Desk");
+  assert.match(calc, /rel="canonical" href="https:\/\/evnewsdesk\.com\/ev-charging-break-even\/"/);
+  assert.match(calc, /EPA combined kWh\/100 miles is measured from the charge source/);
+  assert.match(calc, /already includes energy lost while charging/);
+  assert.match(calc, /Do not add a second charging-loss percentage/);
+  assert.match(calc, /18\.64 cents per kilowatt-hour/);
+  assert.match(calc, /\$3\.324 a gallon/);
+  assert.match(calc, /\$0\.437 per kilowatt-hour/);
+  assert.match(calc, /Worked example, without the form/);
+  assert.match(calc, /id="scenario-url"/);
+  assert.match(calc, /Copy scenario link/);
+  assert.match(calc, /src="\/assets\/js\/break-even\.js"/);
+  assert.match(calc, /does not add the purchase price/);
+  assert.match(calc, /not advice about which car to buy/);
+  assert.doesNotMatch(calc, /total cost of ownership|you should buy/i);
+  assert.doesNotMatch(calc, /AI-generated/);
+  assert.doesNotMatch(calc, /<script[^>]+adsbygoogle|googlesyndication\.com\/pagead/);
+  assert.match(calc, /href="\/ev-charging-break-even\/" aria-current="page"/);
+  assert.match(read("_site", "topics/charging/index.html"), /href="\/ev-charging-break-even\/"/);
+  assert.match(read("_site", "topics/batteries/index.html"), /href="\/ev-charging-break-even\/"/);
+  assert.match(read("_site", "articles/2026-10-26-ev-charging-cost/index.html"), /href="\/ev-charging-break-even\/"/);
+  assert.match(read("_site", "articles/2026-11-11-used-ev-battery-health/index.html"), /href="\/ev-charging-break-even\/"/);
 
   const preview = runEleventy(["--output=_site-preview"], { ELEVENTY_ENV: "development" });
   assert.equal(preview.status, 0, preview.stdout + preview.stderr);

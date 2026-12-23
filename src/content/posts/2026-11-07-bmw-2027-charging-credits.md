@@ -1,7 +1,7 @@
 ---
 title: "BMW offers $500 in public charging credits for eligible 2027 EVs"
 date: 2026-11-07
-updatedAt: 2026-11-07
+updatedAt: 2026-12-23
 category: Charging
 summary: "The package for the i5, i7 and iX3 combines a multi-network charging credit with IONNA funds and a year of discounted charging."
 description: "The package for the i5, i7 and iX3 combines a multi-network charging credit with IONNA funds and a year of discounted charging."
@@ -54,5 +54,7 @@ The credits and membership benefits are valid for up to one year from the vehicl
 The offer also applies to customers who purchased or leased a qualifying 2027 model before the November 5 launch, according to BMW. The package is limited to the named models in the company's announcement, rather than all BMW electric vehicles.
 
 The incentive links new-vehicle sales with BMW's charging services and IONNA, the high-power charging joint venture backed by eight automakers.
+
+A charging credit is a limited public-charging balance, not a household electricity rate. The [EV charging break-even calculator](/ev-charging-break-even/) compares ongoing energy cost after a driver enters the rates that apply once a credit is used.
 
 [Source](https://newsroom.bmwgroup.com/americas/bmw-expands-public-charging-access-and-introduces-new-500-charging-package-for-model-year-2027-electric-vehicles/)

@@ -1,7 +1,7 @@
 ---
 title: US public DC fast-charging ports reach 80,930, up 25% in a year
 date: '2026-11-08'
-updatedAt: '2026-11-08'
+updatedAt: '2026-12-23'
 category: Charging
 summary: The US had 80,930 public DC fast-charging ports on 1 November 2026, up nearly
   25% from a year earlier, with a net 2,485 added in October, according to AFDC data
@@ -55,3 +55,5 @@ Tesla is still adding more stalls than any other network, almost 5,000 so far th
 ## What the count does not show
 
 A port charges one vehicle at a time, even if it has several connectors. The AFDC total includes 1,368 temporarily unavailable ports, about 1.7%, and the database may miss some sites. The estimated 16,460 locations may also be inflated, because neighbouring chargers are sometimes counted as separate stations. For drivers, uptime and local coverage matter as much as the national total.
+
+A port count is not a price. The [EV charging break-even calculator](/ev-charging-break-even/) lets a reader enter a public charging price and a home-charging share and compare the resulting energy cost with a gasoline car.

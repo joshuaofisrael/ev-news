@@ -3,7 +3,7 @@ title: "What the U.S. electric-vehicle label measures: range, MPGe, and charge t
 seoTitle: "How the U.S. EV label states range and MPGe"
 date: 2026-10-29
 publishAt: 2026-10-29T19:00:00Z
-updatedAt: 2026-10-31
+updatedAt: 2026-12-23
 category: Cars
 news: false
 disclaimer: financial
@@ -100,5 +100,7 @@ The Department of Energy's [Alternative Fuels Data Center](https://afdc.energy.g
 Telematics company Geotab puts a yearly rate on the decline. Its [battery-health study](https://www.geotab.com/blog/ev-battery-health/), dated 28 April 2026, says its 2025 analysis of more than 22,700 vehicles across 21 models found an average capacity loss of 2.3 percent a year, which it projects to 81.6 percent of original capacity after eight years. It says vehicles that used DC fast charging for fewer than 12 percent of sessions averaged 1.5 percent a year, while vehicles that used it for more than 12 percent of sessions, with more than 40 percent of those DC sessions above 100 kW, averaged 3.0 percent. It says vehicles in hot climates lost capacity 0.4 percentage points a year faster than those in mild climates, and that its data did not include enough cold-only vehicles to measure the long-term effect of extreme cold. Geotab says the figures are averages across large groups, that each vehicle may show more or less degradation, and that its analysis looked at external factors such as charging power, climate, and battery level, not intrinsic ones such as battery chemistry. The study is written for fleet managers. Range lost on a cold day is a separate, short-term effect, covered in [cold weather and electric-car range](/articles/2026-10-25-ev-range-cold-weather/).
 
 On warranties, the AFDC benefits page says several electric-vehicle manufacturers offer 8-year, 100,000-mile battery warranties, and it points readers to a dealer for model-specific battery-life and warranty information. It says manufacturers have not published pricing for replacement batteries, and that a replacement outside the warranty may be a significant expense. Two U.S. manufacturer pages, both recorded on 31 October 2026 and both without a publication day, show how such terms are written. [Toyota's battery warranty page](https://www.toyota.com/electrified-vehicles/warranty/) says its battery-electric battery coverage runs for 8 years or 100,000 miles, whichever comes first, and that it also protects against abnormal loss of capacity, providing for a minimum of 70 percent of original capacity. [Kia's U.S. warranty page](https://www.kia.com/us/en/warranty) lists EV battery coverage that covers capacity loss below 70 percent of the original capacity for 10 years or 100,000 miles, whichever comes first. These are two companies' published terms, not a federal standard, and this desk has not read any one car's warranty booklet. Battery news, including packs and chemistry, is on the [Batteries desk](/topics/batteries/).
+
+The label’s combined kWh/100 miles figure already includes charging losses, because FuelEconomy.gov says the estimate is measured from the charge source. The [EV charging break-even calculator](/ev-charging-break-even/) uses that EPA figure as entered and does not add a second loss factor.
 
 More from the [Cars desk](/topics/cars/).

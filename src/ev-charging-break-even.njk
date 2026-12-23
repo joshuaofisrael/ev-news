@@ -1,0 +1,180 @@
+---
+layout: layouts/base.njk
+permalink: /ev-charging-break-even/
+title: EV charging break-even
+seoTitle: EV charging break-even calculator
+summary: "Compare EPA energy use for an electric trim and a gasoline car using miles, a home and public charging split, an electricity rate, and a gasoline price."
+kind: calculator
+date: 2026-12-23
+updatedAt: 2026-12-23
+---
+{% set example = breakEven.example %}
+<article class="page calculator-page">
+  <header class="page-head">
+    <p class="page-kicker">{% set iconName = "charging" %}{% include "partials/section-icon.njk" %} Charging</p>
+    <h1>EV charging break-even calculator</h1>
+    <p class="last-updated">Last updated <time datetime="{{ breakEven.updated }}">{{ breakEven.updated | displayDate }}</time></p>
+    <p>This page compares the energy cost of driving an EPA-listed electric trim with the energy cost of driving a gasoline car the same miles. It uses the vehicle ratings, the miles, the home and public charging split, the electricity rates, and the gasoline price you enter. It does not add the purchase price, insurance, maintenance, depreciation, or any other ownership cost, and it is not advice about which car to buy.</p>
+  </header>
+  {% include "partials/energy-divider.njk" %}
+
+  <section class="calc-defaults" aria-labelledby="defaults-heading">
+    <h2 id="defaults-heading">Dated defaults</h2>
+    <p>The form opens on figures this desk recorded for this page. Change any of them. A household pays its own tariff and its own pump price.</p>
+    <ul>
+      <li>Electric trim: {{ example.evLabel }}, {{ breakEven.defaults.kwhPer100 }} kWh/100 miles combined. FuelEconomy.gov lists that rating. The 2026 Fuel Economy Guide is marked updated <time datetime="{{ breakEven.sources.epaGuide.date }}">{{ breakEven.sources.epaGuide.date | displayDate }}</time>.</li>
+      <li>Gasoline car: {{ example.gasLabel }}, {{ breakEven.defaults.mpg }} mpg combined, from the same EPA listing.</li>
+      <li>Annual miles: {{ breakEven.defaults.milesYear }}. The 2026 Fuel Economy Guide uses 15,000 miles a year for its annual fuel-cost estimates.</li>
+      <li>Home-charging share: {{ breakEven.defaults.homeSharePct }} percent. That split is a starting assumption on this page, not a measured national share. The rest of the miles use the public charging price.</li>
+      <li>Home electricity: ${{ breakEven.defaults.homeRate }}/kWh. EIA’s <a href="{{ breakEven.sources.eiaElectricity.url }}">Electricity Monthly Update</a> lists the October 2026 U.S. residential average at 18.64 cents per kilowatt-hour. EIA says it does not collect retail rates directly and uses average revenue per kilowatt-hour as a proxy. The October figures were released <time datetime="{{ breakEven.sources.eiaElectricity.date }}">{{ breakEven.sources.eiaElectricity.date | displayDate }}</time>.</li>
+      <li>Public charging: ${{ breakEven.defaults.publicRate }}/kWh. <a href="{{ breakEven.sources.aaaCharging.url }}">AAA’s EV charging prices page</a> showed a U.S. average of $0.437 per kilowatt-hour for commercial and public charging on <time datetime="{{ breakEven.sources.aaaCharging.date }}">{{ breakEven.sources.aaaCharging.date | displayDate }}</time>. A posted station price can differ.</li>
+      <li>Gasoline: ${{ breakEven.defaults.gasPrice }}/gal. EIA’s <a href="{{ breakEven.sources.eiaGasoline.url }}">Gasoline and Diesel Fuel Update</a>, released <time datetime="{{ breakEven.sources.eiaGasoline.date }}">{{ breakEven.sources.eiaGasoline.date | displayDate }}</time>, lists U.S. regular gasoline at $3.324 a gallon for the week of 21 December 2026, taxes included.</li>
+    </ul>
+  </section>
+
+  <section class="calc-panel" aria-labelledby="calc-heading">
+    <h2 id="calc-heading">Compare a scenario</h2>
+    <p>EPA combined kWh/100 miles is measured from the charge source. FuelEconomy.gov says that figure already includes energy lost while charging, because that is the electricity a driver pays for. Do not add a second charging-loss percentage on top of the EPA number.</p>
+    <form id="break-even-form" class="calc-form" action="#" method="get">
+      <div class="calc-grid">
+        <p>
+          <label for="ev-trim">Electric trim</label>
+          <select id="ev-trim" name="ev">
+            {% for trim in breakEven.evTrims %}
+            <option value="{{ trim.id }}" data-amount="{{ trim.kwhPer100 }}"{% if trim.id == breakEven.defaults.evId %} selected{% endif %}>{{ trim.label }}</option>
+            {% endfor %}
+            <option value="custom">Another EPA-listed trim, enter kWh/100 miles</option>
+          </select>
+        </p>
+        <p>
+          <label for="kwh-per-100">EPA combined electricity use (kWh/100 miles)</label>
+          <input id="kwh-per-100" name="kwh" type="number" inputmode="decimal" min="0.1" max="200" step="0.1" value="{{ breakEven.defaults.kwhPer100 }}" required>
+        </p>
+        <p>
+          <label for="gas-trim">Gasoline alternative</label>
+          <select id="gas-trim" name="gas">
+            {% for trim in breakEven.gasTrims %}
+            <option value="{{ trim.id }}" data-amount="{{ trim.mpg }}"{% if trim.id == breakEven.defaults.gasId %} selected{% endif %}>{{ trim.label }}</option>
+            {% endfor %}
+            <option value="custom">Another EPA-listed gasoline car, enter mpg</option>
+          </select>
+        </p>
+        <p>
+          <label for="gas-mpg">EPA combined gasoline mileage (mpg)</label>
+          <input id="gas-mpg" name="mpg" type="number" inputmode="decimal" min="0.1" max="200" step="0.1" value="{{ breakEven.defaults.mpg }}" required>
+        </p>
+        <p>
+          <label for="miles-year">Annual mileage</label>
+          <input id="miles-year" name="miles" type="number" inputmode="numeric" min="1" max="100000" step="1" value="{{ breakEven.defaults.milesYear }}" required>
+        </p>
+        <p>
+          <label for="home-share">Home-charging share (percent of miles)</label>
+          <input id="home-share" name="home" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="{{ breakEven.defaults.homeSharePct }}" required>
+        </p>
+        <p>
+          <label for="home-rate">Home electricity rate ($/kWh)</label>
+          <input id="home-rate" name="homeRate" type="number" inputmode="decimal" min="0" max="5" step="0.0001" value="{{ breakEven.defaults.homeRate }}" required>
+        </p>
+        <p>
+          <label for="public-rate">Public charging price ($/kWh)</label>
+          <input id="public-rate" name="publicRate" type="number" inputmode="decimal" min="0" max="5" step="0.0001" value="{{ breakEven.defaults.publicRate }}" required>
+        </p>
+        <p>
+          <label for="gas-price">Gasoline price ($/gal)</label>
+          <input id="gas-price" name="gasPrice" type="number" inputmode="decimal" min="0.001" max="20" step="0.001" value="{{ breakEven.defaults.gasPrice }}" required>
+        </p>
+      </div>
+      <p class="calc-actions">
+        <button type="submit">Update the comparison</button>
+        <button type="button" id="reset-defaults">Restore dated defaults</button>
+      </p>
+    </form>
+    <p id="calc-errors" class="calc-errors" role="alert" hidden></p>
+    <p id="calc-live" class="visually-hidden" aria-live="polite"></p>
+
+    <div class="calc-results" id="calc-results">
+      <h3>Energy cost</h3>
+      <table class="calc-table">
+        <caption>Per-mile and monthly energy cost for the current scenario</caption>
+        <thead>
+          <tr>
+            <th scope="col">Vehicle</th>
+            <th scope="col">Cost per mile</th>
+            <th scope="col">Cost per month</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Electric trim</th>
+            <td id="out-ev-mile">{{ example.evPerMileDisplay }}</td>
+            <td id="out-ev-month">{{ example.evMonthlyDisplay }}</td>
+          </tr>
+          <tr>
+            <th scope="row">Gasoline car</th>
+            <td id="out-gas-mile">{{ example.gasPerMileDisplay }}</td>
+            <td id="out-gas-month">{{ example.gasMonthlyDisplay }}</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Blended electricity rate for this split: <strong id="out-blend">{{ example.blendedRateDisplay }} per kWh</strong>.</p>
+      <p id="out-gap">{% if example.monthlyGap >= 0 %}The electric trim’s monthly energy cost is {{ example.monthlyGapDisplay }} lower.{% else %}The electric trim’s monthly energy cost is {{ example.monthlyGapDisplay }} higher.{% endif %}</p>
+      <h3>Break-even public charging price</h3>
+      <p>This is the public price per kilowatt-hour that would make the two monthly energy costs equal, holding the home rate, the home-charging share, the miles, and the gasoline figures still.</p>
+      <p><strong id="out-public">{{ example.breakEvenPublicDisplay }} per kWh</strong></p>
+      <p id="out-public-note">The two energy costs match if public charging costs {{ example.breakEvenPublicDisplay }} per kWh. The entered public price is below that figure.</p>
+      <h3>Break-even home-charging share</h3>
+      <p>This is the home-charging share that would make the two monthly energy costs equal, holding both electricity prices, the miles, and the gasoline figures still.</p>
+      <p><strong id="out-home">{{ example.breakEvenHomeDisplay }} home charging</strong></p>
+      <p id="out-home-note">The two energy costs match when {{ example.breakEvenHomeDisplay }} of charging is at home. A higher home share lowers the electric trim’s energy cost.</p>
+    </div>
+  </section>
+
+  <section class="calc-share" aria-labelledby="share-heading">
+    <h2 id="share-heading">Share this scenario</h2>
+    <p>The link below stores the current inputs. Anyone who opens it sees the same comparison. The page address without a query string stays the calculator’s permanent URL.</p>
+    <p>
+      <label for="scenario-url">Scenario link</label>
+      <input id="scenario-url" type="text" readonly value="{{ '/ev-charging-break-even/' | absoluteUrl }}">
+    </p>
+    <p class="calc-actions">
+      <button type="button" id="copy-scenario">Copy scenario link</button>
+    </p>
+    <p id="copy-status" class="calc-copy-status" aria-live="polite"></p>
+  </section>
+
+  <section class="prose" aria-labelledby="method-heading">
+    <h2 id="method-heading">How the comparison is calculated</h2>
+    <p>The electric trim’s kilowatt-hours per mile are the EPA combined kWh/100 miles divided by 100. The blended electricity rate is the home rate times the home-charging share, plus the public price times the remaining share. Cost per mile is those two figures multiplied. Monthly cost is cost per mile times annual miles divided by 12.</p>
+    <p>The gasoline car’s cost per mile is the gasoline price divided by EPA combined mpg. Monthly gasoline cost uses the same miles.</p>
+    <p>The break-even public price solves for the public rate that sets the blended electricity rate equal to the gasoline cost per mile divided by kilowatt-hours per mile. The break-even home-charging share solves for the split that does the same job when both electricity prices stay as entered.</p>
+    <p>Cold weather, a heavy foot, roof cargo, and a battery that is not new can all change real energy use. EPA combined ratings are a common yardstick. They are not a prediction of one driver’s bill. Time-of-use tariffs, idle fees, session fees, and a free public charger are outside this arithmetic unless you fold them into the rates you type.</p>
+    <p>Home charging cost, UK prices, and charging speeds are covered in <a href="{{ '/articles/2026-10-26-ev-charging-cost/' | url }}">what it costs to charge an electric car at home</a>. What the U.S. label’s kWh/100 miles figure measures is in <a href="{{ '/articles/2026-10-29-epa-ev-label-range/' | url }}">the EV label explainer</a>. Level 1, Level 2, and DC fast charging are in <a href="{{ '/articles/2026-11-02-ev-charging-levels-explained/' | url }}">EV charging levels explained</a>.</p>
+  </section>
+
+  <section class="prose" aria-labelledby="example-heading">
+    <h2 id="example-heading">Worked example, without the form</h2>
+    <p>Take the dated defaults. The {{ example.evLabel }} is listed at {{ breakEven.defaults.kwhPer100 }} kWh/100 miles, so it uses {{ example.kwhPerMile }} kWh a mile. The {{ example.gasLabel }} is listed at {{ breakEven.defaults.mpg }} mpg. Annual miles are {{ breakEven.defaults.milesYear }}, or {{ example.milesMonth }} miles a month. Home charging is {{ breakEven.defaults.homeSharePct }} percent of miles at ${{ breakEven.defaults.homeRate }}/kWh. Public charging is the other 20 percent at ${{ breakEven.defaults.publicRate }}/kWh. Gasoline is ${{ breakEven.defaults.gasPrice }} a gallon.</p>
+    <p>The blended electricity rate is 0.80 × {{ breakEven.defaults.homeRate }} + 0.20 × {{ breakEven.defaults.publicRate }} = {{ example.blendedRateDisplay }} per kWh. Electric energy cost is {{ example.kwhPerMile }} × {{ example.blendedRate | round(5) }} = {{ example.evPerMileDisplay }} a mile, and {{ example.evMonthlyDisplay }} a month. Gasoline energy cost is {{ breakEven.defaults.gasPrice }} ÷ {{ breakEven.defaults.mpg }} = {{ example.gasPerMileDisplay }} a mile, and {{ example.gasMonthlyDisplay }} a month.</p>
+    <p>In that example the two monthly energy costs match if public charging costs {{ example.breakEvenPublicDisplay }} per kWh, or if {{ example.breakEvenHomeDisplay }} of charging is at home. Those two break-even figures answer different questions. One holds the split still. The other holds both electricity prices still.</p>
+    <p>A reader with JavaScript turned off can still read this example and the formulas above. The form needs JavaScript to recompute a new scenario and to write a share link.</p>
+  </section>
+
+  <section class="sources" aria-labelledby="sources-heading">
+    <h2 id="sources-heading">Sources</h2>
+    <ol>
+      {% for source in [breakEven.sources.epaGuide, breakEven.sources.epaFaq, breakEven.sources.eiaElectricity, breakEven.sources.eiaGasoline, breakEven.sources.aaaCharging] %}
+      <li>
+        <a href="{{ source.url }}">{{ source.title }}<span class="visually-hidden"> (external source)</span></a>
+        <span class="source-meta">
+          <span class="source-publisher">{{ source.publisher }}</span>
+          <span aria-hidden="true"> · </span>
+          <time datetime="{{ source.date }}">{{ source.date | displayDate }}</time>
+        </span>
+        <span class="source-note">{{ source.note }}</span>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+</article>
+<script src="{{ '/assets/js/break-even-calc.js' | url }}" defer></script>
+<script src="{{ '/assets/js/break-even.js' | url }}" defer></script>
