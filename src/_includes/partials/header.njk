@@ -36,6 +36,9 @@
         <li>
           <a href="{{ '/data/' | url }}"{% if page.url == ("/data/" | url) %} aria-current="page"{% endif %}>{% set iconName = "gauge" %}{% include "partials/section-icon.njk" %}EV data</a>
         </li>
+        <li>
+          <a href="{{ '/ev-charging-break-even/' | url }}"{% if page.url == ("/ev-charging-break-even/" | url) %} aria-current="page"{% endif %}>{% set iconName = "charging" %}{% include "partials/section-icon.njk" %}Break-even</a>
+        </li>
       </ul>
     </div>
   </nav>

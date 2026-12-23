@@ -2,7 +2,7 @@
 title: "What it costs to charge an electric car at home"
 seoTitle: "EV charging cost at home: U.S. and UK prices and speeds"
 date: 2026-10-26
-updatedAt: 2026-10-30
+updatedAt: 2026-12-23
 category: Charging
 news: false
 disclaimer: financial
@@ -104,5 +104,7 @@ On the charger itself, the [home-charging page](https://afdc.energy.gov/fuels/el
 Three official pages answer three different questions. EIA's 18.16 cents is the August 2026 U.S. residential average revenue per kilowatt-hour, released 23 October 2026, and EIA calls it a proxy. FuelEconomy.gov's $45.50 a month uses $0.13 per kilowatt-hour, 35 kilowatt-hours per 100 miles, and 12,000 miles a year, all at home. The data center's about $0.03 a mile and about $6 for a full charge use 10.7 cents and its 27 kilowatt-hour or 54 kilowatt-hour examples. The state averages that update names run from 8.91 cents in North Dakota to 29.02 cents in California, and it limits the high end to the contiguous United States. The $400 to $1,000 line is FuelEconomy.gov's range for a home charger unit. The electricity, the charger, and a public session are three bills. In Great Britain, Ofgem's 26.32 pence is a capped average for a default tariff paid by Direct Debit from 1 October to 31 December 2026, not a price for a fixed or EV tariff, and the Energy Saving Trust's £17 for 220 miles at home was published before that cap began.
 
 Those bills are separate from charging speed. The data center's typical bands are about 5 miles of range per hour at Level 1, about 25 at Level 2, and about 100 to 200 or more miles in 30 minutes on DC fast equipment it rates at up to 500 kilowatts. It says power still varies by vehicle and by state of charge, and that many vehicles on the road today cannot charge above 200 kilowatts. A company peak is not that typical band. The incentive lines say help may be available. They do not name an amount.
+
+A reader who wants to set an EPA kWh/100 miles figure beside a gasoline car’s mpg, with a home and public charging split, can use the [EV charging break-even calculator](/ev-charging-break-even/). That page compares energy cost only.
 
 More from the [Charging desk](/topics/charging/): [BMW's 460 kW iX5 demonstration](/articles/2026-10-26-bmw-ix5-460kw-charging/), [Chery's stated 1.44 MW charger](/articles/2026-10-24-chery-volt-dragon-charging/), [ChargePoint's U.S. DC fast ports](/articles/2026-10-24-chargepoint-us-dc-fast-ports/), and [cold weather and electric-car range](/articles/2026-10-25-ev-range-cold-weather/).

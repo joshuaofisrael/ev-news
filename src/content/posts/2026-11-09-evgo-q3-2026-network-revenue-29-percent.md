@@ -1,7 +1,7 @@
 ---
 title: EVgo Q3 charging revenue rises 29% to $72 million as stalls reach 5,530
 date: '2026-11-09'
-updatedAt: '2026-11-09'
+updatedAt: '2026-12-23'
 category: Charging
 summary: EVgo's charging network revenue grew 29% year over year in Q3 2026, but total
   revenue slipped 1% and net loss widened to $49.2 million. It also updated full-year
@@ -78,3 +78,5 @@ EVgo updated its full-year 2026 guidance to:
 ## LS Power proposal
 
 The release also says EVgo's board received an unsolicited, non-binding proposal on November 2 from LS Power Equity Advisors. LS Power offered $2.00 per share in cash for all Class A shares it does not already own. A special committee of independent directors is reviewing the offer, and EVgo said no decisions have been made.
+
+Network revenue is a company figure. A driver comparing a public session with gasoline can use the [EV charging break-even calculator](/ev-charging-break-even/), which asks for a public charging price and does not use EVgo's revenue.

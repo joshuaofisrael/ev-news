@@ -1,7 +1,7 @@
 ---
 title: 'Buying a Used EV: What Battery Health Means and How to Check It'
 date: '2026-11-11'
-updatedAt: '2026-11-11'
+updatedAt: '2026-12-23'
 category: Batteries
 summary: Battery health is the biggest question when buying a used electric car. What
   degradation is, how long EV batteries are expected to last, how warranties usually
@@ -110,5 +110,7 @@ Advice varies by battery chemistry, and some manufacturers give different chargi
 ## The short version
 
 Battery health is the main thing to assess on a used EV. Batteries lose capacity gradually. Federal estimates suggest 12 to 15 years of life in moderate climates, and many cars carry an 8-year/100,000-mile battery warranty. Before buying, get a diagnostic health report, check the warranty's start date, transferability and capacity coverage, review recalls and climate history, and make sure the remaining range fits how you drive.
+
+Range and energy use are related. A used car that needs more kilowatt-hours per mile will change the electricity side of an energy-cost comparison. The [EV charging break-even calculator](/ev-charging-break-even/) accepts a custom kWh/100 miles figure for that reason. It does not estimate battery replacement cost.
 
 [Source](https://afdc.energy.gov/fuels/electricity-benefits)

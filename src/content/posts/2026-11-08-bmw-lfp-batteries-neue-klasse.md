@@ -1,7 +1,7 @@
 ---
 title: BMW confirms LFP batteries for selected Neue Klasse EVs
 date: '2026-11-08'
-updatedAt: '2026-11-08'
+updatedAt: '2026-12-23'
 category: Batteries
 summary: BMW CEO Milan Nedeljković said on the Q3 2026 earnings call that lithium
   iron phosphate batteries will be added to some Neue Klasse EVs, chosen by vehicle
@@ -55,3 +55,5 @@ The China-only iX3 30L already uses an LFP pack, while the more expensive 40L an
 ## What is still unknown
 
 Nedeljković did not say which future models will get LFP or when such versions will arrive outside China. Buyers will need model-by-model specifications, including charging behaviour, before comparing battery options.
+
+Once a trim has an EPA kWh/100 miles rating, the [EV charging break-even calculator](/ev-charging-break-even/) can set that energy use beside a gasoline car. Chemistry alone does not decide the energy bill.

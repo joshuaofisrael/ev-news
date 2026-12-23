@@ -11,6 +11,9 @@ layout: layouts/section.njk
 ---
 {% set stories = collections.posts | whereCategory(desk.name) %}
 {% set emptyNote = "No story has been published in " ~ desk.name ~ " yet." %}
+{% if desk.slug == "charging" or desk.slug == "batteries" %}
+<p class="desk-tool">Compare an electric trim’s energy cost with a gasoline car on the <a href="{{ '/ev-charging-break-even/' | url }}">EV charging break-even calculator</a>.</p>
+{% endif %}
 {% include "partials/story-list.njk" %}
 <nav class="related" aria-label="Other desks">
   <h2>Other desks</h2>

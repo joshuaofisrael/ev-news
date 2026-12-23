@@ -89,6 +89,19 @@ test("NewsArticle publisher is EV News Desk and breadcrumbs escape text", () => 
     false,
   );
 
+  const calculator = buildGraph(
+    {
+      kind: "calculator",
+      title: "EV charging break-even",
+      summary: "Energy-cost comparison.",
+      page: { url: "/ev-charging-break-even/" },
+    },
+    site,
+  );
+  const app = calculator["@graph"].find((node) => node["@type"] === "WebApplication");
+  assert.equal(app.name, "EV charging break-even");
+  assert.equal(app.publisher["@id"], calculator["@graph"].find((node) => node["@type"] === "NewsMediaOrganization")["@id"]);
+
   const dash = buildGraph(
     {
       kind: "dashboard",
