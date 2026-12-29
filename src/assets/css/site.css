@@ -1831,6 +1831,7 @@ main:focus { outline: none; }
 .dash-basis-company { color: var(--green); background: var(--green-soft); }
 .dash-basis-independent { color: var(--link); background: var(--paper-deep); }
 .dash-basis-desk-sum { color: var(--ink); background: var(--banner); }
+.dash-basis-desk-calc { color: var(--ink); background: var(--paper-deep); }
 
 .dash-value { margin: 0; font-family: var(--sans); line-height: 1.1; }
 .dash-number { font-size: clamp(1.7rem, 4vw, 2.15rem); font-weight: 700; }
