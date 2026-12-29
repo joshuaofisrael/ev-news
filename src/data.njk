@@ -2,22 +2,22 @@
 layout: layouts/base.njk
 permalink: /data/
 title: EV data dashboard
-summary: "Sourced EV figures from published stories through 26 October 2026. Each number names its publisher and date. Not real-time, and not advice."
+summary: "November 2026 EV shares: France 47.1%, Germany 38.0%, EU 31.9%. Earlier months and third-quarter company figures stay for comparison."
 kind: dashboard
 date: 2026-10-23
-updatedAt: 2026-10-27
+updatedAt: 2026-12-29
 ---
 {% set view = dashboard | presentDashboard %}
 <header class="page-head">
   <h1>EV data dashboard</h1>
   <p class="last-updated">Last updated <time datetime="{{ view.updated }}">{{ view.updated | displayDate }}</time></p>
-  <p>Each figure below is already in a published story, and the story cites the page that printed it.</p>
-  <p>A <strong>company statement</strong> is the company’s own published figure. An <strong>independent source</strong> is a publisher other than the company. A <strong>sum of company figures</strong> is arithmetic this desk did from counts the company published; the source page did not print that result. The rule is on <a href="{{ '/sources-ethics/' | url }}">Sources &amp; Ethics</a>.</p>
+  <p>The latest monthly registration figures here are November 2026. December national counts were not yet published on 29 December 2026. Company results stay on the latest quarter those companies have reported.</p>
+  <p>A figure taken from a published story links that story, and the story cites the page that printed the number. A later official release is cited on the publisher’s own page. A <strong>company statement</strong> is the company’s own published figure. An <strong>independent source</strong> is a publisher other than the company. A <strong>sum of company figures</strong> is arithmetic this desk did from counts the company published; the source page did not print that result. A <strong>desk calculation</strong> is a share this desk divided from counts an official table printed. The rule is on <a href="{{ '/sources-ethics/' | url }}">Sources &amp; Ethics</a>.</p>
   <p class="dash-note">Figures are as published by the named sources on the dates shown. They are not real-time, and they are not advice.</p>
 </header>
 
 <section class="dash-section" aria-labelledby="dash-tiles-heading">
-  <h2 id="dash-tiles-heading">Figures</h2>
+  <h2 id="dash-tiles-heading">Latest figures</h2>
   <ul class="dash-tiles">
     {% for tile in view.tiles %}
     <li>
@@ -25,11 +25,29 @@ updatedAt: 2026-10-27
       <p class="dash-value"><span class="dash-number">{{ tile.display }}</span> <span class="dash-unit">{{ tile.unit }}</span></p>
       <p class="dash-label">{{ tile.label }}</p>
       {% if tile.note %}<p class="dash-tile-note">{{ tile.note }}</p>{% endif %}
-      <p class="dash-meta">As of <time datetime="{{ tile.asOf }}">{{ tile.asOf | displayDate }}</time>. <a href="{{ tile.sourceUrl }}">{{ tile.sourceName }}</a>. <a href="{{ ('/articles/' ~ tile.articleSlug ~ '/') | url }}">Source article</a>.</p>
+      <p class="dash-meta">As of <time datetime="{{ tile.asOf }}">{{ tile.asOf | displayDate }}</time>. <a href="{{ tile.sourceUrl }}">{{ tile.sourceName }}</a>{% if tile.articleSlug %}. <a href="{{ ('/articles/' ~ tile.articleSlug ~ '/') | url }}">Source article</a>{% endif %}.</p>
     </li>
     {% endfor %}
   </ul>
 </section>
+
+{% if view.historyTiles and view.historyTiles.length %}
+<section class="dash-section" aria-labelledby="dash-history-heading">
+  <h2 id="dash-history-heading">Earlier monthly figures</h2>
+  <p>These earlier readings stay on the page so a later month can be compared with the one before it. The October China figure marked as a forecast was published while that month was still open. The final October result is the separate 67.5 percent tile.</p>
+  <ul class="dash-tiles">
+    {% for tile in view.historyTiles %}
+    <li>
+      <p class="dash-basis dash-basis-{{ tile.basis }}">{{ tile.basisLabel }}</p>
+      <p class="dash-value"><span class="dash-number">{{ tile.display }}</span> <span class="dash-unit">{{ tile.unit }}</span></p>
+      <p class="dash-label">{{ tile.label }}</p>
+      {% if tile.note %}<p class="dash-tile-note">{{ tile.note }}</p>{% endif %}
+      <p class="dash-meta">As of <time datetime="{{ tile.asOf }}">{{ tile.asOf | displayDate }}</time>. <a href="{{ tile.sourceUrl }}">{{ tile.sourceName }}</a>{% if tile.articleSlug %}. <a href="{{ ('/articles/' ~ tile.articleSlug ~ '/') | url }}">Source article</a>{% endif %}.</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
 
 {% for chart in view.charts %}
 <section class="dash-section" aria-labelledby="chart-{{ chart.id }}">
@@ -74,7 +92,7 @@ updatedAt: 2026-10-27
       <span class="dash-basis dash-basis-{{ chart.rows[0].basis }}">{{ chart.basisLabel }}</span>
       Source: <a href="{{ chart.sourceUrl }}">{{ chart.sourceName }}</a>,
       as of <time datetime="{{ chart.asOf }}">{{ chart.asOf | displayDate }}</time>.
-      <a href="{{ ('/articles/' ~ chart.articleSlug ~ '/') | url }}">Source article</a>.
+      {% if chart.articleSlug %}<a href="{{ ('/articles/' ~ chart.articleSlug ~ '/') | url }}">Source article</a>.{% endif %}
       {% if chart.sourceNote %}<span class="dash-source-note">{{ chart.sourceNote }}</span>{% endif %}
     </figcaption>
   </figure>

@@ -629,17 +629,25 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   assert.match(dash, /"@type":"Dataset"/);
   assert.match(dash, /Last updated/);
   assert.match(dash, new RegExp(`datetime="${esc(dashboardData.updated)}"`));
-  for (const slug of new Set(dashboardData.figures.map((figure) => figure.articleSlug))) {
+  for (const slug of new Set(dashboardData.figures.map((figure) => figure.articleSlug).filter(Boolean))) {
     assert.match(dash, new RegExp(`/articles/${esc(slug)}/`), slug);
   }
   assert.match(dash, /They are not real-time, and they are not advice/);
   assert.match(dash, /Company statement/);
   assert.match(dash, /Independent source/);
   assert.match(dash, /Sum of company figures/);
+  assert.match(dash, /Desk calculation/);
+  assert.match(dash, /47\.1/);
+  assert.match(dash, /38\.0/);
+  assert.match(dash, /305,625/);
+  assert.match(dash, /72\.6/);
+  assert.match(dash, /82,852/);
   assert.match(dash, /486,532/);
   assert.match(dash, /23,029/);
   assert.match(dash, /98\.8/);
   assert.match(dash, /34\.5/);
+  assert.match(dash, /Earlier monthly figures/);
+  assert.match(dash, /https:\/\/www\.kba\.de\/DE\/Presse\/Pressemitteilungen\/Fahrzeugzulassungen\/2026\/pm48_2026_n_11_26_pm_komplett\.html/);
   assert.match(dash, /https:\/\/www\.kba\.de\/DE\/Presse\/Pressemitteilungen\/Fahrzeugzulassungen\/2026\/pm41_2026_n_09_26_pm_komplett\.html/);
   assert.match(dash, /<table/);
   assert.match(dash, /aria-hidden="true"/);
