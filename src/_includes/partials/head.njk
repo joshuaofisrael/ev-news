@@ -15,7 +15,7 @@
 {% else %}
 <meta name="robots" content="index, follow">
 {% endif %}
-<link rel="canonical" href="{{ page.url | absoluteUrl }}">
+<link rel="canonical" href="{{ (canonicalPath or page.url) | absoluteUrl }}">
 <link rel="icon" href="{{ '/assets/favicon.svg' | url }}" type="image/svg+xml">
 <link rel="icon" href="{{ '/assets/logo.png' | url }}" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="{{ '/assets/logo.png' | url }}">
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="{{ site.locale }}">
 <meta property="og:title" content="{{ (seoTitle or title) | pageTitle }}">
 <meta property="og:description" content="{{ (description or summary) | metaDescription }}">
-<meta property="og:url" content="{{ page.url | absoluteUrl }}">
+<meta property="og:url" content="{{ (canonicalPath or page.url) | absoluteUrl }}">
 {% if kind == "article" and not draft %}
 <meta property="og:type" content="article">
 <meta property="article:published_time" content="{{ page.date | isoDate }}">

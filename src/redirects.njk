@@ -1,0 +1,10 @@
+---
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+sitemapIgnore: true
+---
+# Legacy desk URLs now resolve to the topic hubs.
+{% for item in site.categories -%}
+/category/{{ item.slug }} /topics/{{ item.slug }}/ 301
+/category/{{ item.slug }}/ /topics/{{ item.slug }}/ 301
+{% endfor -%}

@@ -154,7 +154,8 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   assert.match(home, /class="charge-fill"/);
   assert.doesNotMatch(home, /assets\/images\/hero\.(avif|webp)/);
   assert.doesNotMatch(home, /Original illustration|AI-generated illustration/);
-  const charging = read("_site", "category/charging/index.html");
+  const charging = read("_site", "topics/charging/index.html");
+  const legacyCharging = read("_site", "category/charging/index.html");
   assert.doesNotMatch(charging, /assets\/images\/charging\.(avif|webp|svg)/);
   assert.doesNotMatch(charging, /Original illustration/);
   assert.match(home, /assets\/photos\/home-hero\.avif/);
@@ -192,6 +193,13 @@ test("production build omits drafts and the sources gate fails closed", { timeou
     assert.match(page, /rel="canonical" href="https:\/\/evnewsdesk\.com\//);
     assert.match(page, /application\/ld\+json/);
   }
+  assert.match(legacyCharging, /name="robots" content="noindex,follow"/);
+  assert.match(legacyCharging, /rel="canonical" href="https:\/\/evnewsdesk\.com\/topics\/charging\/"/);
+  assert.match(home, /href="\/data\/"/);
+  assert.match(home, /EV charging levels explained/);
+  assert.match(home, /What it costs to charge an electric car at home/);
+  assert.doesNotMatch(home, /Write it in Markdown under the content folder/);
+  assert.match(read("_site", "_redirects"), /\/category\/charging\/ \/topics\/charging\/ 301/);
   assert.match(home, /BreadcrumbList/);
   assert.match(home, /"@type":"FAQPage"/);
   assert.match(home, /https:\/\/x\.com\/TheCharismaCat1/);
@@ -279,11 +287,6 @@ test("production build omits drafts and the sources gate fails closed", { timeou
     `${site.url}/archive/`,
     `${site.url}/data/`,
     `${site.url}/dashboard/`,
-    `${site.url}/category/cars/`,
-    `${site.url}/category/batteries/`,
-    `${site.url}/category/charging/`,
-    `${site.url}/category/policy/`,
-    `${site.url}/category/industry/`,
     `${site.url}/topics/cars/`,
     `${site.url}/topics/batteries/`,
     `${site.url}/topics/charging/`,
@@ -293,7 +296,13 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   ]) {
     assert.match(sitemap, new RegExp(url.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   }
-  assert.doesNotMatch(sitemap, /Sample draft|404\.html/);
+  assert.doesNotMatch(sitemap, /Sample draft|404\.html|\/category\//);
+  const newestStamp = publishedPosts()
+    .map((post) => post.updatedAt || post.date)
+    .sort()
+    .at(-1);
+  const homeLoc = sitemap.match(/<loc>https:\/\/evnewsdesk\.com\/<\/loc>[\s\S]*?<\/url>/)[0];
+  assert.match(homeLoc, new RegExp(`<lastmod>${newestStamp}`));
   for (const loc of [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1])) {
     const pathname = new URL(loc).pathname;
     const relative = pathname.endsWith("/") ? `${pathname.slice(1)}index.html` : pathname.slice(1);
@@ -564,11 +573,17 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   }
   assert.ok(thinTags.length > 0);
   for (const desk of site.categories) {
-    for (const prefix of ["topics", "category"]) {
-      const deskHtml = read("_site", `${prefix}/${desk.slug}/index.html`);
-      assert.match(deskHtml, /name="robots" content="index, follow"/, desk.slug);
-      assert.equal(sitemap.includes(`<loc>${site.url}/${prefix}/${desk.slug}/</loc>`), true, desk.slug);
-    }
+    const topicHtml = read("_site", `topics/${desk.slug}/index.html`);
+    assert.match(topicHtml, /name="robots" content="index, follow"/, desk.slug);
+    assert.equal(sitemap.includes(`<loc>${site.url}/topics/${desk.slug}/</loc>`), true, desk.slug);
+    const categoryHtml = read("_site", `category/${desk.slug}/index.html`);
+    assert.match(categoryHtml, /name="robots" content="noindex,follow"/, desk.slug);
+    assert.match(
+      categoryHtml,
+      new RegExp(`rel="canonical" href="https://evnewsdesk\\.com/topics/${desk.slug}/"`),
+      desk.slug,
+    );
+    assert.equal(sitemap.includes(`<loc>${site.url}/category/${desk.slug}/</loc>`), false, desk.slug);
   }
   assert.doesNotMatch(built, /joshuaofisrael@gmail\.com/);
   assert.doesNotMatch(built, /data-ad-slot|class="adsbygoogle"|fundingchoices|cookieconsent/i);
