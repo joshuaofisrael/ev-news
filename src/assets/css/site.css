@@ -816,6 +816,16 @@ main:focus { outline: none; }
 
 .home-rail .process { counter-reset: step; }
 
+.home-rail .reference-list {
+  margin: 0.85rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.home-rail .reference-list a { font-weight: 650; }
+
 .breadcrumbs { margin: 0 0 1rem; font-size: 0.95rem; }
 
 .breadcrumbs ol { display: flex; flex-wrap: wrap; gap: 0.35rem 0.5rem; }

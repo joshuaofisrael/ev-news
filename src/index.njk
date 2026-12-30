@@ -71,14 +71,21 @@ updatedAt: 2026-10-27
     </section>
     <aside class="home-rail">
       {% include "partials/energy-divider.njk" %}
+      <section aria-labelledby="reference-heading">
+      <h2 id="reference-heading">{% set iconName = "gauge" %}{% include "partials/section-icon.njk" %} Reference</h2>
+      <p>The <a href="{{ '/data/' | url }}">EV data dashboard</a> lists figures already used in published stories. Each number names its publisher and date.</p>
+      <ul class="reference-list">
+        <li><a href="{{ '/articles/2026-11-02-ev-charging-levels-explained/' | url }}">EV charging levels explained</a></li>
+        <li><a href="{{ '/articles/2026-10-26-ev-charging-cost/' | url }}">What it costs to charge an electric car at home</a></li>
+        <li><a href="{{ '/articles/2026-10-29-epa-ev-label-range/' | url }}">What the U.S. electric-vehicle label measures</a></li>
+        <li><a href="{{ '/articles/2026-10-25-ev-range-cold-weather/' | url }}">Cold weather and electric-car range</a></li>
+        <li><a href="{{ '/articles/2026-11-11-used-ev-battery-health/' | url }}">Buying a used EV: what battery health means</a></li>
+        <li><a href="{{ '/articles/2026-11-11-electric-truck-classes/' | url }}">Electric truck classes explained</a></li>
+      </ul>
+      </section>
       <section aria-labelledby="publishing-heading">
-      <h2 id="publishing-heading">{% set iconName = "policy" %}{% include "partials/section-icon.njk" %} How a story gets published</h2>
-      <ol class="process">
-        <li>Write it in Markdown under the content folder.</li>
-        <li>Link each claim to a public source in the sentence it supports.</li>
-        <li>Add a sources list with title, URL, publisher, and date.</li>
-        <li>Remove draft status. The build stops if that list is missing.</li>
-      </ol>
+      <h2 id="publishing-heading">{% set iconName = "policy" %}{% include "partials/section-icon.njk" %} How a story is sourced</h2>
+      <p>Every published story lists public sources. A company figure is reported as that company’s statement unless another publisher confirms it. The rules are on <a href="{{ '/sources-ethics/' | url }}">Sources &amp; Ethics</a>. A factual error is corrected on the article; see <a href="{{ '/corrections/' | url }}">Corrections</a>.</p>
       </section>
     </aside>
   </div>
