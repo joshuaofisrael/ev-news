@@ -1,46 +1,70 @@
 ---
-title: "BMW's U.S. release says an iX5 60 xDrive can add up to 182 miles in 10 minutes at 460 kW"
-seoTitle: "BMW iX5 shows up to 460 kW charging with IONNA, Alpitronic"
-date: 2026-10-26
-updatedAt: 2026-10-26
+title: >-
+  BMW's U.S. release says an iX5 60 xDrive can add up to 182 miles in 10 minutes
+  at 460 kW
+seoTitle: 'BMW iX5 shows up to 460 kW charging with IONNA, Alpitronic'
+date: 2026-10-26T00:00:00.000Z
+updatedAt: 2026-10-26T00:00:00.000Z
 category: Charging
-summary: "BMW Group, IONNA, and Alpitronic said on 20 October that they showed high-power charging for a BMW iX5 60 xDrive in Southern California, at up to 460 kW. The U.S. and global releases do not match on pack size or miles added in 10 minutes, and BMW says the hardware is not for sale in the U.S."
-description: "BMW's U.S. release says an iX5 60 xDrive can add up to 182 miles in 10 minutes at 460 kW. The global release prints 226 miles."
+summary: >-
+  BMW Group, IONNA, and Alpitronic said on 20 October that they showed
+  high-power charging for a BMW iX5 60 xDrive in Southern California, at up to
+  460 kW. The U.S. and global releases do not match on pack size or miles added
+  in 10 minutes, and BMW says the hardware is not for sale in the U.S.
+description: >-
+  BMW's U.S. release says an iX5 60 xDrive can add up to 182 miles in 10 minutes
+  at 460 kW. The global release prints 226 miles.
 tags:
   - bmw
   - charging
   - ionna
 hero:
   src: ix5-460kw-hero
-  alt: "A silver sport-utility vehicle parked at a DC fast charger, with palm trees behind it and no readable badges"
+  alt: >-
+    A silver sport-utility vehicle parked at a DC fast charger, with palm trees
+    behind it and no readable badges
   width: 1280
   height: 720
 images:
   - src: ix5-460kw-plug
-    alt: "A charging connector seated in the port of a light-colored vehicle, with no brand marks visible"
+    alt: >-
+      A charging connector seated in the port of a light-colored vehicle, with
+      no brand marks visible
     after: 3
     width: 1280
     height: 720
   - src: ix5-460kw-cells
-    alt: "Rows of cylindrical battery cells in a module on a workbench, with no readable labels"
+    alt: >-
+      Rows of cylindrical battery cells in a module on a workbench, with no
+      readable labels
     after: 7
     width: 1280
     height: 720
 sources:
-  - title: "BMW Group, IONNA and Alpitronic Join Forces to Demonstrate High-Power Charging: Up to 460 kW for the New BMW iX5 60 xDrive."
-    url: "https://www.press.bmwgroup.com/usa/article/detail/T0462001EN_US/bmw-group-ionna-and-alpitronic-join-forces-to-demonstrate-high-power-charging:-up-to-460-kw-for-the-new-bmw-ix5-60-xdrive?language=en_US"
-    publisher: "BMW Group"
-    date: 2026-10-20
-  - title: "BMW Group, IONNA and Alpitronic join forces to demonstrate High-Power-Charging: up to 460 kW for the new BMW iX5 60 xDrive"
-    url: "https://www.press.bmwgroup.com/global/article/detail/T0461971EN/bmw-group-ionna-and-alpitronic-join-forces-to-demonstrate-high-power-charging:-up-to-460-kw-for-the-new-bmw-ix5-60-xdrive?language=en"
-    publisher: "BMW Group"
-    date: 2026-10-20
-  - title: "THE NEW BMW iX5"
-    url: "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix5.html"
-    publisher: "BMW USA"
-    date: 2026-10-26
+  - title: >-
+      BMW Group, IONNA and Alpitronic Join Forces to Demonstrate High-Power
+      Charging: Up to 460 kW for the New BMW iX5 60 xDrive.
+    url: >-
+      https://www.press.bmwgroup.com/usa/article/detail/T0462001EN_US/bmw-group-ionna-and-alpitronic-join-forces-to-demonstrate-high-power-charging:-up-to-460-kw-for-the-new-bmw-ix5-60-xdrive?language=en_US
+    publisher: BMW Group
+    date: 2026-10-20T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      BMW Group, IONNA and Alpitronic join forces to demonstrate
+      High-Power-Charging: up to 460 kW for the new BMW iX5 60 xDrive
+    url: >-
+      https://www.press.bmwgroup.com/global/article/detail/T0461971EN/bmw-group-ionna-and-alpitronic-join-forces-to-demonstrate-high-power-charging:-up-to-460-kw-for-the-new-bmw-ix5-60-xdrive?language=en
+    publisher: BMW Group
+    date: 2026-10-20T00:00:00.000Z
+    kind: secondary
+  - title: THE NEW BMW iX5
+    url: 'https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix5.html'
+    publisher: BMW USA
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 BMW Group, IONNA, and Alpitronic said they demonstrated high-power charging for the new BMW iX5 60 xDrive at an international media event in Southern California. In the [U.S. press release](https://www.press.bmwgroup.com/usa/article/detail/T0462001EN_US/bmw-group-ionna-and-alpitronic-join-forces-to-demonstrate-high-power-charging:-up-to-460-kw-for-the-new-bmw-ix5-60-xdrive?language=en_US) dated 20 October 2026, BMW says faster charging for that model means up to 460 kW of peak DC power, up to 182 miles added in 10 minutes, and a 144 kWh net pack that goes from 10 to 80 percent in 22 minutes. The 182-mile figure is labeled EPA. A footnote marks both that figure and the 22-minute figure as estimates based on BMW AG testing using EPA test procedures. The same release says the 460 kW experience is a technology demonstration and does not represent charging hardware commercially available in the United States today.
 
 The [global English release](https://www.press.bmwgroup.com/global/article/detail/T0461971EN/bmw-group-ionna-and-alpitronic-join-forces-to-demonstrate-high-power-charging:-up-to-460-kw-for-the-new-bmw-ix5-60-xdrive?language=en), also dated 20 October and datelined Laguna Hills, uses the same peak and the same 22 minutes from 10 to 80 percent. It does not match the U.S. page on the other two numbers. It says the net pack is 141 kWh, and that 10 minutes can add up to 226 miles, which it also prints as 363 km, on the WLTP cycle. It does not call those figures EPA estimates. It repeats that the 460 kW experience is a technology demonstration and is not charging hardware commercially available in the U.S. today. This desk opened both pages on 26 October. The gap is between two BMW releases, not between BMW and an outside measurement.

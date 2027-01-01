@@ -1,38 +1,52 @@
 ---
-title: "Porsche's three electric lines add up to 38,730 deliveries through September"
-seoTitle: "Porsche EV deliveries: 38,730 through September"
-date: 2026-10-23
-updatedAt: 2026-10-25
+title: 'Porsche''s three electric lines add up to 38,730 deliveries through September'
+seoTitle: 'Porsche EV deliveries: 38,730 through September'
+date: 2026-10-23T00:00:00.000Z
+updatedAt: 2026-10-25T00:00:00.000Z
 category: Cars
-summary: "Porsche's 9 October delivery release does not print a single electric total. The Macan Electric, Taycan, and Cayenne Electric figures in that release add up to 38,730 of the 178,532 cars delivered worldwide."
-description: "Porsche's 9 October release does not print one electric total. Macan Electric, Taycan, and Cayenne Electric add up to 38,730 of 178,532 deliveries."
+summary: >-
+  Porsche's 9 October delivery release does not print a single electric total.
+  The Macan Electric, Taycan, and Cayenne Electric figures in that release add
+  up to 38,730 of the 178,532 cars delivered worldwide.
+description: >-
+  Porsche's 9 October release does not print one electric total. Macan Electric,
+  Taycan, and Cayenne Electric add up to 38,730 of 178,532 deliveries.
 tags:
   - porsche
   - deliveries
 hero:
   src: porsche-ev-hero
-  alt: "A dark electric sport sedan on a wet road at dusk, with no people in the frame"
-  caption: "AI-generated image"
+  alt: >-
+    A dark electric sport sedan on a wet road at dusk, with no people in the
+    frame
+  caption: AI-generated image
   width: 1280
   height: 720
 images:
   - src: porsche-ev-delivery
-    alt: "A row of light-colored electric cars in an indoor holding area, with a figure beside the far car"
-    caption: "AI-generated image"
+    alt: >-
+      A row of light-colored electric cars in an indoor holding area, with a
+      figure beside the far car
+    caption: AI-generated image
     width: 1280
     height: 720
   - src: porsche-ev-nose
-    alt: "The front of a dark electric sport sedan on wet pavement at dusk, with no people in the frame"
-    caption: "AI-generated image"
+    alt: >-
+      The front of a dark electric sport sedan on wet pavement at dusk, with no
+      people in the frame
+    caption: AI-generated image
     width: 1280
     height: 720
 sources:
-  - title: "Porsche delivers 178,532 cars worldwide in the first nine months of 2026"
-    url: "https://newsroom.porsche.com/en/2026/company/porsche-deliveries-third-quarter-2026-43480.html"
-    publisher: "Porsche Newsroom"
-    date: 2026-10-09
+  - title: 'Porsche delivers 178,532 cars worldwide in the first nine months of 2026'
+    url: >-
+      https://newsroom.porsche.com/en/2026/company/porsche-deliveries-third-quarter-2026-43480.html
+    publisher: Porsche Newsroom
+    date: 2026-10-09T00:00:00.000Z
+    kind: primary
+verification: announced
+disclaimer: financial
 ---
-
 Porsche delivered 38,730 battery-electric cars worldwide in the first nine months of 2026, if you add the three electric lines in its own delivery release. The [Porsche Newsroom report dated 9 October 2026](https://newsroom.porsche.com/en/2026/company/porsche-deliveries-third-quarter-2026-43480.html) does not print that sum. It does print the parts: 23,029 fully electric Macans, 8,699 Taycans, and 7,002 all-electric Cayennes. Those three figures add up to 38,730. Set against the 178,532 cars Porsche says it delivered worldwide in the same period, that is 21.7 percent when the two numbers are divided and rounded to one decimal place.
 
 The release's headline number is the all-powertrain total. Dr. Ing. h.c. F. Porsche AG delivered 178,532 cars, compared with 212,509 in the first nine months of 2025. Porsche says deliveries were down 16 percent, the same rate it reported at the half-year mark, and that third-quarter deliveries followed the pattern of the first half. The company says it is sticking to a value-oriented sales approach and a balance between supply and demand.

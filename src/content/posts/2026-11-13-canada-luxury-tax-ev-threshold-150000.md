@@ -1,42 +1,60 @@
 ---
-title: Canada proposes raising the luxury tax threshold for EVs to $150,000
+title: 'Canada proposes raising the luxury tax threshold for EVs to $150,000'
 date: '2026-11-13T13:45:00.000Z'
 updatedAt: '2026-11-13T13:45:00.000Z'
 category: Policy
-summary: Ottawa says fully electric and hydrogen vehicles priced up to C$150,000 would escape the luxury tax from 13 November, subject to Parliament. Other vehicles stay at C$100,000.
-description: Ottawa says fully electric and hydrogen vehicles priced up to C$150,000 would escape the luxury tax from 13 November, subject to Parliament. Other vehicles stay at C$100,000.
+summary: >-
+  Ottawa says fully electric and hydrogen vehicles priced up to C$150,000 would
+  escape the luxury tax from 13 November, subject to Parliament. Other vehicles
+  stay at C$100,000.
+description: >-
+  Ottawa says fully electric and hydrogen vehicles priced up to C$150,000 would
+  escape the luxury tax from 13 November, subject to Parliament. Other vehicles
+  stay at C$100,000.
 tags:
-- canada
-- policy
-- tax
+  - canada
+  - policy
+  - tax
 author: EV News Desk
 hero:
   src: canada-luxury-tax-ev-threshold-150000-hero
-  alt: Blank policy binders and a laptop with an abstract chart on a desk overlooking a government building
+  alt: >-
+    Blank policy binders and a laptop with an abstract chart on a desk
+    overlooking a government building
   width: 1280
   height: 720
 images:
-- src: canada-luxury-tax-ev-threshold-150000-1
-  alt: 'Close crop: Blank policy binders and a laptop with an abstract chart on a desk overlooking a government building'
-  after: 2
-  width: 1280
-  height: 720
-- src: canada-luxury-tax-ev-threshold-150000-2
-  alt: 'Wider view: Blank policy binders and a laptop with an abstract chart on a desk overlooking a government building'
-  after: 4
-  width: 1280
-  height: 720
+  - src: canada-luxury-tax-ev-threshold-150000-1
+    alt: >-
+      Close crop: Blank policy binders and a laptop with an abstract chart on a
+      desk overlooking a government building
+    after: 2
+    width: 1280
+    height: 720
+  - src: canada-luxury-tax-ev-threshold-150000-2
+    alt: >-
+      Wider view: Blank policy binders and a laptop with an abstract chart on a
+      desk overlooking a government building
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Government of Canada adjusts the taxable value threshold for zero-emission vehicles
-  url: https://www.canada.ca/en/department-finance/news/2026/11/government-of-canada-adjusts-the-taxable-value-threshold-for-zero-emission-vehicles.html
-  publisher: Department of Finance Canada
-  date: '2026-11-12'
-- title: Canada proposes higher luxury tax threshold for EVs
-  url: https://driveteslacanada.ca/news/luxury-tax-ev-threshold-150000/
-  publisher: Drive Tesla Canada
-  date: '2026-11-12'
+  - title: >-
+      Government of Canada adjusts the taxable value threshold for zero-emission
+      vehicles
+    url: >-
+      https://www.canada.ca/en/department-finance/news/2026/11/government-of-canada-adjusts-the-taxable-value-threshold-for-zero-emission-vehicles.html
+    publisher: Department of Finance Canada
+    date: '2026-11-12'
+    kind: secondary
+  - title: Canada proposes higher luxury tax threshold for EVs
+    url: 'https://driveteslacanada.ca/news/luxury-tax-ev-threshold-150000/'
+    publisher: Drive Tesla Canada
+    date: '2026-11-12'
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Canada's federal government wants to take more electric cars out of its luxury tax. Finance Minister François-Philippe Champagne announced on 12 November a proposal to raise the price threshold at which the tax applies to fully electric and hydrogen-powered vehicles from C$100,000 to C$150,000, [the Department of Finance said](https://www.canada.ca/en/department-finance/news/2026/11/government-of-canada-adjusts-the-taxable-value-threshold-for-zero-emission-vehicles.html). The change would take effect on 13 November, subject to later approval by Parliament.
 
 All other vehicles would stay at the existing C$100,000 threshold. The department said the move recognises the higher upfront cost of zero-emission vehicles.

@@ -3,16 +3,18 @@ title: 'Buying a Used EV: What Battery Health Means and How to Check It'
 date: '2026-11-11'
 updatedAt: '2026-11-11'
 category: Batteries
-summary: Battery health is the biggest question when buying a used electric car. What
-  degradation is, how long EV batteries are expected to last, how warranties usually
-  work, and what to check before you buy.
-description: Battery health is the biggest question when buying a used electric car.
-  What degradation is, how long EV batteries are expected to last, how warranties
+summary: >-
+  Battery health is the biggest question when buying a used electric car. What
+  degradation is, how long EV batteries are expected to last, how warranties
+  usually work, and what to check before you buy.
+description: >-
+  Battery health is the biggest question when buying a used electric car. What
+  degradation is, how long EV batteries are expected to last, how warranties
   usually work, and what to check before you buy.
 tags:
-- used evs
-- battery health
-- explainer
+  - used evs
+  - battery health
+  - explainer
 author: EV News Desk
 hero:
   src: used-ev-battery-health-hero
@@ -20,38 +22,49 @@ hero:
   width: 1280
   height: 720
 images:
-- src: used-ev-battery-health-1
-  alt: 'Close crop: Gloved hands inspecting cylindrical EV battery cells on a metal
-    lab tray'
-  after: 2
-  width: 1280
-  height: 720
-- src: used-ev-battery-health-2
-  alt: 'Wider view: Gloved hands inspecting cylindrical EV battery cells on a metal
-    lab tray'
-  after: 4
-  width: 1280
-  height: 720
+  - src: used-ev-battery-health-1
+    alt: >-
+      Close crop: Gloved hands inspecting cylindrical EV battery cells on a
+      metal lab tray
+    after: 2
+    width: 1280
+    height: 720
+  - src: used-ev-battery-health-2
+    alt: >-
+      Wider view: Gloved hands inspecting cylindrical EV battery cells on a
+      metal lab tray
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'US DOE Alternative Fuels Data Center: Electric Vehicle Benefits and Considerations'
-  url: https://afdc.energy.gov/fuels/electricity-benefits
-  publisher: afdc.energy.gov
-  date: '2026-11-11'
-- title: 'US DOE Alternative Fuels Data Center: Maintenance and Safety of Electric
-    Vehicles'
-  url: https://afdc.energy.gov/vehicles/electric-maintenance
-  publisher: afdc.energy.gov
-  date: '2026-11-11'
-- title: 'New Jersey DEP: Used Electric Vehicle Buyers Guide (PDF)'
-  url: https://dep.nj.gov/wp-content/uploads/drivegreen/pdf/used-evs-info-flyer.pdf
-  publisher: dep.nj.gov
-  date: '2026-11-11'
-- title: 'FuelEconomy.gov: All-Electric Vehicles'
-  url: https://www.fueleconomy.gov/feg/evtech.shtml
-  publisher: fueleconomy.gov
-  date: '2026-11-11'
+  - title: >-
+      US DOE Alternative Fuels Data Center: Electric Vehicle Benefits and
+      Considerations
+    url: 'https://afdc.energy.gov/fuels/electricity-benefits'
+    publisher: afdc.energy.gov
+    date: '2026-11-11'
+    kind: primary
+  - title: >-
+      US DOE Alternative Fuels Data Center: Maintenance and Safety of Electric
+      Vehicles
+    url: 'https://afdc.energy.gov/vehicles/electric-maintenance'
+    publisher: afdc.energy.gov
+    date: '2026-11-11'
+    kind: primary
+  - title: 'New Jersey DEP: Used Electric Vehicle Buyers Guide (PDF)'
+    url: >-
+      https://dep.nj.gov/wp-content/uploads/drivegreen/pdf/used-evs-info-flyer.pdf
+    publisher: dep.nj.gov
+    date: '2026-11-11'
+    kind: primary
+  - title: 'FuelEconomy.gov: All-Electric Vehicles'
+    url: 'https://www.fueleconomy.gov/feg/evtech.shtml'
+    publisher: fueleconomy.gov
+    date: '2026-11-11'
+    kind: primary
+verification: announced
+disclaimer: financial
 ---
-
 With a used petrol car, the big worry is the engine. With a used electric car, it is the **battery**. The battery is the most expensive single component in an EV. It gradually loses capacity with age and use, and its condition decides how much range you will actually get. The good news is that EV batteries are built to last a long time, and you can check their condition before you buy.
 
 ## What "battery health" means

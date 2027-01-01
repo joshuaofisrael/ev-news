@@ -1,11 +1,18 @@
 ---
-title: "Volkswagen France lists the ID. Cross from €27,995; French outlets report a 37 kWh LFP version against a 52 kWh NMC version from €37,800"
-seoTitle: "VW ID. Cross in France from €27,995: LFP and NMC packs"
-date: 2026-10-25
-updatedAt: 2026-10-25
+title: >-
+  Volkswagen France lists the ID. Cross from €27,995; French outlets report a 37
+  kWh LFP version against a 52 kWh NMC version from €37,800
+seoTitle: 'VW ID. Cross in France from €27,995: LFP and NMC packs'
+date: 2026-10-25T00:00:00.000Z
+updatedAt: 2026-10-25T00:00:00.000Z
 category: Cars
-summary: "Volkswagen France lists the ID. Cross from €27,995 and a range of up to 426 km. Frandroid and L'Auto-Journal report that the entry car uses a 37 kWh LFP pack, and that the 52 kWh NMC version still starts at €37,800."
-description: "Volkswagen France lists the ID. Cross from €27,995 and up to 426 km. French outlets report a 37 kWh LFP car and a 52 kWh NMC version from €37,800."
+summary: >-
+  Volkswagen France lists the ID. Cross from €27,995 and a range of up to 426
+  km. Frandroid and L'Auto-Journal report that the entry car uses a 37 kWh LFP
+  pack, and that the 52 kWh NMC version still starts at €37,800.
+description: >-
+  Volkswagen France lists the ID. Cross from €27,995 and up to 426 km. French
+  outlets report a 37 kWh LFP car and a 52 kWh NMC version from €37,800.
 tags:
   - volkswagen
   - id-cross
@@ -13,35 +20,49 @@ tags:
   - batteries
 hero:
   src: idcross-lfp-hero
-  alt: "A grey compact crossover parked in a European city square with stone buildings behind it, and no readable badges"
+  alt: >-
+    A grey compact crossover parked in a European city square with stone
+    buildings behind it, and no readable badges
   width: 1280
   height: 720
 images:
   - src: idcross-lfp-cells
-    alt: "Blue rectangular battery cells standing in rows on a dark table, with no labels"
+    alt: >-
+      Blue rectangular battery cells standing in rows on a dark table, with no
+      labels
     after: 4
     width: 1280
     height: 720
   - src: idcross-lfp-charging
-    alt: "A grey crossover parked at a home wallbox at dusk, with a cable running to the car and no people in the frame"
+    alt: >-
+      A grey crossover parked at a home wallbox at dusk, with a cable running to
+      the car and no people in the frame
     after: 7
     width: 1280
     height: 720
 sources:
-  - title: "Nouveau ID. Cross 100% électrique"
-    url: "https://www.volkswagen.fr/fr/modeles-et-configurateur/id-cross.html"
-    publisher: "Volkswagen France"
-    date: 2026-10-25
-  - title: "Volkswagen ID. Cross : 9 800 € de moins grâce à une batterie LFP, mais à quelles concessions ?"
-    url: "https://www.frandroid.com/marques/volkswagen/3290343_volkswagen-id-cross-9-800-e-de-moins-grace-a-une-batterie-lfp-mais-a-quelles-concessions"
-    publisher: "Frandroid"
-    date: 2026-10-19
-  - title: "Volkswagen brade son nouvel ID.Cross de près de 10 000 € !"
-    url: "https://www.autojournal.fr/environnement/voitures-electriques/volkswagen-brade-son-nouvel-id-cross-de-pres-de-10-000-e-429019.html"
-    publisher: "L'Auto-Journal"
-    date: 2026-10-19
+  - title: Nouveau ID. Cross 100% électrique
+    url: 'https://www.volkswagen.fr/fr/modeles-et-configurateur/id-cross.html'
+    publisher: Volkswagen France
+    date: 2026-10-25T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Volkswagen ID. Cross : 9 800 € de moins grâce à une batterie LFP, mais à
+      quelles concessions ?
+    url: >-
+      https://www.frandroid.com/marques/volkswagen/3290343_volkswagen-id-cross-9-800-e-de-moins-grace-a-une-batterie-lfp-mais-a-quelles-concessions
+    publisher: Frandroid
+    date: 2026-10-19T00:00:00.000Z
+    kind: secondary
+  - title: Volkswagen brade son nouvel ID.Cross de près de 10 000 € !
+    url: >-
+      https://www.autojournal.fr/environnement/voitures-electriques/volkswagen-brade-son-nouvel-id-cross-de-pres-de-10-000-e-429019.html
+    publisher: L'Auto-Journal
+    date: 2026-10-19T00:00:00.000Z
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Volkswagen France lists the ID. Cross from 27,995 euros including tax. The [model page](https://www.volkswagen.fr/fr/modeles-et-configurateur/id-cross.html) says that is the Trend price, that range is up to 426 km depending on the battery, and that maximum charging power is 88 kW and 105 kW. It says the 52 kWh battery goes from 10 percent to 80 percent in about 24 minutes on a 105 kW charger, and that home charging can reach 11 kW. The boot is 475 litres, with 102 litres under the floor and up to 25 litres in front. Towing is up to 1,200 kg depending on the version, with a 75 kg nose weight. Trend, Life, and Style are open for orders. The page puts the car on MEB+ and lists vehicle-to-load output of up to 3.6 kW. A footnote dates 52 kWh WLTP consumption, 14.4 to 19.2 kWh per 100 km, to 15 July 2026. The page itself shows no publication day. This desk recorded it on 25 October 2026. It does not name a 37 kWh pack, lithium iron phosphate, nickel manganese cobalt, or 37,800 euros.
 
 [Frandroid](https://www.frandroid.com/marques/volkswagen/3290343_volkswagen-id-cross-9-800-e-de-moins-grace-a-une-batterie-lfp-mais-a-quelles-concessions) and [L'Auto-Journal](https://www.autojournal.fr/environnement/voitures-electriques/volkswagen-brade-son-nouvel-id-cross-de-pres-de-10-000-e-429019.html), both on 19 October 2026, supply the chemistry and the second price. Both say the car had been offered only with a 52 kWh pack from 37,800 euros, and that a version orderable in France since mid-October starts at 27,995 euros. Both say the cheaper pack is 37 kWh and uses LFP, lithium iron phosphate, and that the 52 kWh pack uses NMC, nickel manganese cobalt. Both put the gap at 9,805 euros. Frandroid says the 27,995 euro car is already visible in Volkswagen's configurator. The 27,995 euro entry price is the figure on Volkswagen France's page. The 37 kWh capacity, the LFP and NMC labels, and the 37,800 euro price are what the two outlets report. They are not sentences on the model page this desk opened.

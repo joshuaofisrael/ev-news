@@ -1,48 +1,67 @@
 ---
-title: 'Ford is "officially in the battery business": its first Michigan-made LFP cells ship to Fathom prototypes'
+title: >-
+  Ford is "officially in the battery business": its first Michigan-made LFP
+  cells ship to Fathom prototypes
 date: '2026-11-19T14:15:00.000Z'
 updatedAt: '2026-11-19T14:15:00.000Z'
 category: Batteries
-summary: Cells from the Marshall plant, built with technology licensed from CATL, are shipping to Louisville for Fathom pickup prototypes. Ford says the plant can make 40 cells a minute once it ramps up.
-description: Cells from the Marshall plant, built with technology licensed from CATL, are shipping to Louisville for Fathom pickup prototypes. Ford says the plant can make 40 cells a minute once it ramps up.
+summary: >-
+  Cells from the Marshall plant, built with technology licensed from CATL, are
+  shipping to Louisville for Fathom pickup prototypes. Ford says the plant can
+  make 40 cells a minute once it ramps up.
+description: >-
+  Cells from the Marshall plant, built with technology licensed from CATL, are
+  shipping to Louisville for Fathom pickup prototypes. Ford says the plant can
+  make 40 cells a minute once it ramps up.
 tags:
-- ford
-- lfp
-- battery-cells
-- catl
-- ford-fathom
+  - ford
+  - lfp
+  - battery-cells
+  - catl
+  - ford-fathom
 author: EV News Desk
 hero:
   src: ford-lfp-cells-marshall-michigan-shipping-fathom-prototypes-hero
-  alt: Battery pack and cells moving along a robotic factory line, no people, logos or readable text
+  alt: >-
+    Battery pack and cells moving along a robotic factory line, no people, logos
+    or readable text
   width: 1280
   height: 720
 images:
-- src: ford-lfp-cells-marshall-michigan-shipping-fathom-prototypes-1
-  alt: 'Close crop: Battery pack and cells moving along a robotic factory line, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: ford-lfp-cells-marshall-michigan-shipping-fathom-prototypes-2
-  alt: 'Wider view: Battery pack and cells moving along a robotic factory line, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: ford-lfp-cells-marshall-michigan-shipping-fathom-prototypes-1
+    alt: >-
+      Close crop: Battery pack and cells moving along a robotic factory line, no
+      people, logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: ford-lfp-cells-marshall-michigan-shipping-fathom-prototypes-2
+    alt: >-
+      Wider view: Battery pack and cells moving along a robotic factory line, no
+      people, logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Jim Farley on X: Ford is officially in the battery business'
-  url: https://x.com/jimfarley98/status/2123114023810166928
-  publisher: Jim Farley on X
-  date: '2026-11-18'
-- title: Ford starts U.S. battery cell production using Chinese tech
-  url: https://www.cnbc.com/2026/11/18/ford-us-battery-cells-catl-tech.html
-  publisher: CNBC
-  date: '2026-11-18'
-- title: Ford delivers first LFP batteries for test fitting in Fathom prototypes
-  url: https://www.electrive.com/2026/11/19/ford-delivers-first-lfp-batteries-for-test-fitting-in-fathom-prototypes/
-  publisher: electrive
-  date: '2026-11-19'
+  - title: 'Jim Farley on X: Ford is officially in the battery business'
+    url: 'https://x.com/jimfarley98/status/2123114023810166928'
+    publisher: Jim Farley on X
+    date: '2026-11-18'
+    kind: secondary
+  - title: Ford starts U.S. battery cell production using Chinese tech
+    url: 'https://www.cnbc.com/2026/11/18/ford-us-battery-cells-catl-tech.html'
+    publisher: CNBC
+    date: '2026-11-18'
+    kind: secondary
+  - title: Ford delivers first LFP batteries for test fitting in Fathom prototypes
+    url: >-
+      https://www.electrive.com/2026/11/19/ford-delivers-first-lfp-batteries-for-test-fitting-in-fathom-prototypes/
+    publisher: electrive
+    date: '2026-11-19'
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Ford has started making lithium iron phosphate (LFP) battery cells at its BlueOval Battery Park in Marshall, Michigan, and the first cells are on their way to its Louisville Assembly Plant. "Ford is officially in the battery business," chief executive Jim Farley [wrote on X](https://x.com/jimfarley98/status/2123114023810166928) on Wednesday.
 
 ## What Farley said

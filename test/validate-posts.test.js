@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
   inlineCitationWarning,
+  validateAccuracyControls,
   validateArticleImages,
   validateImageCredit,
   validatePostsDir,
@@ -148,18 +149,75 @@ test("published posts need a known category and an inline citation warning is se
     date: "2026-10-22",
     category: "Not a desk",
     summary: "Not a news article.",
+    verification: "reported",
     sources: [
       {
         title: "Electric Vehicle Myths",
         url: "https://www.epa.gov/greenvehicles/electric-vehicle-myths",
         publisher: "U.S. Environmental Protection Agency",
         date: "2026-06-10",
+        kind: "primary",
       },
     ],
   });
   assert.match(messages.join(" "), /category/);
   assert.match(messages.join(" "), /updatedAt/);
   assert.equal(inlineCitationWarning("See the [EPA page](https://www.epa.gov/)."), null);
+});
+
+test("verification and financial claim controls fail closed", () => {
+  assert.match(validateAccuracyControls({ title: "A story" }).join(" "), /verification/);
+  assert.match(
+    validateAccuracyControls({
+      title: "Price cut to $40,000",
+      summary: "MSRP drops",
+      verification: "reported",
+    }).join(" "),
+    /disclaimer: financial/,
+  );
+  assert.match(
+    validateAccuracyControls({
+      title: "Deal guaranteed",
+      summary: "will definitely save money",
+      verification: "reported",
+      disclaimer: "financial",
+    }).join(" "),
+    /guarantee/,
+  );
+  assert.match(
+    validateAccuracyControls({
+      title: "Launch",
+      summary: "A report",
+      verification: "confirmed",
+      sources: [
+        {
+          title: "Trade post",
+          url: "https://electrek.co/example",
+          publisher: "Electrek",
+          date: "2026-11-01",
+          kind: "secondary",
+        },
+      ],
+    }).join(" "),
+    /primary official source/,
+  );
+  assert.deepEqual(
+    validateAccuracyControls({
+      title: "EPA updates EV myths page",
+      summary: "A report with no price or incentive figure",
+      verification: "confirmed",
+      sources: [
+        {
+          title: "EPA page",
+          url: "https://www.epa.gov/greenvehicles/electric-vehicle-myths",
+          publisher: "EPA",
+          date: "2026-06-10",
+          kind: "primary",
+        },
+      ],
+    }),
+    [],
+  );
 });
 
 test("AI image captions are optional and press images stay small and credited", () => {
@@ -169,12 +227,14 @@ test("AI image captions are optional and press images stay small and credited", 
     updatedAt: "2026-10-23",
     category: "Cars",
     summary: "Not a news article.",
+    verification: "reported",
     sources: [
       {
         title: "Electric Vehicle Myths",
         url: "https://www.epa.gov/greenvehicles/electric-vehicle-myths",
         publisher: "U.S. Environmental Protection Agency",
         date: "2026-06-10",
+        kind: "primary",
       },
     ],
   };

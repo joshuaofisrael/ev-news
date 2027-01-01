@@ -1,48 +1,66 @@
 ---
-title: Tesla's first Texas Megacharger is open, but its Semi network is at 7 sites with six weeks to hit 37
+title: >-
+  Tesla's first Texas Megacharger is open, but its Semi network is at 7 sites
+  with six weeks to hit 37
 date: '2026-11-19T17:20:00.000Z'
 updatedAt: '2026-11-19T17:20:00.000Z'
 category: Charging
-summary: Tesla has opened an eight-stall Semi Megacharger in Mesquite, near Dallas. Electrek counts seven public sites and 44 stalls, far short of the roughly 37 sites Tesla planned for 2026.
-description: Tesla has opened an eight-stall Semi Megacharger in Mesquite, near Dallas. Electrek counts seven public sites and 44 stalls, far short of the roughly 37 sites Tesla planned for 2026.
+summary: >-
+  Tesla has opened an eight-stall Semi Megacharger in Mesquite, near Dallas.
+  Electrek counts seven public sites and 44 stalls, far short of the roughly 37
+  sites Tesla planned for 2026.
+description: >-
+  Tesla has opened an eight-stall Semi Megacharger in Mesquite, near Dallas.
+  Electrek counts seven public sites and 44 stalls, far short of the roughly 37
+  sites Tesla planned for 2026.
 tags:
-- tesla
-- tesla-semi
-- megacharger
-- charging
-- texas
+  - tesla
+  - tesla-semi
+  - megacharger
+  - charging
+  - texas
 author: EV News Desk
 hero:
   src: tesla-semi-first-texas-megacharger-mesquite-7-sites-short-of-37-hero
-  alt: Cluster of unbadged electric vehicles charging under a canopy at a quiet highway rest stop at night, no people, logos or readable text
+  alt: >-
+    Cluster of unbadged electric vehicles charging under a canopy at a quiet
+    highway rest stop at night, no people, logos or readable text
   width: 1280
   height: 720
 images:
-- src: tesla-semi-first-texas-megacharger-mesquite-7-sites-short-of-37-1
-  alt: 'Close crop: Cluster of unbadged electric vehicles charging under a canopy at a quiet highway rest stop at night, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: tesla-semi-first-texas-megacharger-mesquite-7-sites-short-of-37-2
-  alt: 'Wider view: Cluster of unbadged electric vehicles charging under a canopy at a quiet highway rest stop at night, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: tesla-semi-first-texas-megacharger-mesquite-7-sites-short-of-37-1
+    alt: >-
+      Close crop: Cluster of unbadged electric vehicles charging under a canopy
+      at a quiet highway rest stop at night, no people, logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: tesla-semi-first-texas-megacharger-mesquite-7-sites-short-of-37-2
+    alt: >-
+      Wider view: Cluster of unbadged electric vehicles charging under a canopy
+      at a quiet highway rest stop at night, no people, logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Tesla Charging on X: New Tesla Megacharger, Mesquite, TX (8 stalls)'
-  url: https://x.com/TeslaCharging/status/2122858332847534316
-  publisher: Tesla Charging on X
-  date: '2026-11-18'
-- title: 'Tesla Semi on X: First Megacharger in Texas'
-  url: https://x.com/tesla_semi/status/2122867983819403363
-  publisher: Tesla Semi on X
-  date: '2026-11-18'
-- title: Tesla's Semi Megacharger network hits 7 sites, far short of 37 goal
-  url: https://electrek.co/2026/11/18/tesla-semi-megacharger-network-mesquite-texas/
-  publisher: Electrek
-  date: '2026-11-18'
+  - title: 'Tesla Charging on X: New Tesla Megacharger, Mesquite, TX (8 stalls)'
+    url: 'https://x.com/TeslaCharging/status/2122858332847534316'
+    publisher: Tesla Charging on X
+    date: '2026-11-18'
+    kind: secondary
+  - title: 'Tesla Semi on X: First Megacharger in Texas'
+    url: 'https://x.com/tesla_semi/status/2122867983819403363'
+    publisher: Tesla Semi on X
+    date: '2026-11-18'
+    kind: secondary
+  - title: 'Tesla''s Semi Megacharger network hits 7 sites, far short of 37 goal'
+    url: >-
+      https://electrek.co/2026/11/18/tesla-semi-megacharger-network-mesquite-texas/
+    publisher: Electrek
+    date: '2026-11-18'
+    kind: secondary
+verification: reported
 ---
-
 Texas finally has somewhere public to charge a Tesla Semi. "New Tesla Megacharger: Mesquite, TX (8 stalls)," [Tesla Charging posted on X](https://x.com/TeslaCharging/status/2122858332847534316). The [Tesla Semi account added](https://x.com/tesla_semi/status/2122867983819403363): "First Megacharger in Texas. We're rapidly scaling charging & service for Semi in the state."
 
 ## The site

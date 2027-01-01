@@ -1,36 +1,50 @@
 ---
-title: "Volkswagen Pauses Electric ID. Golf Development as Cost Pressures Tighten"
-description: "Volkswagen has temporarily halted development of the electric ID. Golf, putting a high-profile future model on hold while the German automaker works to..."
-summary: "Volkswagen has temporarily halted development of the electric ID. Golf, putting a high-profile future model on hold while the German automaker works to..."
-date: 2026-11-04
-updatedAt: 2026-11-04
+title: Volkswagen Pauses Electric ID. Golf Development as Cost Pressures Tighten
+description: >-
+  Volkswagen has temporarily halted development of the electric ID. Golf,
+  putting a high-profile future model on hold while the German automaker works
+  to...
+summary: >-
+  Volkswagen has temporarily halted development of the electric ID. Golf,
+  putting a high-profile future model on hold while the German automaker works
+  to...
+date: 2026-11-04T00:00:00.000Z
+updatedAt: 2026-11-04T00:00:00.000Z
 category: Cars
 tags:
   - volkswagen
   - ev-industry
 hero:
   src: volkswagen-pauses-electric-id-golf-development-hero
-  alt: "A covered compact car prototype under a grey sheet in a quiet design studio beside a workbench of clay tools"
+  alt: >-
+    A covered compact car prototype under a grey sheet in a quiet design studio
+    beside a workbench of clay tools
   width: 1280
   height: 720
 images:
   - src: volkswagen-pauses-electric-id-golf-development-1
-    alt: "Close crop: a covered compact car prototype under a grey sheet in a quiet design studio beside a workbench of clay tools"
+    alt: >-
+      Close crop: a covered compact car prototype under a grey sheet in a quiet
+      design studio beside a workbench of clay tools
     after: 2
     width: 1280
     height: 720
   - src: volkswagen-pauses-electric-id-golf-development-2
-    alt: "Close crop: a covered compact car prototype under a grey sheet in a quiet design studio beside a workbench of clay tools"
+    alt: >-
+      Close crop: a covered compact car prototype under a grey sheet in a quiet
+      design studio beside a workbench of clay tools
     after: 5
     width: 1280
     height: 720
 sources:
-  - title: "ev.com report"
-    url: "https://ev.com/news/volkswagen-pauses-id-golf-development-cost-pressures"
-    publisher: "ev.com"
-    date: 2026-11-04
+  - title: ev.com report
+    url: 'https://ev.com/news/volkswagen-pauses-id-golf-development-cost-pressures'
+    publisher: ev.com
+    date: 2026-11-04T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Volkswagen has temporarily halted development of the electric ID. Golf, putting a high-profile future model on hold while the German automaker works to bring spending under control. The company says it intends to resume the project once it can support the required investment, but it has not announced a restart date.
 
 The decision, reported by [EV.com](https://ev.com/news/volkswagen-pauses-id-golf-development-cost-pressures), concerns the battery-electric version of one of Volkswagen's most recognizable nameplates. It does not amount to a cancellation. Instead, it places another question mark over the timing of a car whose expected arrival had already moved beyond its original target.

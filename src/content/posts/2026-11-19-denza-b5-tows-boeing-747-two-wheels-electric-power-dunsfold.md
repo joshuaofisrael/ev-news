@@ -1,48 +1,68 @@
 ---
-title: BYD took two wheels off a Denza B5, then towed a 180-tonne Boeing 747 on electric power alone
+title: >-
+  BYD took two wheels off a Denza B5, then towed a 180-tonne Boeing 747 on
+  electric power alone
 date: '2026-11-19T17:00:00.000Z'
 updatedAt: '2026-11-19T17:00:00.000Z'
 category: Cars
-summary: The plug-in hybrid SUV pulled a retired 747-400 at Dunsfold Aerodrome on four, three and finally two wheels, with up to 4,500kg of ballast inside. Denza says it is the first production car to tow a 747 on electric power alone.
-description: The plug-in hybrid SUV pulled a retired 747-400 at Dunsfold Aerodrome on four, three and finally two wheels, with up to 4,500kg of ballast inside. Denza says it is the first production car to tow a 747 on electric power alone.
+summary: >-
+  The plug-in hybrid SUV pulled a retired 747-400 at Dunsfold Aerodrome on four,
+  three and finally two wheels, with up to 4,500kg of ballast inside. Denza says
+  it is the first production car to tow a 747 on electric power alone.
+description: >-
+  The plug-in hybrid SUV pulled a retired 747-400 at Dunsfold Aerodrome on four,
+  three and finally two wheels, with up to 4,500kg of ballast inside. Denza says
+  it is the first production car to tow a 747 on electric power alone.
 tags:
-- byd
-- denza
-- denza-b5
-- plug-in-hybrid
-- towing
+  - byd
+  - denza
+  - denza-b5
+  - plug-in-hybrid
+  - towing
 author: EV News Desk
 hero:
   src: denza-b5-tows-boeing-747-two-wheels-electric-power-dunsfold-hero
-  alt: Crossover SUV parked on a misty mountain road, no people, logos or readable text
+  alt: >-
+    Crossover SUV parked on a misty mountain road, no people, logos or readable
+    text
   width: 1280
   height: 720
 images:
-- src: denza-b5-tows-boeing-747-two-wheels-electric-power-dunsfold-1
-  alt: 'Close crop: Crossover SUV parked on a misty mountain road, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: denza-b5-tows-boeing-747-two-wheels-electric-power-dunsfold-2
-  alt: 'Wider view: Crossover SUV parked on a misty mountain road, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: denza-b5-tows-boeing-747-two-wheels-electric-power-dunsfold-1
+    alt: >-
+      Close crop: Crossover SUV parked on a misty mountain road, no people,
+      logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: denza-b5-tows-boeing-747-two-wheels-electric-power-dunsfold-2
+    alt: >-
+      Wider view: Crossover SUV parked on a misty mountain road, no people,
+      logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'BYD on X: A 180-tonne aircraft. A wet runway. Two wheels.'
-  url: https://x.com/BYDCompany/status/2123162748523794938
-  publisher: BYD on X
-  date: '2026-11-18'
-- title: DENZA tows Boeing 747 'jumbo' using its SUV on only two wheels
-  url: https://www.denzaukmedia.com/en/news-articles/new-premium-car-brand-in-uk,-denza,-tows-boeing-747-%E2%80%98jumbo%E2%80%99-using-its-suv-on-only-two-wheels.html
-  publisher: Denza UK
-  date: '2026-11-18'
-- title: 'Watch: Denza B5 tows a jumbo jet with two wheels removed'
-  url: https://autotrader.co.nz/news/watch-denza-b5-towa-a-jumbo-jet-with-two-wheels-removed
-  publisher: Auto Trader NZ
-  date: '2026-11-19'
+  - title: 'BYD on X: A 180-tonne aircraft. A wet runway. Two wheels.'
+    url: 'https://x.com/BYDCompany/status/2123162748523794938'
+    publisher: BYD on X
+    date: '2026-11-18'
+    kind: secondary
+  - title: DENZA tows Boeing 747 'jumbo' using its SUV on only two wheels
+    url: >-
+      https://www.denzaukmedia.com/en/news-articles/new-premium-car-brand-in-uk,-denza,-tows-boeing-747-%E2%80%98jumbo%E2%80%99-using-its-suv-on-only-two-wheels.html
+    publisher: Denza UK
+    date: '2026-11-18'
+    kind: secondary
+  - title: 'Watch: Denza B5 tows a jumbo jet with two wheels removed'
+    url: >-
+      https://autotrader.co.nz/news/watch-denza-b5-towa-a-jumbo-jet-with-two-wheels-removed
+    publisher: Auto Trader NZ
+    date: '2026-11-19'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 BYD has staged a new twist on the old SUV-tows-a-jumbo-jet stunt. "A 180-tonne (396,000-lb) aircraft. A wet runway. Two wheels," the company [posted on X](https://x.com/BYDCompany/status/2123162748523794938) on Wednesday. "We removed one wheel from the DENZA BAO 5 (B5), and then a second. Set to pure electric mode, it pulled the full load on three wheels, then just two."
 
 ## What Denza did

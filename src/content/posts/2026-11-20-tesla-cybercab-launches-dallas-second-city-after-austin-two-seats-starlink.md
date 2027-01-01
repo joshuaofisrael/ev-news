@@ -1,48 +1,72 @@
 ---
-title: Tesla’s steering-wheel-free Cybercab just reached its second city, and the Dallas cars come with Starlink
+title: >-
+  Tesla’s steering-wheel-free Cybercab just reached its second city, and the
+  Dallas cars come with Starlink
 date: '2026-11-20T13:45:00.000Z'
 updatedAt: '2026-11-20T13:45:00.000Z'
 category: Cars
-summary: Tesla has started public Cybercab rides in Dallas, the first city after Austin to get the two-seat robotaxi with no steering wheel or pedals. Other Tesla robotaxi cities still use the Model Y.
-description: Tesla has started public Cybercab rides in Dallas, the first city after Austin to get the two-seat robotaxi with no steering wheel or pedals. Other Tesla robotaxi cities still use the Model Y.
+summary: >-
+  Tesla has started public Cybercab rides in Dallas, the first city after Austin
+  to get the two-seat robotaxi with no steering wheel or pedals. Other Tesla
+  robotaxi cities still use the Model Y.
+description: >-
+  Tesla has started public Cybercab rides in Dallas, the first city after Austin
+  to get the two-seat robotaxi with no steering wheel or pedals. Other Tesla
+  robotaxi cities still use the Model Y.
 tags:
-- tesla
-- cybercab
-- robotaxi
-- dallas
-- autonomous-driving
+  - tesla
+  - cybercab
+  - robotaxi
+  - dallas
+  - autonomous-driving
 author: EV News Desk
 hero:
-  src: tesla-cybercab-launches-dallas-second-city-after-austin-two-seats-starlink-hero
-  alt: Unbadged sedan driving on a highway in the rain, no people, logos or readable text
+  src: >-
+    tesla-cybercab-launches-dallas-second-city-after-austin-two-seats-starlink-hero
+  alt: >-
+    Unbadged sedan driving on a highway in the rain, no people, logos or
+    readable text
   width: 1280
   height: 720
 images:
-- src: tesla-cybercab-launches-dallas-second-city-after-austin-two-seats-starlink-1
-  alt: 'Close crop: Unbadged sedan driving on a highway in the rain, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: tesla-cybercab-launches-dallas-second-city-after-austin-two-seats-starlink-2
-  alt: 'Wider view: Unbadged sedan driving on a highway in the rain, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: >-
+      tesla-cybercab-launches-dallas-second-city-after-austin-two-seats-starlink-1
+    alt: >-
+      Close crop: Unbadged sedan driving on a highway in the rain, no people,
+      logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: >-
+      tesla-cybercab-launches-dallas-second-city-after-austin-two-seats-starlink-2
+    alt: >-
+      Wider view: Unbadged sedan driving on a highway in the rain, no people,
+      logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Tesla on X: Cybercab expands to second city'
-  url: https://x.com/Tesla/status/2123507319040528546
-  publisher: Tesla on X
-  date: '2026-11-19'
-- title: 'Sawyer Merritt on X: Cybercab rides officially launching for the public in Dallas'
-  url: https://x.com/SawyerMerritt/status/2123450073170268400
-  publisher: Sawyer Merritt on X
-  date: '2026-11-19'
-- title: Tesla's Driverless Cybercab Is Now Available In Dallas
-  url: https://insideevs.com/news/816139/tesla-cybercab-robotaxi-expands-to-dallas/
-  publisher: InsideEVs
-  date: '2026-11-19'
+  - title: 'Tesla on X: Cybercab expands to second city'
+    url: 'https://x.com/Tesla/status/2123507319040528546'
+    publisher: Tesla on X
+    date: '2026-11-19'
+    kind: secondary
+  - title: >-
+      Sawyer Merritt on X: Cybercab rides officially launching for the public in
+      Dallas
+    url: 'https://x.com/SawyerMerritt/status/2123450073170268400'
+    publisher: Sawyer Merritt on X
+    date: '2026-11-19'
+    kind: secondary
+  - title: Tesla's Driverless Cybercab Is Now Available In Dallas
+    url: >-
+      https://insideevs.com/news/816139/tesla-cybercab-robotaxi-expands-to-dallas/
+    publisher: InsideEVs
+    date: '2026-11-19'
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 The Cybercab has left Austin. "Cybercab expands to second city," [Tesla posted on X](https://x.com/Tesla/status/2123507319040528546) on Thursday. Earlier that day Sawyer Merritt [reported](https://x.com/SawyerMerritt/status/2123450073170268400) that Tesla had announced "Cybercab rides are officially launching for the public in Dallas, Texas, making this Tesla's first Cybercab ride expansion to a new city beyond Austin."
 
 ## What riders get

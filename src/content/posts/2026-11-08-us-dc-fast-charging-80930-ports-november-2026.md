@@ -1,18 +1,20 @@
 ---
-title: US public DC fast-charging ports reach 80,930, up 25% in a year
+title: 'US public DC fast-charging ports reach 80,930, up 25% in a year'
 date: '2026-11-08'
 updatedAt: '2026-11-08'
 category: Charging
-summary: The US had 80,930 public DC fast-charging ports on 1 November 2026, up nearly
-  25% from a year earlier, with a net 2,485 added in October, according to AFDC data
-  analysed by EVChargingStations.com.
-description: The US had 80,930 public DC fast-charging ports on 1 November 2026, up
-  nearly 25% year on year, with 2,485 added in a month, per AFDC data.
+summary: >-
+  The US had 80,930 public DC fast-charging ports on 1 November 2026, up nearly
+  25% from a year earlier, with a net 2,485 added in October, according to AFDC
+  data analysed by EVChargingStations.com.
+description: >-
+  The US had 80,930 public DC fast-charging ports on 1 November 2026, up nearly
+  25% year on year, with 2,485 added in a month, per AFDC data.
 tags:
-- charging
-- dc-fast-charging
-- tesla-supercharger
-- afdc
+  - charging
+  - dc-fast-charging
+  - tesla-supercharger
+  - afdc
 author: EV News Desk
 hero:
   src: us-dc-fast-charging-80930-ports-november-2026-hero
@@ -20,26 +22,30 @@ hero:
   width: 1280
   height: 720
 images:
-- src: us-dc-fast-charging-80930-ports-november-2026-1
-  alt: 'Close crop: Boxy unbadged electric SUV charging at a street charger on a rainy
-    night'
-  after: 2
-  width: 1280
-  height: 720
-- src: us-dc-fast-charging-80930-ports-november-2026-2
-  alt: 'Wider view: Boxy unbadged electric SUV charging at a street charger on a rainy
-    night'
-  after: 4
-  width: 1280
-  height: 720
+  - src: us-dc-fast-charging-80930-ports-november-2026-1
+    alt: >-
+      Close crop: Boxy unbadged electric SUV charging at a street charger on a
+      rainy night
+    after: 2
+    width: 1280
+    height: 720
+  - src: us-dc-fast-charging-80930-ports-november-2026-2
+    alt: >-
+      Wider view: Boxy unbadged electric SUV charging at a street charger on a
+      rainy night
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Largest DC Fast-Charging Networks in the US: November 2026'
-  url: https://evchargingstations.com/chargingnews/dc-fast-charging-us-november-2026/
-  publisher: EVChargingStations.com
-  date: '2026-11-04'
-seoTitle: US DC fast-charging ports hit 80,930 as of November 2026
+  - title: 'Largest DC Fast-Charging Networks in the US: November 2026'
+    url: >-
+      https://evchargingstations.com/chargingnews/dc-fast-charging-us-november-2026/
+    publisher: EVChargingStations.com
+    date: '2026-11-04'
+    kind: secondary
+seoTitle: 'US DC fast-charging ports hit 80,930 as of November 2026'
+verification: reported
 ---
-
 The United States had 80,930 public DC fast-charging ports as of 1 November 2026, according to Alternative Fuels Data Center figures [analysed by Mark Kane at EVChargingStations.com](https://evchargingstations.com/chargingnews/dc-fast-charging-us-november-2026/). That is nearly 25% more than a year earlier, and a net 2,485 ports more than a month before, the largest monthly change the outlet has seen in two years.
 
 ## Deployment is speeding up

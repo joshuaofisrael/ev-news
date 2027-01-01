@@ -1,20 +1,22 @@
 ---
-title: EVgo Q3 charging revenue rises 29% to $72 million as stalls reach 5,530
+title: 'EVgo Q3 charging revenue rises 29% to $72 million as stalls reach 5,530'
 date: '2026-11-09'
 updatedAt: '2026-11-09'
 category: Charging
-summary: EVgo's charging network revenue grew 29% year over year in Q3 2026, but total
-  revenue slipped 1% and net loss widened to $49.2 million. It also updated full-year
-  guidance.
-description: EVgo's charging network revenue grew 29% year over year in Q3 2026, but
-  total revenue slipped 1% and net loss widened to $49.2 million. It also updated
+summary: >-
+  EVgo's charging network revenue grew 29% year over year in Q3 2026, but total
+  revenue slipped 1% and net loss widened to $49.2 million. It also updated
+  full-year guidance.
+description: >-
+  EVgo's charging network revenue grew 29% year over year in Q3 2026, but total
+  revenue slipped 1% and net loss widened to $49.2 million. It also updated
   full-year guidance.
 tags:
-- evgo
-- earnings
-- dc-fast-charging
-- nacs
-- superchargers
+  - evgo
+  - earnings
+  - dc-fast-charging
+  - nacs
+  - superchargers
 author: EV News Desk
 hero:
   src: evgo-q3-2026-network-revenue-29-percent-hero
@@ -22,25 +24,30 @@ hero:
   width: 1280
   height: 720
 images:
-- src: evgo-q3-2026-network-revenue-29-percent-1
-  alt: 'Close crop: EV charging post with a lit blank screen beside a wet city street
-    at dusk'
-  after: 2
-  width: 1280
-  height: 720
-- src: evgo-q3-2026-network-revenue-29-percent-2
-  alt: 'Wider view: EV charging post with a lit blank screen beside a wet city street
-    at dusk'
-  after: 4
-  width: 1280
-  height: 720
+  - src: evgo-q3-2026-network-revenue-29-percent-1
+    alt: >-
+      Close crop: EV charging post with a lit blank screen beside a wet city
+      street at dusk
+    after: 2
+    width: 1280
+    height: 720
+  - src: evgo-q3-2026-network-revenue-29-percent-2
+    alt: >-
+      Wider view: EV charging post with a lit blank screen beside a wet city
+      street at dusk
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: EVgo Inc. Reports Third Quarter 2026 Results
-  url: https://investors.evgo.com/news-releases/news-release-details/evgo-inc-reports-third-quarter-2026-results
-  publisher: EVgo Investor Relations
-  date: '2026-11-09'
+  - title: EVgo Inc. Reports Third Quarter 2026 Results
+    url: >-
+      https://investors.evgo.com/news-releases/news-release-details/evgo-inc-reports-third-quarter-2026-results
+    publisher: EVgo Investor Relations
+    date: '2026-11-09'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 EVgo said its charging network revenue rose 29% year over year to $72 million in the third quarter of 2026, according to its [results release](https://investors.evgo.com/news-releases/news-release-details/evgo-inc-reports-third-quarter-2026-results) on November 9. The company called it the 19th straight quarter of double-digit growth in charging revenue.
 
 ## Key numbers

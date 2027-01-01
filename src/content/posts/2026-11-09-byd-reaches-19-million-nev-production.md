@@ -3,19 +3,21 @@ title: BYD builds its 19 millionth NEV as Fang Cheng Bao opens Tai 9 reservation
 date: '2026-11-09'
 updatedAt: '2026-11-09'
 category: Industry/Business
-summary: BYD added 2 million NEVs in 124 days, and its Fang Cheng Bao brand opened
-  reservations for the six-seat Tai 9 plug-in hybrid SUV, the first model on BYD's
-  DMS platform.
-description: BYD added 2 million NEVs in 124 days, and its Fang Cheng Bao brand opened
-  reservations for the six-seat Tai 9 plug-in hybrid SUV, the first model on BYD's
-  DMS platform.
+summary: >-
+  BYD added 2 million NEVs in 124 days, and its Fang Cheng Bao brand opened
+  reservations for the six-seat Tai 9 plug-in hybrid SUV, the first model on
+  BYD's DMS platform.
+description: >-
+  BYD added 2 million NEVs in 124 days, and its Fang Cheng Bao brand opened
+  reservations for the six-seat Tai 9 plug-in hybrid SUV, the first model on
+  BYD's DMS platform.
 tags:
-- byd
-- fang-cheng-bao
-- tai-9
-- china
-- plug-in-hybrid
-- blade-battery
+  - byd
+  - fang-cheng-bao
+  - tai-9
+  - china
+  - plug-in-hybrid
+  - blade-battery
 author: EV News Desk
 hero:
   src: byd-reaches-19-million-nev-production-hero
@@ -23,26 +25,32 @@ hero:
   width: 1280
   height: 720
 images:
-- src: byd-reaches-19-million-nev-production-1
-  alt: 'Close crop: Aerial view of a sprawling vehicle factory and parking lots at
-    sunset'
-  after: 2
-  width: 1280
-  height: 720
-- src: byd-reaches-19-million-nev-production-2
-  alt: 'Wider view: Aerial view of a sprawling vehicle factory and parking lots at
-    sunset'
-  after: 4
-  width: 1280
-  height: 720
+  - src: byd-reaches-19-million-nev-production-1
+    alt: >-
+      Close crop: Aerial view of a sprawling vehicle factory and parking lots at
+      sunset
+    after: 2
+    width: 1280
+    height: 720
+  - src: byd-reaches-19-million-nev-production-2
+    alt: >-
+      Wider view: Aerial view of a sprawling vehicle factory and parking lots at
+      sunset
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: BYD reaches 19 million NEV production milestone as Fang Cheng Bao opens Tai
-    9 reservations
-  url: https://cnevpost.com/2026/11/09/byd-19-million-nev-production-fang-cheng-bao-tai-9-reservations/
-  publisher: CnEVPost
-  date: '2026-11-09'
+  - title: >-
+      BYD reaches 19 million NEV production milestone as Fang Cheng Bao opens
+      Tai 9 reservations
+    url: >-
+      https://cnevpost.com/2026/11/09/byd-19-million-nev-production-fang-cheng-bao-tai-9-reservations/
+    publisher: CnEVPost
+    date: '2026-11-09'
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 BYD has built its 19 millionth new energy vehicle (NEV), the company announced on Weibo on November 9, according to [CnEVPost](https://cnevpost.com/2026/11/09/byd-19-million-nev-production-fang-cheng-bao-tai-9-reservations/). The milestone car was a Fang Cheng Bao Tai 9, and the brand opened reservations for that SUV the same day.
 
 ## 2 million NEVs in 124 days

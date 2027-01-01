@@ -4,6 +4,7 @@ date: 2026-10-22
 updatedAt: 2026-10-22
 category: Policy
 summary: Fixture used by the test suite. Not a news article and not part of the site.
+verification: reported
 tags:
   - fixture
 hero:
@@ -26,6 +27,7 @@ sources:
     url: https://www.epa.gov/greenvehicles/explaining-electric-plug-hybrid-electric-vehicles
     publisher: U.S. Environmental Protection Agency
     date: 2026-08-06
+    kind: primary
 ---
 
 This fixture is not published on the site.

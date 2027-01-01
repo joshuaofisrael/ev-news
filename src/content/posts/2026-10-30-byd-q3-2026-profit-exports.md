@@ -1,11 +1,17 @@
 ---
-title: "BYD's third-quarter profit rises 28% as exports reach 42% of sales"
-seoTitle: "BYD Q3 2026 profit up 28% as exports grow"
-date: 2026-10-30
-updatedAt: 2026-10-30
+title: BYD's third-quarter profit rises 28% as exports reach 42% of sales
+seoTitle: BYD Q3 2026 profit up 28% as exports grow
+date: 2026-10-30T00:00:00.000Z
+updatedAt: 2026-10-30T00:00:00.000Z
 category: Industry/Business
-summary: "BYD's third-quarter 2026 report shows net profit of ¥10.02 billion, up 28.1 percent, on revenue of ¥221.49 billion. Electrek's reading of the filing finds exports of 550,704 vehicles in the quarter, inventories up 60 percent since December, and profit for the first nine months still down 4.2 percent."
-description: "BYD Q3 2026: profit ¥10.02B, up 28%, on exports, while inventory rose 60% this year."
+summary: >-
+  BYD's third-quarter 2026 report shows net profit of ¥10.02 billion, up 28.1
+  percent, on revenue of ¥221.49 billion. Electrek's reading of the filing finds
+  exports of 550,704 vehicles in the quarter, inventories up 60 percent since
+  December, and profit for the first nine months still down 4.2 percent.
+description: >-
+  BYD Q3 2026: profit ¥10.02B, up 28%, on exports, while inventory rose 60% this
+  year.
 disclaimer: financial
 tags:
   - byd
@@ -14,27 +20,35 @@ tags:
   - china
 hero:
   src: car-carrier-ship-container-port-aerial
-  alt: "Aerial view of a car carrier ship with new cars packed on its top deck, moored at a container port beside cranes and a loading ramp"
+  alt: >-
+    Aerial view of a car carrier ship with new cars packed on its top deck,
+    moored at a container port beside cranes and a loading ramp
   width: 1200
   height: 675
 images:
   - src: silver-ev-sedans-port-terminal-cranes
-    alt: "Rows of silver electric sedans parked at a port terminal under a grey sky, with harbour cranes and a cargo ship behind, and no badges"
+    alt: >-
+      Rows of silver electric sedans parked at a port terminal under a grey sky,
+      with harbour cranes and a cargo ship behind, and no badges
     after: 4
     width: 1200
     height: 675
   - src: ev-battery-modules-production-line
-    alt: "Black battery modules with orange connectors lined up on an automated production line in a factory, with no people"
+    alt: >-
+      Black battery modules with orange connectors lined up on an automated
+      production line in a factory, with no people
     after: 9
     width: 1200
     height: 675
 sources:
-  - title: "BYD (BYDDY) Q3 profit jumps 28% on exports, but inventory balloons 60%"
-    url: "https://electrek.co/2026/10/29/byd-q3-2026-earnings-profit-exports-inventory/"
-    publisher: "Electrek"
-    date: 2026-10-29
+  - title: 'BYD (BYDDY) Q3 profit jumps 28% on exports, but inventory balloons 60%'
+    url: >-
+      https://electrek.co/2026/10/29/byd-q3-2026-earnings-profit-exports-inventory/
+    publisher: Electrek
+    date: 2026-10-29T00:00:00.000Z
+    kind: secondary
+verification: reported
 ---
-
 BYD's net profit rose 28.1 percent from a year earlier to ¥10.02 billion in the third quarter of 2026, according to the quarterly report the Chinese carmaker filed with the Hong Kong Stock Exchange on 29 October, as summarised by [Electrek](https://electrek.co/2026/10/29/byd-q3-2026-earnings-profit-exports-inventory/). Revenue for July to September rose 13.6 percent to ¥221.49 billion. Growth came from abroad: Electrek, using BYD's monthly sales filings, counts 550,704 vehicles exported in the quarter, 42 percent of the 1,323,065 the company sold.
 
 Electrek lists the main lines of the filing. Net profit excluding one-time items was ¥8.63 billion, up 25.3 percent, and earnings per share were ¥1.10. The outlet says it was BYD's best quarterly profit since the end of 2024 and the first year-on-year revenue increase after four quarters of declines.

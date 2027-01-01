@@ -1,39 +1,55 @@
 ---
-title: "LAZ and EverCharge form a joint venture for apartment and condo charging"
-seoTitle: "LAZ and EverCharge form apartment EV charging venture"
-date: 2026-10-23
-updatedAt: 2026-10-26
+title: LAZ and EverCharge form a joint venture for apartment and condo charging
+seoTitle: LAZ and EverCharge form apartment EV charging venture
+date: 2026-10-23T00:00:00.000Z
+updatedAt: 2026-10-26T00:00:00.000Z
 category: Charging
-summary: "LAZ Parking and EverCharge, part of indiGOtech, said on 20 October that a new joint venture will sell multifamily charging under the EverCharge SmartPower name. LAZ says the deal takes its network to 25,000 ports in North America."
-description: "LAZ Parking and EverCharge said on 20 October that a joint venture will sell apartment and condo charging. LAZ puts the network at 25,000 ports."
+summary: >-
+  LAZ Parking and EverCharge, part of indiGOtech, said on 20 October that a new
+  joint venture will sell multifamily charging under the EverCharge SmartPower
+  name. LAZ says the deal takes its network to 25,000 ports in North America.
+description: >-
+  LAZ Parking and EverCharge said on 20 October that a joint venture will sell
+  apartment and condo charging. LAZ puts the network at 25,000 ports.
 tags:
   - charging
   - apartments
   - evercharge
 hero:
   src: apartment-charging-hero
-  alt: "An electric crossover parked at an outdoor apartment-complex charger at dusk, with no people in the frame"
-  caption: "AI-generated image"
+  alt: >-
+    An electric crossover parked at an outdoor apartment-complex charger at
+    dusk, with no people in the frame
+  caption: AI-generated image
   width: 1280
   height: 720
 images:
   - src: apartment-charging-plug
-    alt: "A close view of a charging connector seated in an electric-car charge port, with no people in the frame"
-    caption: "AI-generated image"
+    alt: >-
+      A close view of a charging connector seated in an electric-car charge
+      port, with no people in the frame
+    caption: AI-generated image
     width: 1280
     height: 720
   - src: apartment-charging-pedestal
-    alt: "A charging pedestal beside a white electric crossover in an apartment lot at dusk, with no people in the frame"
-    caption: "AI-generated image"
+    alt: >-
+      A charging pedestal beside a white electric crossover in an apartment lot
+      at dusk, with no people in the frame
+    caption: AI-generated image
     width: 1280
     height: 720
 sources:
-  - title: "LAZ and indiGOtech Form Joint Venture to Bring Sustainable EV Charging to More Apartments and Condos"
-    url: "https://www.lazparking.com/our-company/about/news/2026/10/20/laz-and-indigotech-form-joint-venture-to-bring-sustainable-ev-charging-to-more-apartments-and-condos"
-    publisher: "LAZ Parking"
-    date: 2026-10-20
+  - title: >-
+      LAZ and indiGOtech Form Joint Venture to Bring Sustainable EV Charging to
+      More Apartments and Condos
+    url: >-
+      https://www.lazparking.com/our-company/about/news/2026/10/20/laz-and-indigotech-form-joint-venture-to-bring-sustainable-ev-charging-to-more-apartments-and-condos
+    publisher: LAZ Parking
+    date: 2026-10-20T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 LAZ Parking and EverCharge said on 20 October 2026 that they have formed a joint venture to install electric-vehicle charging for apartment and condo residents. EverCharge is a wholly owned subsidiary of indiGOtech, which uses the trade name GO. The [announcement on LAZ's site](https://www.lazparking.com/our-company/about/news/2026/10/20/laz-and-indigotech-form-joint-venture-to-bring-sustainable-ev-charging-to-more-apartments-and-condos) calls the first product LAZ Multifamily EV Charging Powered by EverCharge SmartPower. It says the venture combines LAZ's parking and real-estate footprint with EverCharge's power-management technology, and that it is also a base for a wider relationship between LAZ and GO around local transport.
 
 The scale line in the release is LAZ's. The opening summary says the partnership expands LAZ's charging network to 25,000 ports across North America. Alan Lazowski, LAZ's chairman and chief executive, is quoted in the same terms: "Our joint venture with GO expands our charging network to 25,000 ports across North America, and we're just getting started." The release does not say how many of those ports are already installed, how many are new, or when a particular building will be switched on.

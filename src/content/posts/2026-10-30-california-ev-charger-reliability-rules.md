@@ -1,11 +1,21 @@
 ---
-title: "California's charger reliability rules are now in force: 97% uptime and a common protocol"
-seoTitle: "California EV charger rules: 97% uptime and OCPP 2.0.1"
-date: 2026-10-30
-updatedAt: 2026-10-30
+title: >-
+  California's charger reliability rules are now in force: 97% uptime and a
+  common protocol
+seoTitle: 'California EV charger rules: 97% uptime and OCPP 2.0.1'
+date: 2026-10-30T00:00:00.000Z
+updatedAt: 2026-10-30T00:00:00.000Z
 category: Charging
-summary: "California's Energy Commission now requires publicly funded fast chargers installed since 2024 to report reliability and meet a 97 percent uptime standard, and networked fast chargers installed from 28 September 2026 to use the OCPP 2.0.1 protocol. Canary Media reports that some in the industry call it a data-reporting burden, while others say it protects drivers when a network shuts down."
-description: "California's EV charger rules: 97% uptime for funded fast chargers and OCPP 2.0.1 from 28 Sept 2026."
+summary: >-
+  California's Energy Commission now requires publicly funded fast chargers
+  installed since 2024 to report reliability and meet a 97 percent uptime
+  standard, and networked fast chargers installed from 28 September 2026 to use
+  the OCPP 2.0.1 protocol. Canary Media reports that some in the industry call
+  it a data-reporting burden, while others say it protects drivers when a
+  network shuts down.
+description: >-
+  California's EV charger rules: 97% uptime for funded fast chargers and OCPP
+  2.0.1 from 28 Sept 2026.
 tags:
   - california
   - charging
@@ -13,31 +23,42 @@ tags:
   - ocpp
 hero:
   src: dc-fast-chargers-palm-plaza-sunset
-  alt: "A row of DC fast chargers at a palm-lined plaza at sunset, with two electric cars plugged in and no people"
+  alt: >-
+    A row of DC fast chargers at a palm-lined plaza at sunset, with two electric
+    cars plugged in and no people
   width: 1200
   height: 675
 images:
   - src: charging-connector-car-port-closeup
-    alt: "Close-up of a charging connector plugged into the charging port of a silver car"
+    alt: >-
+      Close-up of a charging connector plugged into the charging port of a
+      silver car
     after: 3
     width: 1200
     height: 675
   - src: technician-multimeter-charger-cabinet
-    alt: "A gloved hand holding a multimeter to test wiring inside an open electric-vehicle charger cabinet in a parking lot"
+    alt: >-
+      A gloved hand holding a multimeter to test wiring inside an open
+      electric-vehicle charger cabinet in a parking lot
     after: 8
     width: 1200
     height: 675
 sources:
-  - title: "EV Charger Data and Reliability Standards"
-    url: "https://www.energy.ca.gov/programs-and-topics/programs/clean-transportation-program/ev-charger-data-and-reliability-standards"
-    publisher: "California Energy Commission"
-    date: 2026-10-30
-  - title: "California's long road to make EV charging more reliable"
-    url: "https://www.canarymedia.com/articles/ev-charging/california-ev-charging-reliable"
-    publisher: "Canary Media"
-    date: 2026-10-29
+  - title: EV Charger Data and Reliability Standards
+    url: >-
+      https://www.energy.ca.gov/programs-and-topics/programs/clean-transportation-program/ev-charger-data-and-reliability-standards
+    publisher: California Energy Commission
+    date: 2026-10-30T00:00:00.000Z
+    kind: primary
+  - title: California's long road to make EV charging more reliable
+    url: >-
+      https://www.canarymedia.com/articles/ev-charging/california-ev-charging-reliable
+    publisher: Canary Media
+    date: 2026-10-29T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 California now requires publicly funded fast chargers to keep working at least 97 percent of the time, and to report how they are doing. Under the [EV Charger Data and Reliability Standards](https://www.energy.ca.gov/programs-and-topics/programs/clean-transportation-program/ev-charger-data-and-reliability-standards) adopted by the California Energy Commission (CEC), the uptime standard applies to direct-current fast chargers that received public funding, were installed on or after 1 January 2024, and do not serve fleets only. Networked fast chargers installed on or after 28 September 2026 must report using version 2.0.1 of the Open Charge Point Protocol (OCPP) and send hourly data.
 
 [Canary Media](https://www.canarymedia.com/articles/ev-charging/california-ev-charging-reliable) reported on the rules on 29 October. Jeff St. John writes that laws passed in 2022 and 2023 told the CEC to set reliability and data-sharing standards for charger installers that take money from state agencies or regulated utilities, and that "it's taken years, but those rules are finally in place."

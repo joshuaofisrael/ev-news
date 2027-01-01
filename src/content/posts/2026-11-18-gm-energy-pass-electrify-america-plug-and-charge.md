@@ -1,41 +1,59 @@
 ---
-title: GM Energy Pass drivers can now plug in and charge at Electrify America with no app or card
+title: >-
+  GM Energy Pass drivers can now plug in and charge at Electrify America with no
+  app or card
 date: '2026-11-18T13:50:00.000Z'
 updatedAt: '2026-11-21'
 category: Charging
-summary: The feature works now on GM EVs with native CCS ports and comes to native NACS models in early 2027. GM says energy starts flowing about 45 seconds after the cable goes in, based on its own testing.
-description: The feature works now on GM EVs with native CCS ports and comes to native NACS models in early 2027. GM says energy starts flowing about 45 seconds after the cable goes in, based on its own testing.
+summary: >-
+  The feature works now on GM EVs with native CCS ports and comes to native NACS
+  models in early 2027. GM says energy starts flowing about 45 seconds after the
+  cable goes in, based on its own testing.
+description: >-
+  The feature works now on GM EVs with native CCS ports and comes to native NACS
+  models in early 2027. GM says energy starts flowing about 45 seconds after the
+  cable goes in, based on its own testing.
 tags:
-- gm
-- electrify-america
-- energy-pass
-- plug-and-charge
-- public-charging
-- dc-fast-charging
+  - gm
+  - electrify-america
+  - energy-pass
+  - plug-and-charge
+  - public-charging
+  - dc-fast-charging
 author: EV News Desk
 hero:
   src: gm-energy-pass-electrify-america-plug-and-charge-hero
-  alt: Hand inserting a charging connector into a glowing car charge port, no faces, logos or readable text
+  alt: >-
+    Hand inserting a charging connector into a glowing car charge port, no
+    faces, logos or readable text
   width: 1280
   height: 720
 images:
-- src: gm-energy-pass-electrify-america-plug-and-charge-1
-  alt: 'Close crop: Hand inserting a charging connector into a glowing car charge port, no faces, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: gm-energy-pass-electrify-america-plug-and-charge-2
-  alt: 'Wider view: Hand inserting a charging connector into a glowing car charge port, no faces, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: gm-energy-pass-electrify-america-plug-and-charge-1
+    alt: >-
+      Close crop: Hand inserting a charging connector into a glowing car charge
+      port, no faces, logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: gm-energy-pass-electrify-america-plug-and-charge-2
+    alt: >-
+      Wider view: Hand inserting a charging connector into a glowing car charge
+      port, no faces, logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Charging at Electrify America is now a one-step process for GM's Energy Pass users
-  url: https://news.gm.com/home.detail.html/Pages/news/us/en/2026/nov/1117-charging-electrify-america-energy-pass.html
-  publisher: General Motors
-  date: '2026-11-17'
+  - title: >-
+      Charging at Electrify America is now a one-step process for GM's Energy
+      Pass users
+    url: >-
+      https://news.gm.com/home.detail.html/Pages/news/us/en/2026/nov/1117-charging-electrify-america-energy-pass.html
+    publisher: General Motors
+    date: '2026-11-17'
+    kind: primary
+verification: announced
 ---
-
 General Motors drivers enrolled in its Energy Pass programme can now start a session at participating Electrify America stations just by plugging in, with no app, touchscreen or credit card, [GM said on 17 November](https://news.gm.com/home.detail.html/Pages/news/us/en/2026/nov/1117-charging-electrify-america-energy-pass.html).
 
 ## How it works

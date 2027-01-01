@@ -1,11 +1,17 @@
 ---
-title: "Ather Energy reports a first quarterly profit of ₹1.26 crore"
-seoTitle: "Ather Energy posts its first quarterly profit"
-date: 2026-10-28
-updatedAt: 2026-10-28
+title: Ather Energy reports a first quarterly profit of ₹1.26 crore
+seoTitle: Ather Energy posts its first quarterly profit
+date: 2026-10-28T00:00:00.000Z
+updatedAt: 2026-10-28T00:00:00.000Z
 category: Industry/Business
-summary: "Ather Energy says consolidated profit after tax for the quarter ended 30 September 2026 was ₹1.26 crore, against a ₹154 crore loss a year earlier. Total income and revenue from operations are different lines, and two outlets describe the share move differently."
-description: "Ather Energy says quarterly profit was ₹1.26 crore. Outlets differ on the share move."
+summary: >-
+  Ather Energy says consolidated profit after tax for the quarter ended 30
+  September 2026 was ₹1.26 crore, against a ₹154 crore loss a year earlier.
+  Total income and revenue from operations are different lines, and two outlets
+  describe the share move differently.
+description: >-
+  Ather Energy says quarterly profit was ₹1.26 crore. Outlets differ on the
+  share move.
 disclaimer: financial
 tags:
   - ather
@@ -13,35 +19,50 @@ tags:
   - earnings
 hero:
   src: ather-profit-hero
-  alt: "A gray electric scooter plugged into a plain wall charger on a quiet street, with no badges and no people"
+  alt: >-
+    A gray electric scooter plugged into a plain wall charger on a quiet street,
+    with no badges and no people
   width: 1200
   height: 675
 images:
   - src: ather-profit-line
-    alt: "A row of unbranded electric scooters on an empty factory line, with no people and no logos"
+    alt: >-
+      A row of unbranded electric scooters on an empty factory line, with no
+      people and no logos
     after: 4
     width: 1200
     height: 675
   - src: ather-profit-port
-    alt: "A close view of a black charging plug in the side of a gray scooter, with no badges or text"
+    alt: >-
+      A close view of a black charging plug in the side of a gray scooter, with
+      no badges or text
     after: 8
     width: 1200
     height: 675
 sources:
-  - title: "Press release on the unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026"
-    url: "https://media.atherenergy.com/Financial-Results-September-30-2026.pdf"
-    publisher: "Ather Energy"
-    date: 2026-10-26
-  - title: "Ather Energy swings to first quarterly profit as revenue rises 63%"
-    url: "https://m.economictimes.com/tech/startups/ather-energy-swings-to-first-quarterly-profit-as-revenue-rises-63/articleshow/135216246.cms"
-    publisher: "The Economic Times"
-    date: 2026-10-26
-  - title: "Ather Energy shares surge 10% after first quarterly profit of Rs 1.26 crore"
-    url: "https://www.indiatoday.in/business/market/story/ather-energy-q2-fy27-first-quarterly-profit-revenue-jumps-63-percent-3025278-2026-10-26"
-    publisher: "India Today"
-    date: 2026-10-26
+  - title: >-
+      Press release on the unaudited standalone and consolidated financial
+      results for the quarter and half year ended September 30, 2026
+    url: 'https://media.atherenergy.com/Financial-Results-September-30-2026.pdf'
+    publisher: Ather Energy
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+  - title: Ather Energy swings to first quarterly profit as revenue rises 63%
+    url: >-
+      https://m.economictimes.com/tech/startups/ather-energy-swings-to-first-quarterly-profit-as-revenue-rises-63/articleshow/135216246.cms
+    publisher: The Economic Times
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Ather Energy shares surge 10% after first quarterly profit of Rs 1.26
+      crore
+    url: >-
+      https://www.indiatoday.in/business/market/story/ather-energy-q2-fy27-first-quarterly-profit-revenue-jumps-63-percent-3025278-2026-10-26
+    publisher: India Today
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 Ather Energy says it posted a quarterly profit for the first time. In a press release filed with the National Stock Exchange of India and the BSE on 26 October 2026, the company says consolidated profit after tax for the quarter ended 30 September 2026 was ₹1.26 crore, compared with a loss of ₹154 crore a year earlier. The release covers the unaudited standalone and consolidated results for the quarter and half year ended that date.
 
 The [release](https://media.atherenergy.com/Financial-Results-September-30-2026.pdf) says total income rose 62 percent year on year. In the financial highlights, Ather says consolidated total income for the quarter was ₹1,527 crore, driven by volume growth, pricing actions, and a change in product mix. It says volumes rose 42 percent year on year to 93,211 units. It says earnings before interest, taxes, depreciation, and amortisation stood at ₹74.2 crore, and that the quarter was Ather's second consecutive EBITDA-positive quarter, despite elevated commodity costs. It says the consolidated EBITDA margin improved to 4.9 percent from minus 9.6 percent a year earlier, after a 0.8 percent margin in the first quarter of FY27.

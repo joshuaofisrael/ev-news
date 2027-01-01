@@ -1,54 +1,83 @@
 ---
-title: "Chery says its Volt-Dragon charger peaks at 1.44 MW, with a 10 to 97 percent charge in 6 minutes 50 seconds"
-seoTitle: "Chery says its Volt-Dragon charger peaks at 1.44 MW"
-date: 2026-10-24
-updatedAt: 2026-10-26
+title: >-
+  Chery says its Volt-Dragon charger peaks at 1.44 MW, with a 10 to 97 percent
+  charge in 6 minutes 50 seconds
+seoTitle: Chery says its Volt-Dragon charger peaks at 1.44 MW
+date: 2026-10-24T00:00:00.000Z
+updatedAt: 2026-10-26T00:00:00.000Z
 category: Charging
-summary: "Chery has announced a passenger-car charger it calls Volt-Dragon, with a stated peak of 1.44 MW and a 10 to 97 percent charge in 6 minutes 50 seconds. It has not named the car, and the first step it describes is about 100 sites in 10 Chinese cities."
-description: "Chery says its Volt-Dragon charger peaks at 1.44 MW and charged from 10 to 97 percent in 6 minutes 50 seconds. It has not named the car."
+summary: >-
+  Chery has announced a passenger-car charger it calls Volt-Dragon, with a
+  stated peak of 1.44 MW and a 10 to 97 percent charge in 6 minutes 50 seconds.
+  It has not named the car, and the first step it describes is about 100 sites
+  in 10 Chinese cities.
+description: >-
+  Chery says its Volt-Dragon charger peaks at 1.44 MW and charged from 10 to 97
+  percent in 6 minutes 50 seconds. It has not named the car.
 tags:
   - chery
   - charging
   - byd
 hero:
   src: chery-mw-hero
-  alt: "A row of tall white fast-charging cabinets under amber canopy lights, on wet pavement at dusk, with no people and no readable brand names"
+  alt: >-
+    A row of tall white fast-charging cabinets under amber canopy lights, on wet
+    pavement at dusk, with no people and no readable brand names
   width: 1280
   height: 720
 images:
   - src: chery-mw-plug
-    alt: "A black and copper charging connector seated in the open port of a white car, with a thick orange cable and no readable branding"
+    alt: >-
+      A black and copper charging connector seated in the open port of a white
+      car, with a thick orange cable and no readable branding
     after: 3
     width: 1280
     height: 720
   - src: chery-mw-storage
-    alt: "White battery-storage cabinets and a grey transformer beside an orange fast charger on a concrete pad, with no people in view"
+    alt: >-
+      White battery-storage cabinets and a grey transformer beside an orange
+      fast charger on a concrete pad, with no people in view
     after: 6
     width: 1280
     height: 720
 sources:
-  - title: "Chery challenges BYD, Geely, Huawei with 1.44MW charger, promises 500km in 5 minutes"
-    url: "https://carnewschina.com/2026/10/22/chery-challenges-byd-geely-huawei-with-1-44mw-charger-promises-500km-in-5-minutes/"
-    publisher: "CarNewsChina"
-    date: 2026-10-22
-  - title: "Another megawatt-level charger enters China: 300 miles in 5 minutes"
-    url: "https://electrek.co/2026/10/22/another-megawatt-level-charger-enters-china-300-miles-in-5-minutes/"
-    publisher: "Electrek"
-    date: 2026-10-22
-  - title: "Chery launches megawatt charging system for passenger EVs"
-    url: "https://www.electrive.com/2026/10/23/chery-launches-megawatt-charging-system-for-passenger-evs/"
-    publisher: "electrive"
-    date: 2026-10-23
-  - title: "BYD Malaysia, Gentari sign MoU for 1,500 kW Flash Charging deployment – highway R&Rs explored"
-    url: "https://paultan.org/2026/10/21/byd-malaysia-gentari-sign-mou-for-1500-kw-flash-charging-deployment-highway-rrs-explored/"
-    publisher: "Paul Tan's Automotive News"
-    date: 2026-10-21
-  - title: "BYD Flash Charging to come to Malaysia after MoU signed with Gentari"
-    url: "https://www.evinfrastructurenews.com/charging-installation/byd-flash-charging-to-come-to-malaysia-after-mou-signed-with-gentari"
-    publisher: "EV Infrastructure News"
-    date: 2026-10-23
+  - title: >-
+      Chery challenges BYD, Geely, Huawei with 1.44MW charger, promises 500km in
+      5 minutes
+    url: >-
+      https://carnewschina.com/2026/10/22/chery-challenges-byd-geely-huawei-with-1-44mw-charger-promises-500km-in-5-minutes/
+    publisher: CarNewsChina
+    date: 2026-10-22T00:00:00.000Z
+    kind: secondary
+  - title: 'Another megawatt-level charger enters China: 300 miles in 5 minutes'
+    url: >-
+      https://electrek.co/2026/10/22/another-megawatt-level-charger-enters-china-300-miles-in-5-minutes/
+    publisher: Electrek
+    date: 2026-10-22T00:00:00.000Z
+    kind: secondary
+  - title: Chery launches megawatt charging system for passenger EVs
+    url: >-
+      https://www.electrive.com/2026/10/23/chery-launches-megawatt-charging-system-for-passenger-evs/
+    publisher: electrive
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      BYD Malaysia, Gentari sign MoU for 1,500 kW Flash Charging deployment –
+      highway R&Rs explored
+    url: >-
+      https://paultan.org/2026/10/21/byd-malaysia-gentari-sign-mou-for-1500-kw-flash-charging-deployment-highway-rrs-explored/
+    publisher: Paul Tan's Automotive News
+    date: 2026-10-21T00:00:00.000Z
+    kind: secondary
+  - title: BYD Flash Charging to come to Malaysia after MoU signed with Gentari
+    url: >-
+      https://www.evinfrastructurenews.com/charging-installation/byd-flash-charging-to-come-to-malaysia-after-mou-signed-with-gentari
+    publisher: EV Infrastructure News
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Chery has put a passenger-car charger on the table at a stated peak of 1.44 MW, under the name Volt-Dragon. [CarNewsChina](https://carnewschina.com/2026/10/22/chery-challenges-byd-geely-huawei-with-1-44mw-charger-promises-500km-in-5-minutes/), [Electrek](https://electrek.co/2026/10/22/another-megawatt-level-charger-enters-china-300-miles-in-5-minutes/), and [electrive](https://www.electrive.com/2026/10/23/chery-launches-megawatt-charging-system-for-passenger-evs/) all report the same two company figures: a peak of 1.44 MW, and a charge from 10 percent to 97 percent in 6 minutes and 50 seconds. None of the three names the car that session was run on.
 
 CarNewsChina reported that Chery announced Volt-Dragon at its Global Innovation Conference, beside a large language model it calls CheryMind. Chery says that model will be used for robotaxis, L4 assisted-driving systems, and Volt-Dragon. The same report says Chery has not disclosed how CheryMind works with the chargers. electrive, writing from that account, says it remains unclear how the link would work in practice.

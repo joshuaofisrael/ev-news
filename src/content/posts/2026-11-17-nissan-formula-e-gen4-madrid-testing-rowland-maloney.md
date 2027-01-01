@@ -1,39 +1,55 @@
 ---
-title: Nissan starts Formula E's GEN4 era at Madrid testing with Rowland and new team-mate Maloney
+title: >-
+  Nissan starts Formula E's GEN4 era at Madrid testing with Rowland and new
+  team-mate Maloney
 date: '2026-11-17T14:20:00.000Z'
 updatedAt: '2026-11-17T14:20:00.000Z'
 category: Industry/Business
-summary: Three days of official pre-season running at the Jarama circuit on 16, 18 and 20 November open a 21-race 2027 season. Nissan will reveal its full 2027 livery at Fuji Speedway on 6 December.
-description: Three days of official pre-season running at the Jarama circuit on 16, 18 and 20 November open a 21-race 2027 season. Nissan will reveal its full 2027 livery at Fuji Speedway on 6 December.
+summary: >-
+  Three days of official pre-season running at the Jarama circuit on 16, 18 and
+  20 November open a 21-race 2027 season. Nissan will reveal its full 2027
+  livery at Fuji Speedway on 6 December.
+description: >-
+  Three days of official pre-season running at the Jarama circuit on 16, 18 and
+  20 November open a 21-race 2027 season. Nissan will reveal its full 2027
+  livery at Fuji Speedway on 6 December.
 tags:
-- nissan
-- formula-e
-- gen4
-- motorsport
+  - nissan
+  - formula-e
+  - gen4
+  - motorsport
 author: EV News Desk
 hero:
   src: nissan-formula-e-gen4-madrid-testing-rowland-maloney-hero
-  alt: Unbadged open-wheel race car in an empty pit garage with tyre stacks, no people, logos or readable text
+  alt: >-
+    Unbadged open-wheel race car in an empty pit garage with tyre stacks, no
+    people, logos or readable text
   width: 1280
   height: 720
 images:
-- src: nissan-formula-e-gen4-madrid-testing-rowland-maloney-1
-  alt: 'Close crop: Unbadged open-wheel race car in an empty pit garage with tyre stacks, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: nissan-formula-e-gen4-madrid-testing-rowland-maloney-2
-  alt: 'Wider view: Unbadged open-wheel race car in an empty pit garage with tyre stacks, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: nissan-formula-e-gen4-madrid-testing-rowland-maloney-1
+    alt: >-
+      Close crop: Unbadged open-wheel race car in an empty pit garage with tyre
+      stacks, no people, logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: nissan-formula-e-gen4-madrid-testing-rowland-maloney-2
+    alt: >-
+      Wider view: Unbadged open-wheel race car in an empty pit garage with tyre
+      stacks, no people, logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Nissan Formula E Team to launch GEN4 era at Madrid Pre-Season Testing
-  url: https://global.nissannews.com/en/releases/nissan-formula-e-team-to-launch-gen4-era-at-madrid-pre-season-testing
-  publisher: Nissan
-  date: '2026-11-16'
+  - title: Nissan Formula E Team to launch GEN4 era at Madrid Pre-Season Testing
+    url: >-
+      https://global.nissannews.com/en/releases/nissan-formula-e-team-to-launch-gen4-era-at-madrid-pre-season-testing
+    publisher: Nissan
+    date: '2026-11-16'
+    kind: secondary
+verification: reported
 ---
-
 Nissan's Formula E team has started the GEN4 era of the all-electric championship at official pre-season testing at Circuito del Jarama in Madrid, the company [said on 16 November](https://global.nissannews.com/en/releases/nissan-formula-e-team-to-launch-gen4-era-at-madrid-pre-season-testing). Oliver Rowland and Zane Maloney are the team's driver pairing for the new car.
 
 ## The test week

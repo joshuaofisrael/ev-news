@@ -3,50 +3,59 @@ title: Musk says Tesla will add a Cybertruck shift to clear the order backlog
 date: '2026-11-08'
 updatedAt: '2026-11-08'
 category: Industry/Business
-summary: Elon Musk said the Cybertruck order backlog is far more than Tesla can build
-  before the line is dismantled for Cybercab around June or July 2027, so Tesla will
-  add an extra shift.
-description: Elon Musk said on 7 November 2026 that Tesla will add an extra Cybertruck
-  production shift to try to fill outstanding orders before the line is dismantled
-  for Cybercab expansion around mid-2027.
+summary: >-
+  Elon Musk said the Cybertruck order backlog is far more than Tesla can build
+  before the line is dismantled for Cybercab around June or July 2027, so Tesla
+  will add an extra shift.
+description: >-
+  Elon Musk said on 7 November 2026 that Tesla will add an extra Cybertruck
+  production shift to try to fill outstanding orders before the line is
+  dismantled for Cybercab expansion around mid-2027.
 tags:
-- tesla
-- cybertruck
-- cybercab
-- production
+  - tesla
+  - cybertruck
+  - cybercab
+  - production
 author: EV News Desk
 hero:
   src: musk-cybertruck-extra-shift-backlog-hero
-  alt: Unfinished EV bodies on a factory conveyor with orange HV cables, workers from
-    behind
+  alt: >-
+    Unfinished EV bodies on a factory conveyor with orange HV cables, workers
+    from behind
   width: 1280
   height: 720
 images:
-- src: musk-cybertruck-extra-shift-backlog-1
-  alt: 'Close crop: Unfinished EV bodies on a factory conveyor with orange HV cables,
-    workers from behind'
-  after: 2
-  width: 1280
-  height: 720
-- src: musk-cybertruck-extra-shift-backlog-2
-  alt: 'Wider view: Unfinished EV bodies on a factory conveyor with orange HV cables,
-    workers from behind'
-  after: 4
-  width: 1280
-  height: 720
+  - src: musk-cybertruck-extra-shift-backlog-1
+    alt: >-
+      Close crop: Unfinished EV bodies on a factory conveyor with orange HV
+      cables, workers from behind
+    after: 2
+    width: 1280
+    height: 720
+  - src: musk-cybertruck-extra-shift-backlog-2
+    alt: >-
+      Wider view: Unfinished EV bodies on a factory conveyor with orange HV
+      cables, workers from behind
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Elon Musk on X: Cybertruck backlog and extra shift'
-  url: https://x.com/elonmusk/status/2119130949434888330
-  publisher: Elon Musk on X
-  date: '2026-11-07'
-- title: Tesla to expand Cybertruck production in bid to fill orders before dismantling
-    line next year
-  url: https://www.investing.com/news/stock-market-news/tesla-to-expand-cybertruck-production-in-bid-to-fill-orders-before-dismantling-line-next-year-5009996
-  publisher: Reuters via Investing.com
-  date: '2026-11-07'
+  - title: 'Elon Musk on X: Cybertruck backlog and extra shift'
+    url: 'https://x.com/elonmusk/status/2119130949434888330'
+    publisher: Elon Musk on X
+    date: '2026-11-07'
+    kind: secondary
+  - title: >-
+      Tesla to expand Cybertruck production in bid to fill orders before
+      dismantling line next year
+    url: >-
+      https://www.investing.com/news/stock-market-news/tesla-to-expand-cybertruck-production-in-bid-to-fill-orders-before-dismantling-line-next-year-5009996
+    publisher: Reuters via Investing.com
+    date: '2026-11-07'
+    kind: secondary
 seoTitle: Tesla adds Cybertruck shift before line makes way for Cybercab
+verification: reported
 ---
-
 Elon Musk said on 7 November 2026 that Tesla will add an extra Cybertruck production shift because orders now exceed what the company can build before the line is taken down.
 
 > "The Tesla Cybertruck order backlog is currently far more than we can make before dismantling the line for Cybercab expansion around June/July next year.

@@ -1,44 +1,60 @@
 ---
-title: Zoox’s pod-shaped robotaxi is now driving around Los Angeles, but you can’t ride it yet
+title: >-
+  Zoox’s pod-shaped robotaxi is now driving around Los Angeles, but you can’t
+  ride it yet
 date: '2026-11-20T14:00:00.000Z'
 updatedAt: '2026-11-20T14:00:00.000Z'
 category: Cars
-summary: Zoox has started robotaxi operations in Los Angeles, beginning in Santa Monica with rides limited to employees, their families and friends. The Amazon-owned company plans to open a public waitlist next year.
-description: Zoox has started robotaxi operations in Los Angeles, beginning in Santa Monica with rides limited to employees, their families and friends. The Amazon-owned company plans to open a public waitlist next year.
+summary: >-
+  Zoox has started robotaxi operations in Los Angeles, beginning in Santa Monica
+  with rides limited to employees, their families and friends. The Amazon-owned
+  company plans to open a public waitlist next year.
+description: >-
+  Zoox has started robotaxi operations in Los Angeles, beginning in Santa Monica
+  with rides limited to employees, their families and friends. The Amazon-owned
+  company plans to open a public waitlist next year.
 tags:
-- zoox
-- robotaxi
-- los-angeles
-- autonomous-driving
-- amazon
+  - zoox
+  - robotaxi
+  - los-angeles
+  - autonomous-driving
+  - amazon
 author: EV News Desk
 hero:
   src: zoox-robotaxi-los-angeles-santa-monica-testing-waitlist-next-year-hero
-  alt: Unbadged hatchback parked beside a kerbside charger on a city street, no people, logos or readable text
+  alt: >-
+    Unbadged hatchback parked beside a kerbside charger on a city street, no
+    people, logos or readable text
   width: 1280
   height: 720
 images:
-- src: zoox-robotaxi-los-angeles-santa-monica-testing-waitlist-next-year-1
-  alt: 'Close crop: Unbadged hatchback parked beside a kerbside charger on a city street, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: zoox-robotaxi-los-angeles-santa-monica-testing-waitlist-next-year-2
-  alt: 'Wider view: Unbadged hatchback parked beside a kerbside charger on a city street, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: zoox-robotaxi-los-angeles-santa-monica-testing-waitlist-next-year-1
+    alt: >-
+      Close crop: Unbadged hatchback parked beside a kerbside charger on a city
+      street, no people, logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: zoox-robotaxi-los-angeles-santa-monica-testing-waitlist-next-year-2
+    alt: >-
+      Wider view: Unbadged hatchback parked beside a kerbside charger on a city
+      street, no people, logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Zoox on X: We''re moving into robotaxi testing in LA'
-  url: https://x.com/zoox/status/2123463054939815995
-  publisher: Zoox on X
-  date: '2026-11-19'
-- title: 'Now arriving: Zoox robotaxis in Los Angeles'
-  url: https://zoox.com/journal/zoox-robotaxi-in-los-angeles
-  publisher: Zoox
-  date: '2026-11-19'
+  - title: 'Zoox on X: We''re moving into robotaxi testing in LA'
+    url: 'https://x.com/zoox/status/2123463054939815995'
+    publisher: Zoox on X
+    date: '2026-11-19'
+    kind: secondary
+  - title: 'Now arriving: Zoox robotaxis in Los Angeles'
+    url: 'https://zoox.com/journal/zoox-robotaxi-in-los-angeles'
+    publisher: Zoox
+    date: '2026-11-19'
+    kind: secondary
+verification: reported
 ---
-
 Los Angeles has a new kind of robotaxi on its streets. "We're moving into robotaxi testing in LA," [Zoox posted on X](https://x.com/zoox/status/2123463054939815995) on Thursday. "Rides aren't open to the public just yet, but keep an eye out for our waitlist next year."
 
 ## Who can ride

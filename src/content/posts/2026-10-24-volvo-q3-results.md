@@ -1,11 +1,19 @@
 ---
-title: "Volvo Cars' third-quarter revenue was SEK 66.9 billion, and adjusted operating income was SEK -3.7 billion"
-seoTitle: "Volvo Cars Q3 2026: SEK 66.9 billion revenue"
-date: 2026-10-24
+title: >-
+  Volvo Cars' third-quarter revenue was SEK 66.9 billion, and adjusted operating
+  income was SEK -3.7 billion
+seoTitle: 'Volvo Cars Q3 2026: SEK 66.9 billion revenue'
+date: 2026-10-24T00:00:00.000Z
 updatedAt: '2026-11-11T19:15:00.000Z'
 category: Industry/Business
-summary: "Volvo Cars reported third-quarter revenue of SEK 66.9 billion and an adjusted operating loss of SEK 3.7 billion. Fully electric cars were 32 percent of retail sales, and the company plans a lower-priced electric car on SPA3 with deliveries after summer 2027."
-description: "Volvo Cars reported third-quarter revenue of SEK 66.9 billion and an adjusted operating loss of SEK 3.7 billion. Electric cars were 32 percent of sales."
+summary: >-
+  Volvo Cars reported third-quarter revenue of SEK 66.9 billion and an adjusted
+  operating loss of SEK 3.7 billion. Fully electric cars were 32 percent of
+  retail sales, and the company plans a lower-priced electric car on SPA3 with
+  deliveries after summer 2027.
+description: >-
+  Volvo Cars reported third-quarter revenue of SEK 66.9 billion and an adjusted
+  operating loss of SEK 3.7 billion. Electric cars were 32 percent of sales.
 tags:
   - volvo
   - earnings
@@ -13,39 +21,52 @@ tags:
 disclaimer: financial
 hero:
   src: volvo-q3-hero
-  alt: "A dark SUV parked on a rocky shoreline with evergreen forest behind it, in flat coastal light, with no people and no readable badges"
+  alt: >-
+    A dark SUV parked on a rocky shoreline with evergreen forest behind it, in
+    flat coastal light, with no people and no readable badges
   width: 1280
   height: 720
 images:
   - src: volvo-q3-platform
-    alt: "A bare vehicle chassis in a studio, with a flat battery pack standing in front of the floor opening, and no people or brand marks"
+    alt: >-
+      A bare vehicle chassis in a studio, with a flat battery pack standing in
+      front of the floor opening, and no people or brand marks
     after: 7
     width: 1280
     height: 720
   - src: volvo-q3-line
-    alt: "An assembly line with white car bodies and one worker in a high-visibility vest beside a chassis, in a brightly lit plant with no readable signs"
+    alt: >-
+      An assembly line with white car bodies and one worker in a high-visibility
+      vest beside a chassis, in a brightly lit plant with no readable signs
     after: 6
     width: 1280
     height: 720
 sources:
-  - title: "Volvo Cars Q3 2026: taking decisive action to navigate a very tough environment"
-    url: "https://www.volvocars.com/intl/media/press-releases/4291EEEC7003CDC6/"
-    publisher: "Volvo Cars"
-    date: 2026-10-23
-  - title: "Volvo Car Group interim report, third quarter 2026"
-    url: "https://mb.cision.com/Main/20685/4414242/4335538.pdf"
-    publisher: "Volvo Car Group"
-    date: 2026-10-23
-  - title: "Volvo is launching a ‘lower-priced’ EV in 2027 based on its SPA3 platform"
-    url: "https://electrek.co/2026/10/23/volvo-launching-lower-priced-ev-2027/"
-    publisher: "Electrek"
-    date: 2026-10-23
-  - title: "Volvo to follow EX60 with \"lower-priced\" EV for Europe in 2027"
-    url: "https://www.autocar.co.uk/car-news/new-cars/volvo-follow-ex60-lower-priced-ev-europe-2027"
-    publisher: "Autocar"
-    date: 2026-10-23
+  - title: >-
+      Volvo Cars Q3 2026: taking decisive action to navigate a very tough
+      environment
+    url: 'https://www.volvocars.com/intl/media/press-releases/4291EEEC7003CDC6/'
+    publisher: Volvo Cars
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+  - title: 'Volvo Car Group interim report, third quarter 2026'
+    url: 'https://mb.cision.com/Main/20685/4414242/4335538.pdf'
+    publisher: Volvo Car Group
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+  - title: Volvo is launching a ‘lower-priced’ EV in 2027 based on its SPA3 platform
+    url: 'https://electrek.co/2026/10/23/volvo-launching-lower-priced-ev-2027/'
+    publisher: Electrek
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+  - title: Volvo to follow EX60 with "lower-priced" EV for Europe in 2027
+    url: >-
+      https://www.autocar.co.uk/car-news/new-cars/volvo-follow-ex60-lower-priced-ev-europe-2027
+    publisher: Autocar
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 Volvo Cars' third-quarter revenue was SEK 66.9 billion, down from SEK 86.4 billion a year earlier, and operating income excluding joint ventures, associates, and items affecting comparability was SEK -3.7 billion. The [press release](https://www.volvocars.com/intl/media/press-releases/4291EEEC7003CDC6/) published on 23 October 2026 calls that second figure the quarter's EBIT on that basis, and it prints a matching margin of -5.6 percent, against 6.7 percent a year earlier. Fully electric cars were 32 percent of sales in the quarter, against 22 percent. The [interim report](https://mb.cision.com/Main/20685/4414242/4335538.pdf) prints the same revenue, the same SEK -3.7 billion, and the same 32 percent.
 
 The unadjusted operating line is a larger loss. The press release says operating income was SEK -5.6 billion, against SEK 6.4 billion a year earlier, and the EBIT margin was -8.4 percent, against 7.4 percent. Basic earnings per share were SEK -1.63, against SEK 1.75. The interim report matches those lines. It says reported EBIT included Polestar's second-quarter losses, SEK -0.9 billion, and items affecting comparability of SEK -1.1 billion. The SEK -3.7 billion is the result with joint ventures, associates, and those items taken out. It is not a second profit number.

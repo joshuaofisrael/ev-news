@@ -3,43 +3,50 @@ title: Unplugged Performance makes an open offer to take over Cybertruck product
 date: '2026-11-11T14:40:00.000Z'
 updatedAt: '2026-11-11T14:40:00.000Z'
 category: Industry/Business
-summary: Four days after Elon Musk said Tesla would wind down the Cybertruck around
-  mid-2027, the Tesla tuner publicly offered to run the line under licence, Electrek
-  reported.
-description: Four days after Elon Musk said Tesla would wind down the Cybertruck around
-  mid-2027, the Tesla tuner publicly offered to run the line under licence, Electrek
-  reported.
+summary: >-
+  Four days after Elon Musk said Tesla would wind down the Cybertruck around
+  mid-2027, the Tesla tuner publicly offered to run the line under licence,
+  Electrek reported.
+description: >-
+  Four days after Elon Musk said Tesla would wind down the Cybertruck around
+  mid-2027, the Tesla tuner publicly offered to run the line under licence,
+  Electrek reported.
 tags:
-- tesla
-- cybertruck
-- unplugged-performance
+  - tesla
+  - cybertruck
+  - unplugged-performance
 author: EV News Desk
 hero:
   src: unplugged-offers-to-run-cybertruck-production-hero
-  alt: Wall of EV chargers in an underground garage with one compact unbadged EV plugged
-    in
+  alt: >-
+    Wall of EV chargers in an underground garage with one compact unbadged EV
+    plugged in
   width: 1280
   height: 720
 images:
-- src: unplugged-offers-to-run-cybertruck-production-1
-  alt: 'Close crop: Wall of EV chargers in an underground garage with one compact
-    unbadged EV plugged in'
-  after: 2
-  width: 1280
-  height: 720
-- src: unplugged-offers-to-run-cybertruck-production-2
-  alt: 'Wider view: Wall of EV chargers in an underground garage with one compact
-    unbadged EV plugged in'
-  after: 4
-  width: 1280
-  height: 720
+  - src: unplugged-offers-to-run-cybertruck-production-1
+    alt: >-
+      Close crop: Wall of EV chargers in an underground garage with one compact
+      unbadged EV plugged in
+    after: 2
+    width: 1280
+    height: 720
+  - src: unplugged-offers-to-run-cybertruck-production-2
+    alt: >-
+      Wider view: Wall of EV chargers in an underground garage with one compact
+      unbadged EV plugged in
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Tesla tuner Unplugged offers to take over Cybertruck production
-  url: https://electrek.co/2026/11/10/unplugged-performance-offers-take-over-tesla-cybertruck-production/
-  publisher: Electrek
-  date: '2026-11-10'
+  - title: Tesla tuner Unplugged offers to take over Cybertruck production
+    url: >-
+      https://electrek.co/2026/11/10/unplugged-performance-offers-take-over-tesla-cybertruck-production/
+    publisher: Electrek
+    date: '2026-11-10'
+    kind: secondary
+verification: announced
 ---
-
 Unplugged Performance, a Tesla aftermarket tuner, publicly offered on 10 November to take over Cybertruck production, [Electrek reported](https://electrek.co/2026/11/10/unplugged-performance-offers-take-over-tesla-cybertruck-production/). The pitch came four days after Tesla chief executive Elon Musk said the company would wind down Cybertruck output at Giga Texas around mid-2027.
 
 According to Electrek, Unplugged posted the proposal on X as "an open offer to Tesla." The company said it supports putting the Cybercab first and would run Cybertruck production "at no cost to Tesla’s floor space, headcount, or focus." In return, Tesla would collect a licence fee plus Full Self-Driving and Robotaxi network revenue on every vehicle built. Unplugged also offered to let Cybercab take priority on battery cells. "We’ll wait our turn," the company wrote, as quoted by Electrek.

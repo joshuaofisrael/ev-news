@@ -1,11 +1,16 @@
 ---
-title: "Musk says Tesla will wind down Cybertruck production for Cybercab"
-seoTitle: "Tesla to wind down Cybertruck at Giga Texas for Cybercab, Musk says"
-date: 2026-11-06
-updatedAt: 2026-11-06
+title: Musk says Tesla will wind down Cybertruck production for Cybercab
+seoTitle: 'Tesla to wind down Cybertruck at Giga Texas for Cybercab, Musk says'
+date: 2026-11-06T00:00:00.000Z
+updatedAt: 2026-11-06T00:00:00.000Z
 category: Industry/Business
-summary: "Elon Musk said Tesla will wind down Cybertruck production at Gigafactory Texas around the middle of 2027 to free capacity for Cybercab. Electrek and other outlets covered the post the same day."
-description: "Elon Musk said Tesla will wind down Cybertruck production at Gigafactory Texas around the middle of 2027 to make room for Cybercab."
+summary: >-
+  Elon Musk said Tesla will wind down Cybertruck production at Gigafactory Texas
+  around the middle of 2027 to free capacity for Cybercab. Electrek and other
+  outlets covered the post the same day.
+description: >-
+  Elon Musk said Tesla will wind down Cybertruck production at Gigafactory Texas
+  around the middle of 2027 to make room for Cybercab.
 tags:
   - tesla
   - cybertruck
@@ -13,31 +18,38 @@ tags:
   - elon-musk
 hero:
   src: musk-cybertruck-wind-down-cybercab-hero
-  alt: "Robotic arms welding unmarked electric car bodies on a quiet factory assembly line"
+  alt: >-
+    Robotic arms welding unmarked electric car bodies on a quiet factory
+    assembly line
   width: 1280
   height: 720
 images:
   - src: musk-cybertruck-wind-down-cybercab-1
-    alt: "Close crop of robotic arms over an unmarked car body on an assembly line"
+    alt: Close crop of robotic arms over an unmarked car body on an assembly line
     after: 2
     width: 1280
     height: 720
   - src: musk-cybertruck-wind-down-cybercab-2
-    alt: "Wider view of robotic welding stations along an empty electric vehicle line"
+    alt: >-
+      Wider view of robotic welding stations along an empty electric vehicle
+      line
     after: 5
     width: 1280
     height: 720
 sources:
-  - title: "Elon Musk on X: Cybertruck wind down for Cybercab"
-    url: "https://x.com/elonmusk/status/2118591788701421573"
-    publisher: "Elon Musk on X"
-    date: 2026-11-06
-  - title: "Tesla to end Cybertruck production as sales stall at ~10% of plan"
-    url: "https://electrek.co/2026/11/06/tesla-ending-cybertruck-production-sales-10-percent-plan/"
-    publisher: "Electrek"
-    date: 2026-11-06
+  - title: 'Elon Musk on X: Cybertruck wind down for Cybercab'
+    url: 'https://x.com/elonmusk/status/2118591788701421573'
+    publisher: Elon Musk on X
+    date: 2026-11-06T00:00:00.000Z
+    kind: secondary
+  - title: Tesla to end Cybertruck production as sales stall at ~10% of plan
+    url: >-
+      https://electrek.co/2026/11/06/tesla-ending-cybertruck-production-sales-10-percent-plan/
+    publisher: Electrek
+    date: 2026-11-06T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 Elon Musk said early on 6 November 2026 that Tesla will wind down Cybertruck production at Gigafactory Texas around the middle of next year so the plant can raise Cybercab output.
 
 On [X](https://x.com/elonmusk/status/2118591788701421573), Musk wrote that Tesla will be winding down production of the Cybertruck at Gigafactory Texas around the middle of next year to make room for increased Cybercab production. That single sentence is the full official statement so far. Tesla has not published a matching press release in the sources reviewed here, and Musk did not say whether Cybertruck assembly would stop entirely, move to another plant, or leave a limited run in place.

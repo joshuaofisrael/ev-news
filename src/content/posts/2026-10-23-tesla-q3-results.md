@@ -1,11 +1,18 @@
 ---
-title: "Tesla's third-quarter revenue stayed near $28 billion as deliveries eased and storage orders rose"
-seoTitle: "Tesla Q3 2026 revenue stays near $28 billion"
-date: 2026-10-23
-updatedAt: 2026-10-25
+title: >-
+  Tesla's third-quarter revenue stayed near $28 billion as deliveries eased and
+  storage orders rose
+seoTitle: Tesla Q3 2026 revenue stays near $28 billion
+date: 2026-10-23T00:00:00.000Z
+updatedAt: 2026-10-25T00:00:00.000Z
 category: Industry/Business
-summary: "Tesla's 10-Q reports $28.05 billion of third-quarter revenue, a $49 million dip from a year earlier. Deliveries fell, energy-storage revenue fell, and the company says battery supply still limits how fast auto output can grow."
-description: "Tesla's 10-Q reports $28.05 billion of third-quarter revenue, $49 million below a year earlier. Deliveries fell, and battery supply still limits output."
+summary: >-
+  Tesla's 10-Q reports $28.05 billion of third-quarter revenue, a $49 million
+  dip from a year earlier. Deliveries fell, energy-storage revenue fell, and the
+  company says battery supply still limits how fast auto output can grow.
+description: >-
+  Tesla's 10-Q reports $28.05 billion of third-quarter revenue, $49 million
+  below a year earlier. Deliveries fell, and battery supply still limits output.
 tags:
   - tesla
   - earnings
@@ -13,36 +20,46 @@ tags:
 disclaimer: financial
 hero:
   src: tesla-q3-hero
-  alt: "A white electric crossover in a bright showroom, photographed from the front three-quarter angle, with no people in the frame"
-  caption: "AI-generated image"
+  alt: >-
+    A white electric crossover in a bright showroom, photographed from the front
+    three-quarter angle, with no people in the frame
+  caption: AI-generated image
   width: 1280
   height: 720
 images:
   - src: tesla-q3-storage
-    alt: "Rows of white grid-scale battery cabinets standing in a warehouse aisle, with no people in the frame"
-    caption: "AI-generated image"
+    alt: >-
+      Rows of white grid-scale battery cabinets standing in a warehouse aisle,
+      with no people in the frame
+    caption: AI-generated image
     width: 1280
     height: 720
   - src: tesla-q3-cabinets
-    alt: "A closer view of white grid-scale battery cabinets in a warehouse row, with no people in the frame"
-    caption: "AI-generated image"
+    alt: >-
+      A closer view of white grid-scale battery cabinets in a warehouse row,
+      with no people in the frame
+    caption: AI-generated image
     width: 1280
     height: 720
 sources:
-  - title: "Form 10-Q for the quarterly period ended September 30, 2026"
-    url: "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
-    publisher: "Tesla, Inc., filed with the U.S. Securities and Exchange Commission"
-    date: 2026-10-21
-  - title: "Q3 2026 Update"
-    url: "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
-    publisher: "Tesla, Inc."
-    date: 2026-10-21
-  - title: "Tesla beats on earnings and sales even as auto revenue declines"
-    url: "https://www.cnbc.com/2026/10/21/tesla-tsla-q3-2026-earnings-report.html"
-    publisher: "CNBC"
-    date: 2026-10-21
+  - title: 'Form 10-Q for the quarterly period ended September 30, 2026'
+    url: >-
+      https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm
+    publisher: 'Tesla, Inc., filed with the U.S. Securities and Exchange Commission'
+    date: 2026-10-21T00:00:00.000Z
+    kind: primary
+  - title: Q3 2026 Update
+    url: 'https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf'
+    publisher: 'Tesla, Inc.'
+    date: 2026-10-21T00:00:00.000Z
+    kind: primary
+  - title: Tesla beats on earnings and sales even as auto revenue declines
+    url: 'https://www.cnbc.com/2026/10/21/tesla-tsla-q3-2026-earnings-report.html'
+    publisher: CNBC
+    date: 2026-10-21T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 Tesla's third-quarter revenue was $28.05 billion for the three months ended 30 September 2026, according to the overview in its [Form 10-Q](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm). That is $49 million less than the same quarter a year earlier. The filing's revenue table prints the same quarter as $28,046 million. The [Q3 2026 Update](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf) describes total revenue as roughly flat year over year at $28.0 billion, and its financial summary marks the change as 0 percent, from $28,095 million to $28,046 million.
 
 The pieces of that total moved in different directions. In the 10-Q, automotive revenue was $20,560 million, down $645 million, or 3 percent. Energy generation and storage revenue was $2,881 million, down $534 million, or 16 percent. Services and other revenue was $4,605 million, up $1,130 million, or 33 percent. [CNBC's 21 October report](https://www.cnbc.com/2026/10/21/tesla-tsla-q3-2026-earnings-report.html) described the same quarter as $28.05 billion of revenue, automotive revenue down 3 percent to $20.56 billion, and energy revenue down 16 percent to $2.88 billion.

@@ -1,46 +1,73 @@
 ---
-title: "Hon Hai and Mitsubishi Electric agreed to split Mitsubishi Electric Mobility, at an expected 115 billion yen for 50 percent"
-seoTitle: "Hon Hai unit to take 50% of Mitsubishi Electric Mobility"
-date: 2026-10-26
-updatedAt: 2026-10-26
+title: >-
+  Hon Hai and Mitsubishi Electric agreed to split Mitsubishi Electric Mobility,
+  at an expected 115 billion yen for 50 percent
+seoTitle: Hon Hai unit to take 50% of Mitsubishi Electric Mobility
+date: 2026-10-26T00:00:00.000Z
+updatedAt: 2026-10-26T00:00:00.000Z
 category: Industry/Business
-summary: "On 16 October 2026 Hon Hai's investment arm, Lin Yin, and Mitsubishi Electric agreed that Lin Yin would take 50 percent of Mitsubishi Electric Mobility for an expected 115 billion yen. Hon Hai's site says closing is expected on 1 October 2027. Mitsubishi Electric's disclosure says October 2027, subject to approvals."
-description: "Lin Yin, a Hon Hai subsidiary, is to take 50 percent of Mitsubishi Electric Mobility for an expected 115 billion yen."
+summary: >-
+  On 16 October 2026 Hon Hai's investment arm, Lin Yin, and Mitsubishi Electric
+  agreed that Lin Yin would take 50 percent of Mitsubishi Electric Mobility for
+  an expected 115 billion yen. Hon Hai's site says closing is expected on 1
+  October 2027. Mitsubishi Electric's disclosure says October 2027, subject to
+  approvals.
+description: >-
+  Lin Yin, a Hon Hai subsidiary, is to take 50 percent of Mitsubishi Electric
+  Mobility for an expected 115 billion yen.
 tags:
   - foxconn
   - mitsubishi
   - manufacturing
 hero:
   src: foxconn-mem-hero
-  alt: "An electric motor mounted on a test stand in a workshop, with no readable nameplates"
+  alt: >-
+    An electric motor mounted on a test stand in a workshop, with no readable
+    nameplates
   width: 1280
   height: 720
 images:
   - src: foxconn-mem-platform
-    alt: "A bare skateboard-style electric-vehicle chassis on a factory floor, with no badges"
+    alt: >-
+      A bare skateboard-style electric-vehicle chassis on a factory floor, with
+      no badges
     after: 4
     width: 1280
     height: 720
   - src: foxconn-mem-board
-    alt: "A power-electronics circuit board with capacitors and connectors on a bench, with no readable brand names"
+    alt: >-
+      A power-electronics circuit board with capacitors and connectors on a
+      bench, with no readable brand names
     after: 8
     width: 1280
     height: 720
 sources:
-  - title: "Hon Hai Precision Industry (Foxconn) and Mitsubishi Electric Reach Final Agreement on Strategic Alliance for Joint Operation of Automotive Equipment Business"
-    url: "https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2124"
-    publisher: "Hon Hai Technology Group"
-    date: 2026-10-16
-  - title: "Hon Hai Precision Industry (Foxconn) and Mitsubishi Electric Reach Final Agreement on Strategic Alliance for Joint Operation of Automotive Equipment Business"
-    url: "https://www.mitsubishielectric.com/en/pr/2026/pdf/1016_am.pdf"
-    publisher: "Mitsubishi Electric"
-    date: 2026-10-16
-  - title: "Mitsubishi Electric Considering Alliance with Hon Hai Precision Industry for Joint Operation of Automotive Equipment Business"
-    url: "https://www.mitsubishielectric.com/en/pr/2026/0424_am/"
-    publisher: "Mitsubishi Electric"
-    date: 2026-04-24
+  - title: >-
+      Hon Hai Precision Industry (Foxconn) and Mitsubishi Electric Reach Final
+      Agreement on Strategic Alliance for Joint Operation of Automotive
+      Equipment Business
+    url: 'https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2124'
+    publisher: Hon Hai Technology Group
+    date: 2026-10-16T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Hon Hai Precision Industry (Foxconn) and Mitsubishi Electric Reach Final
+      Agreement on Strategic Alliance for Joint Operation of Automotive
+      Equipment Business
+    url: 'https://www.mitsubishielectric.com/en/pr/2026/pdf/1016_am.pdf'
+    publisher: Mitsubishi Electric
+    date: 2026-10-16T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Mitsubishi Electric Considering Alliance with Hon Hai Precision Industry
+      for Joint Operation of Automotive Equipment Business
+    url: 'https://www.mitsubishielectric.com/en/pr/2026/0424_am/'
+    publisher: Mitsubishi Electric
+    date: 2026-04-24T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Hon Hai Precision Industry, the company known as Foxconn, and Mitsubishi Electric said on 16 October 2026 that they had signed a final agreement to run Mitsubishi Electric's automotive-equipment business together. The buyer of the stake is not Hon Hai itself. [Hon Hai's release](https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2124) says Lin Yin International Investment, an investment subsidiary, will receive 50 percent of Mitsubishi Electric Mobility, the company that handles that business, and that the two owners will then operate it jointly. The expected price is 115.0 billion yen. The agreement sets an enterprise value of 320.0 billion yen and an equity value of 230.0 billion yen, and Hon Hai says the price is the half of that equity value being transferred. Closing depends on approvals, including competition-law clearances. Hon Hai's page says the transfer is expected to be completed on 1 October 2027.
 
 Mitsubishi Electric's [disclosure of the same day](https://www.mitsubishielectric.com/en/pr/2026/pdf/1016_am.pdf) prints the same price, the same enterprise value, and the same equity value. Its narrative says the transfer is expected to be completed in October 2027. Its schedule table lists October 2027, marked as scheduled, as the effective date of a company split and the closing date of the share transfer. It does not print 1 October. The company-split agreement itself is scheduled for the first half of the fiscal year ending March 2028. Both documents say the deal waits on approvals under competition laws and other conditions. It has not closed.

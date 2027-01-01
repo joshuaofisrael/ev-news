@@ -1,60 +1,85 @@
 ---
-title: "Cold weather and electric-car range"
-seoTitle: "How cold weather cuts electric-car range"
-date: 2026-10-25
-updatedAt: 2026-11-21
+title: Cold weather and electric-car range
+seoTitle: How cold weather cuts electric-car range
+date: 2026-10-25T00:00:00.000Z
+updatedAt: 2026-11-21T00:00:00.000Z
 category: Cars
 news: false
 disclaimer: financial
-summary: "AAA's 2026 test found a 39.0 percent average drop in calculated EV range at 20°F versus 75°F. A 2019 test and an Energy Department record differ."
-description: "AAA's 2026 test found a 39.0 percent average drop in calculated EV range at 20°F versus 75°F. A 2019 test and an Energy Department record differ."
+summary: >-
+  AAA's 2026 test found a 39.0 percent average drop in calculated EV range at
+  20°F versus 75°F. A 2019 test and an Energy Department record differ.
+description: >-
+  AAA's 2026 test found a 39.0 percent average drop in calculated EV range at
+  20°F versus 75°F. A 2019 test and an Energy Department record differ.
 tags:
   - explainer
   - range
   - cold-weather
 hero:
   src: cold-range-hero
-  alt: "A white electric crossover parked on a snowy residential street at dusk, with no people and no readable badges"
+  alt: >-
+    A white electric crossover parked on a snowy residential street at dusk,
+    with no people and no readable badges
   width: 1280
   height: 720
 images:
   - src: cold-range-glass
-    alt: "A view through a windshield onto a snow-covered street, from a dark dashboard with no readable screen text"
+    alt: >-
+      A view through a windshield onto a snow-covered street, from a dark
+      dashboard with no readable screen text
     after: 3
     width: 1280
     height: 720
   - src: cold-range-plug
-    alt: "A white electric crossover plugged into a wall charger inside an open garage, with snow outside and no people in view"
+    alt: >-
+      A white electric crossover plugged into a wall charger inside an open
+      garage, with snow outside and no people in view
     after: 7
     width: 1280
     height: 720
 sources:
-  - title: "AAA Study Reveals Temperature Impacts on EV and Hybrid Efficiencies and Costs"
-    url: "https://newsroom.aaa.com/2026/05/aaa-study-reveals-temperature-impacts-on-ev-and-hybrid-performance-efficiency-and-costs/"
-    publisher: "AAA Newsroom"
-    date: 2026-05-01
-  - title: "Temperature Effects on Electric and Hybrid Vehicle Efficiency"
-    url: "https://newsroom.aaa.com/wp-content/uploads/2026/04/Research-Report_EV-vs-Hybrid-Efficiency_17-Apr-26_FINAL_HQ-2-1.pdf"
-    publisher: "AAA"
-    date: 2026-11-21
-  - title: "AAA Electric Vehicle Range Testing"
-    url: "https://www.aaa.com/AAA/common/AAR/files/AAA-Electric-Vehicle-Range-Testing-Report.pdf"
-    publisher: "AAA"
-    date: 2026-11-21
-  - title: "2019 Electric Vehicle Range Full Research Report – Feb 2019"
-    url: "https://newsroom.aaa.com/asset/icy-temperatures-cut-electric-vehicle-range-nearly-in-half-report/"
-    publisher: "AAA Newsroom"
-    date: 2019-02-07
-  - title: "Fuel Economy in Cold Weather"
-    url: "https://www.fueleconomy.gov/feg/coldweather.shtml"
-    publisher: "FuelEconomy.gov"
-    date: 2026-11-21
-  - title: "Impact of Cold Ambient Temperature and Extreme Conditions on Electric Vehicles"
-    url: "https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf"
-    publisher: "U.S. Department of Energy Vehicle Technologies Office"
-    date: 2024-09-12
+  - title: >-
+      AAA Study Reveals Temperature Impacts on EV and Hybrid Efficiencies and
+      Costs
+    url: >-
+      https://newsroom.aaa.com/2026/05/aaa-study-reveals-temperature-impacts-on-ev-and-hybrid-performance-efficiency-and-costs/
+    publisher: AAA Newsroom
+    date: 2026-05-01T00:00:00.000Z
+    kind: secondary
+  - title: Temperature Effects on Electric and Hybrid Vehicle Efficiency
+    url: >-
+      https://newsroom.aaa.com/wp-content/uploads/2026/04/Research-Report_EV-vs-Hybrid-Efficiency_17-Apr-26_FINAL_HQ-2-1.pdf
+    publisher: AAA
+    date: 2026-11-21T00:00:00.000Z
+    kind: secondary
+  - title: AAA Electric Vehicle Range Testing
+    url: >-
+      https://www.aaa.com/AAA/common/AAR/files/AAA-Electric-Vehicle-Range-Testing-Report.pdf
+    publisher: AAA
+    date: 2026-11-21T00:00:00.000Z
+    kind: secondary
+  - title: 2019 Electric Vehicle Range Full Research Report – Feb 2019
+    url: >-
+      https://newsroom.aaa.com/asset/icy-temperatures-cut-electric-vehicle-range-nearly-in-half-report/
+    publisher: AAA Newsroom
+    date: 2019-02-07T00:00:00.000Z
+    kind: secondary
+  - title: Fuel Economy in Cold Weather
+    url: 'https://www.fueleconomy.gov/feg/coldweather.shtml'
+    publisher: FuelEconomy.gov
+    date: 2026-11-21T00:00:00.000Z
+    kind: primary
+  - title: >-
+      Impact of Cold Ambient Temperature and Extreme Conditions on Electric
+      Vehicles
+    url: >-
+      https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf
+    publisher: U.S. Department of Energy Vehicle Technologies Office
+    date: 2024-09-12T00:00:00.000Z
+    kind: primary
+verification: announced
 ---
-
 AAA's automotive engineering team said on 1 May 2026 that three electric vehicles, tested in a laboratory, lost 39.0 percent of calculated driving range on average at 20°F compared with 75°F, and 35.6 percent of MPGe. The [newsroom account](https://newsroom.aaa.com/2026/05/aaa-study-reveals-temperature-impacts-on-ev-and-hybrid-performance-efficiency-and-costs/) and the [research report](https://newsroom.aaa.com/wp-content/uploads/2026/04/Research-Report_EV-vs-Hybrid-Efficiency_17-Apr-26_FINAL_HQ-2-1.pdf) describe that test. The report cover says April 2026 and does not print a day. This desk first saved that PDF on 25 October 2026 and opened it again on 21 November 2026. The newsroom page, checked the same day, still showed the 39.0 percent range average and the 35.6 percent MPGe average.
 
 The cars ran on a chassis dynamometer at the Automobile Club of Southern California's Automotive Research Center. The newsroom calls that machine a treadmill for cars. Cabin temperature was set to 72°F. The test cell was held at 20°F, 75°F, or 95°F. The report says the runs followed a modified SAE J1634 procedure, changed so cabin air conditioning could be used at those temperatures. It says the results should not be compared with EPA fuel-economy or range labels, because the procedure is not the EPA certification test. The report's test-vehicle table lists a 2025 Chevrolet Equinox EV, front-wheel drive, LT; a 2025 Ford Mustang Mach-E, all-wheel drive, Premium Ext; and a 2025 Tesla Model Y, rear-wheel drive, Long Range. The same report also tested a Toyota Prius, a Honda CR-V Hybrid, and a Hyundai Tucson Hybrid. Its key findings put the hybrids' fuel-economy loss at 20°F at 22.8 percent versus 75°F.

@@ -3,51 +3,63 @@ title: 'Electric Truck Classes Explained: Class 1 to Class 8'
 date: '2026-11-11'
 updatedAt: '2026-11-11'
 category: Industry/Business
-summary: US trucks are grouped into eight weight classes by gross vehicle weight rating
-  (GVWR). What each class covers, where electric pickups, vans and semis fit, and
-  why battery weight makes the classes matter.
-description: US trucks are grouped into eight weight classes by gross vehicle weight
-  rating (GVWR). What each class covers, where electric pickups, vans and semis fit,
+summary: >-
+  US trucks are grouped into eight weight classes by gross vehicle weight rating
+  (GVWR). What each class covers, where electric pickups, vans and semis fit,
+  and why battery weight makes the classes matter.
+description: >-
+  US trucks are grouped into eight weight classes by gross vehicle weight rating
+  (GVWR). What each class covers, where electric pickups, vans and semis fit,
   and why battery weight makes the classes matter.
 tags:
-- electric-trucks
-- commercial vehicles
-- explainer
+  - electric-trucks
+  - commercial vehicles
+  - explainer
 author: EV News Desk
 hero:
   src: electric-truck-classes-hero
-  alt: White unbadged delivery van at a misty warehouse loading dock with a pallet
+  alt: >-
+    White unbadged delivery van at a misty warehouse loading dock with a pallet
     jack
   width: 1280
   height: 720
 images:
-- src: electric-truck-classes-1
-  alt: 'Close crop: White unbadged delivery van at a misty warehouse loading dock
-    with a pallet jack'
-  after: 2
-  width: 1280
-  height: 720
-- src: electric-truck-classes-2
-  alt: 'Wider view: White unbadged delivery van at a misty warehouse loading dock
-    with a pallet jack'
-  after: 4
-  width: 1280
-  height: 720
+  - src: electric-truck-classes-1
+    alt: >-
+      Close crop: White unbadged delivery van at a misty warehouse loading dock
+      with a pallet jack
+    after: 2
+    width: 1280
+    height: 720
+  - src: electric-truck-classes-2
+    alt: >-
+      Wider view: White unbadged delivery van at a misty warehouse loading dock
+      with a pallet jack
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'US DOE Alternative Fuels Data Center: Vehicle Weight Classes and Categories'
-  url: https://afdc.energy.gov/data/10380
-  publisher: afdc.energy.gov
-  date: '2026-11-11'
-- title: 'FuelEconomy.gov: Which Vehicles Are Tested'
-  url: https://www.fueleconomy.gov/feg/which_tested.shtml
-  publisher: fueleconomy.gov
-  date: '2026-11-11'
-- title: 'eCFR: 49 CFR 383.91, Commercial motor vehicle groups'
-  url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-F/section-383.91
-  publisher: ecfr.gov
-  date: '2026-11-11'
+  - title: >-
+      US DOE Alternative Fuels Data Center: Vehicle Weight Classes and
+      Categories
+    url: 'https://afdc.energy.gov/data/10380'
+    publisher: afdc.energy.gov
+    date: '2026-11-11'
+    kind: primary
+  - title: 'FuelEconomy.gov: Which Vehicles Are Tested'
+    url: 'https://www.fueleconomy.gov/feg/which_tested.shtml'
+    publisher: fueleconomy.gov
+    date: '2026-11-11'
+    kind: primary
+  - title: 'eCFR: 49 CFR 383.91, Commercial motor vehicle groups'
+    url: >-
+      https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-F/section-383.91
+    publisher: ecfr.gov
+    date: '2026-11-11'
+    kind: primary
+verification: announced
+disclaimer: financial
 ---
-
 News about electric trucks can be confusing, because "truck" covers everything from a family pickup to an 18-wheeler. In the US, the industry and regulators sort vehicles into **eight weight classes**. Knowing the classes makes it far easier to follow announcements about electric vans, box trucks and semis, and to see why battery weight is such a big issue for the heavier ones.
 
 ## Classes are based on GVWR

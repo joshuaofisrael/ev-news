@@ -1,11 +1,19 @@
 ---
-title: "Sazgar opens a 12,000-a-year tricycle plant in the Philippines, with electric models first"
-seoTitle: "Sazgar opens Philippine e-trike plant in Biñan, Laguna"
-date: 2026-10-31
-updatedAt: 2026-10-31
+title: >-
+  Sazgar opens a 12,000-a-year tricycle plant in the Philippines, with electric
+  models first
+seoTitle: 'Sazgar opens Philippine e-trike plant in Biñan, Laguna'
+date: 2026-10-31T00:00:00.000Z
+updatedAt: 2026-10-31T00:00:00.000Z
 category: Industry/Business
-summary: "Sazgar Philippines has opened a plant in Biñan City, Laguna, that can assemble about 12,000 three-wheelers a year, with electric models making up 60% of the first production mix. President Ferdinand Marcos Jr., who toured the site on 29 October, urged the company to use more Philippine-made parts."
-description: "Sazgar's new Laguna plant can build about 12,000 three-wheelers a year, 60% electric at first. Marcos urged more local parts."
+summary: >-
+  Sazgar Philippines has opened a plant in Biñan City, Laguna, that can assemble
+  about 12,000 three-wheelers a year, with electric models making up 60% of the
+  first production mix. President Ferdinand Marcos Jr., who toured the site on
+  29 October, urged the company to use more Philippine-made parts.
+description: >-
+  Sazgar's new Laguna plant can build about 12,000 three-wheelers a year, 60%
+  electric at first. Marcos urged more local parts.
 tags:
   - philippines
   - e-trike
@@ -14,39 +22,56 @@ tags:
   - southeast-asia
 hero:
   src: electric-tricycle-assembly-line
-  alt: "A row of new dark grey three-wheeled passenger vehicles with enclosed cabins lined up on a factory assembly line under bright lights, with no people"
+  alt: >-
+    A row of new dark grey three-wheeled passenger vehicles with enclosed cabins
+    lined up on a factory assembly line under bright lights, with no people
   width: 1200
   height: 675
 images:
   - src: electric-tricycles-charging-street
-    alt: "Two empty olive-grey three-wheeled passenger vehicles plugged into a white roadside charging post on a quiet street lined with palm trees, with no people"
+    alt: >-
+      Two empty olive-grey three-wheeled passenger vehicles plugged into a white
+      roadside charging post on a quiet street lined with palm trees, with no
+      people
     after: 2
     width: 1200
     height: 675
   - src: ev-battery-modules-production-line
-    alt: "Black battery modules with orange connectors lined up on an automated production line in a factory, with no people"
+    alt: >-
+      Black battery modules with orange connectors lined up on an automated
+      production line in a factory, with no people
     after: 5
     width: 1200
     height: 675
 sources:
-  - title: "Speech by President Ferdinand R. Marcos Jr. during his visit to the manufacturing and assembly plant of Sazgar Philippines Inc."
-    url: "https://pbbm.com.ph/speeches/speech-by-president-ferdinand-r-marcos-jr-during-his-visit-to-the-manufacturing-and-assembly-plant-of-sazgar-philippines-inc/"
-    publisher: "Office of the President of the Philippines"
-    date: 2026-10-29
-  - title: "PBBM champions sustainable mobility in e-trike assembly plant visit"
-    url: "https://ptvnews.ph/pbbm-champions-sustainable-mobility-in-e-trike-assembly-plant-visit/"
-    publisher: "PTV News"
-    date: 2026-10-29
-  - title: "Sazgar CEO highlights Philippine investment opportunities"
-    url: "https://tribune.net.ph/2026/10/29/sazgar-ceo-highlights-philippine-investment-opportunities"
-    publisher: "Daily Tribune"
-    date: 2026-10-29
-  - title: "PHL EV transition gains momentum"
-    url: "https://businessmirror.com.ph/2026/10/29/phl-ev-transition-gains-momentum/"
-    publisher: "BusinessMirror"
-    date: 2026-10-29
+  - title: >-
+      Speech by President Ferdinand R. Marcos Jr. during his visit to the
+      manufacturing and assembly plant of Sazgar Philippines Inc.
+    url: >-
+      https://pbbm.com.ph/speeches/speech-by-president-ferdinand-r-marcos-jr-during-his-visit-to-the-manufacturing-and-assembly-plant-of-sazgar-philippines-inc/
+    publisher: Office of the President of the Philippines
+    date: 2026-10-29T00:00:00.000Z
+    kind: secondary
+  - title: PBBM champions sustainable mobility in e-trike assembly plant visit
+    url: >-
+      https://ptvnews.ph/pbbm-champions-sustainable-mobility-in-e-trike-assembly-plant-visit/
+    publisher: PTV News
+    date: 2026-10-29T00:00:00.000Z
+    kind: secondary
+  - title: Sazgar CEO highlights Philippine investment opportunities
+    url: >-
+      https://tribune.net.ph/2026/10/29/sazgar-ceo-highlights-philippine-investment-opportunities
+    publisher: Daily Tribune
+    date: 2026-10-29T00:00:00.000Z
+    kind: secondary
+  - title: PHL EV transition gains momentum
+    url: 'https://businessmirror.com.ph/2026/10/29/phl-ev-transition-gains-momentum/'
+    publisher: BusinessMirror
+    date: 2026-10-29T00:00:00.000Z
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 A new factory in the Philippines will build electric tricycles, the motorcycle-and-sidecar taxis that carry passengers in towns across the country. Sazgar Philippines inaugurated its plant in Biñan City, Laguna, on Thursday 29 October, according to the [Daily Tribune](https://tribune.net.ph/2026/10/29/sazgar-ceo-highlights-philippine-investment-opportunities). The site is designed to assemble about 12,000 three-wheelers a year, and electric models make up 60% of the initial production mix, with petrol models making up the rest.
 
 ## A first plant outside Pakistan

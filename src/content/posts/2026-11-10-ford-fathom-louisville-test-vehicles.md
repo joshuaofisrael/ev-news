@@ -1,19 +1,22 @@
 ---
-title: Ford builds its first Fathom electric pickups on the Louisville production
+title: >-
+  Ford builds its first Fathom electric pickups on the Louisville production
   line
 date: '2026-11-10'
 updatedAt: '2026-11-10'
 category: Industry/Business
-summary: Ford says 90% of Fathom validation testing is done and the first trucks have
+summary: >-
+  Ford says 90% of Fathom validation testing is done and the first trucks have
   come off its rebuilt Louisville line, with deliveries due late 2027.
-description: Ford says 90% of Fathom validation testing is done and the first trucks
-  have come off its rebuilt Louisville line, with deliveries due late 2027.
+description: >-
+  Ford says 90% of Fathom validation testing is done and the first trucks have
+  come off its rebuilt Louisville line, with deliveries due late 2027.
 tags:
-- ford
-- fathom
-- electric-pickup
-- manufacturing
-- uev-platform
+  - ford
+  - fathom
+  - electric-pickup
+  - manufacturing
+  - uev-platform
 author: EV News Desk
 hero:
   src: ford-fathom-louisville-test-vehicles-hero
@@ -21,23 +24,29 @@ hero:
   width: 1280
   height: 720
 images:
-- src: ford-fathom-louisville-test-vehicles-1
-  alt: 'Close crop: Unbadged electric pickup parked on a foggy coastal cliff overlook'
-  after: 2
-  width: 1280
-  height: 720
-- src: ford-fathom-louisville-test-vehicles-2
-  alt: 'Wider view: Unbadged electric pickup parked on a foggy coastal cliff overlook'
-  after: 4
-  width: 1280
-  height: 720
+  - src: ford-fathom-louisville-test-vehicles-1
+    alt: >-
+      Close crop: Unbadged electric pickup parked on a foggy coastal cliff
+      overlook
+    after: 2
+    width: 1280
+    height: 720
+  - src: ford-fathom-louisville-test-vehicles-2
+    alt: >-
+      Wider view: Unbadged electric pickup parked on a foggy coastal cliff
+      overlook
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Ford's Radical New EV Manufacturing Process Is Already Building Trucks
-  url: https://insideevs.com/news/814711/ford-first-fathoms-pre-production/
-  publisher: InsideEVs
-  date: '2026-11-10'
+  - title: Ford's Radical New EV Manufacturing Process Is Already Building Trucks
+    url: 'https://insideevs.com/news/814711/ford-first-fathoms-pre-production/'
+    publisher: InsideEVs
+    date: '2026-11-10'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Ford has started building Fathom electric pickups on the actual production line at its Louisville Assembly Plant, a year before the truck is due to reach customers. Chief operating officer Kumar Galhotra told investors on the company's latest earnings call that "90% of the validation testing has been completed," [InsideEVs reported](https://insideevs.com/news/814711/ford-first-fathoms-pre-production/).
 
 ## Validation trucks, not customer trucks

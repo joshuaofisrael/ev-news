@@ -1,46 +1,67 @@
 ---
-title: "Chinese outlets say Jetta's first electric sedan, the M6, passed 10,000 orders within 19 hours of going on sale"
-seoTitle: "Jetta M6 electric sedan passes 10,000 orders, reports say"
-date: 2026-10-26
-updatedAt: 2026-10-26
+title: >-
+  Chinese outlets say Jetta's first electric sedan, the M6, passed 10,000 orders
+  within 19 hours of going on sale
+seoTitle: 'Jetta M6 electric sedan passes 10,000 orders, reports say'
+date: 2026-10-26T00:00:00.000Z
+updatedAt: 2026-10-26T00:00:00.000Z
 category: Cars
-summary: "Wall Street CN and CarNewsChina say Jetta's first battery-electric car, the M6, passed 10,000 locked orders within 19 hours of going on sale on 22 October. Global Times, on 25 October, says 10,000 orders and does not use the word locked. The price band in all three is 79,800 to 99,800 yuan."
-description: "Chinese outlets say Jetta's first EV, the M6, passed 10,000 orders within 19 hours of going on sale on 22 October."
+summary: >-
+  Wall Street CN and CarNewsChina say Jetta's first battery-electric car, the
+  M6, passed 10,000 locked orders within 19 hours of going on sale on 22
+  October. Global Times, on 25 October, says 10,000 orders and does not use the
+  word locked. The price band in all three is 79,800 to 99,800 yuan.
+description: >-
+  Chinese outlets say Jetta's first EV, the M6, passed 10,000 orders within 19
+  hours of going on sale on 22 October.
 tags:
   - jetta
   - volkswagen
   - china
 hero:
   src: jetta-m6-hero
-  alt: "A white sedan on a city boulevard with autumn trees, and no readable badges"
+  alt: 'A white sedan on a city boulevard with autumn trees, and no readable badges'
   width: 1280
   height: 720
 images:
   - src: jetta-m6-cabin
-    alt: "A minimal car interior with a large central screen and empty front seats, and no readable logos"
+    alt: >-
+      A minimal car interior with a large central screen and empty front seats,
+      and no readable logos
     after: 4
     width: 1280
     height: 720
   - src: jetta-m6-line
-    alt: "Car bodies moving along an assembly line with industrial robots, and no readable badges"
+    alt: >-
+      Car bodies moving along an assembly line with industrial robots, and no
+      readable badges
     after: 8
     width: 1280
     height: 720
 sources:
-  - title: "捷达M6开局锁单破万，一汽大众打响纯电反攻"
-    url: "https://wallstreetcn.com/articles/3784341"
-    publisher: "Wall Street CN"
-    date: 2026-10-23
-  - title: "Volkswagen’s 11,900 USD Jetta M6 EV is a hit in China, gets 10,000 orders in 19 hours"
-    url: "https://carnewschina.com/2026/10/24/volkswagens-jetta-m6-ev-is-a-hit-in-china-gets-10000-orders-in-19-hours/"
-    publisher: "CarNewsChina"
-    date: 2026-10-24
-  - title: "Jetta’s first EV model M6 secures 10,000 orders in 19 hours, as FAW-Volkswagen ramps up green electrification drive"
-    url: "https://www.globaltimes.cn/page/202610/1372904.shtml"
-    publisher: "Global Times"
-    date: 2026-10-25
+  - title: 捷达M6开局锁单破万，一汽大众打响纯电反攻
+    url: 'https://wallstreetcn.com/articles/3784341'
+    publisher: Wall Street CN
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Volkswagen’s 11,900 USD Jetta M6 EV is a hit in China, gets 10,000 orders
+      in 19 hours
+    url: >-
+      https://carnewschina.com/2026/10/24/volkswagens-jetta-m6-ev-is-a-hit-in-china-gets-10000-orders-in-19-hours/
+    publisher: CarNewsChina
+    date: 2026-10-24T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Jetta’s first EV model M6 secures 10,000 orders in 19 hours, as
+      FAW-Volkswagen ramps up green electrification drive
+    url: 'https://www.globaltimes.cn/page/202610/1372904.shtml'
+    publisher: Global Times
+    date: 2026-10-25T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 FAW-Volkswagen's Jetta brand put its first battery-electric car, the M6 sedan, on sale in China on 22 October 2026, and Chinese outlets say orders passed 10,000 within 19 hours. [Wall Street CN](https://wallstreetcn.com/articles/3784341), in a story timestamped 23 October at 20:56, says Jetta announced that day that locked orders for the M6, its first new-energy model, had reached 10,000 in the 19 hours after the launch. [CarNewsChina](https://carnewschina.com/2026/10/24/volkswagens-jetta-m6-ev-is-a-hit-in-china-gets-10000-orders-in-19-hours/), on 24 October, says the joint venture said it took 19 hours to pass 10,000 locked orders after the 22 October launch. [Global Times](https://www.globaltimes.cn/page/202610/1372904.shtml), published at 15:31 on 25 October, says Jetta secured 10,000 orders for the M6 within 19 hours of going on sale, and that the car went on sale on Thursday. It does not use the word locked. This desk did not open a Jetta or FAW-Volkswagen release of its own. The tally is what these outlets attribute to the company.
 
 All three put the price band at 79,800 to 99,800 yuan, and all three say every version sits under 100,000 yuan. Wall Street CN names three versions: the 465 Pro at 79,800 yuan, the 555 Max at 89,800 yuan, and the 555 Ultra at 99,800 yuan. It says the first two are each 1,000 yuan under their earlier pre-sale prices, and that the top price stayed at 99,800 yuan. CarNewsChina prints the same band and converts it to about 11,900 to 14,900 U.S. dollars. Global Times converts only the low end, to 11,960 dollars. The yuan prices match. The dollar conversions are each outlet's, and they do not match each other. This desk is not picking a dollar price.

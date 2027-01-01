@@ -1,19 +1,21 @@
 ---
-title: Yangwang U9 Xtreme hits 503.17 km/h, the first production car past 500 km/h
+title: 'Yangwang U9 Xtreme hits 503.17 km/h, the first production car past 500 km/h'
 date: '2026-11-07'
 updatedAt: '2026-11-07'
 publishAt: '2026-11-07T15:50:00.000Z'
 category: Cars
-summary: BYD's Yangwang U9 Xtreme reached 503.17 km/h on a closed Abu Dhabi highway
-  on 1 November. The FIA recognised the speed, and Guinness World Records awarded
+summary: >-
+  BYD's Yangwang U9 Xtreme reached 503.17 km/h on a closed Abu Dhabi highway on
+  1 November. The FIA recognised the speed, and Guinness World Records awarded
   two single-direction records.
-description: The electric Yangwang U9 Xtreme reached 503.17 km/h in Abu Dhabi, a speed
+description: >-
+  The electric Yangwang U9 Xtreme reached 503.17 km/h in Abu Dhabi, a speed
   recognised by the FIA and the first production car run past 500 km/h.
 tags:
-- byd
-- yangwang
-- hypercar
-- speed-record
+  - byd
+  - yangwang
+  - hypercar
+  - speed-record
 author: EV News Desk
 hero:
   src: yangwang-u9-xtreme-503-kmh-fia-record-hero
@@ -21,36 +23,46 @@ hero:
   width: 1280
   height: 720
 images:
-- src: yangwang-u9-xtreme-503-kmh-fia-record-1
-  alt: 'Close crop: Unbadged silver electric hypercar speeding across a white salt
-    flat'
-  after: 2
-  width: 1280
-  height: 720
-- src: yangwang-u9-xtreme-503-kmh-fia-record-2
-  alt: 'Wider view: Unbadged silver electric hypercar speeding across a white salt
-    flat'
-  after: 4
-  width: 1280
-  height: 720
+  - src: yangwang-u9-xtreme-503-kmh-fia-record-1
+    alt: >-
+      Close crop: Unbadged silver electric hypercar speeding across a white salt
+      flat
+    after: 2
+    width: 1280
+    height: 720
+  - src: yangwang-u9-xtreme-503-kmh-fia-record-2
+    alt: >-
+      Wider view: Unbadged silver electric hypercar speeding across a white salt
+      flat
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'BYD Europe on X: A new world record for the YANGWANG U9 Xtreme. 503.17km/h'
-  url: https://x.com/BYD_Europe/status/2118607070450655711
-  publisher: BYD Europe on X
-  date: '2026-11-06'
-- title: YANGWANG U9 Xtreme surpasses 500 km/h with speed achievement recognised by
-    the FIA
-  url: https://www.fia.com/news/yangwang-u9-xtreme-surpasses-500-kmh-speed-achievement-recognised-fia
-  publisher: FIA
-  date: '2026-11-06'
-- title: Highest speed achieved by an electric production car in a single-direction
-    run
-  url: https://www.guinnessworldrecords.com/world-records/791227-highest-speed-achieved-by-an-electric-car-in-a-single-direction-run
-  publisher: Guinness World Records
-  date: '2026-11-06'
+  - title: 'BYD Europe on X: A new world record for the YANGWANG U9 Xtreme. 503.17km/h'
+    url: 'https://x.com/BYD_Europe/status/2118607070450655711'
+    publisher: BYD Europe on X
+    date: '2026-11-06'
+    kind: secondary
+  - title: >-
+      YANGWANG U9 Xtreme surpasses 500 km/h with speed achievement recognised by
+      the FIA
+    url: >-
+      https://www.fia.com/news/yangwang-u9-xtreme-surpasses-500-kmh-speed-achievement-recognised-fia
+    publisher: FIA
+    date: '2026-11-06'
+    kind: secondary
+  - title: >-
+      Highest speed achieved by an electric production car in a single-direction
+      run
+    url: >-
+      https://www.guinnessworldrecords.com/world-records/791227-highest-speed-achieved-by-an-electric-car-in-a-single-direction-run
+    publisher: Guinness World Records
+    date: '2026-11-06'
+    kind: secondary
 seoTitle: Yangwang U9 Xtreme 503.17 km/h record recognised by the FIA
+verification: announced
+disclaimer: financial
 ---
-
 BYD's electric Yangwang U9 Xtreme has reached 503.17 km/h (312.65 mph), making it the first production car to go faster than 500 km/h. The FIA, motorsport's world governing body, has recognised the speed.
 
 BYD Europe [announced the run on X](https://x.com/BYD_Europe/status/2118607070450655711):

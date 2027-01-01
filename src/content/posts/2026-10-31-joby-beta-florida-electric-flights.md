@@ -1,11 +1,20 @@
 ---
-title: "Electric aircraft from Joby and BETA fly St. Petersburg to Tampa under a federal pilot programme"
-seoTitle: "Joby and BETA fly electric aircraft to Tampa"
-date: 2026-10-31
-updatedAt: 2026-10-31
+title: >-
+  Electric aircraft from Joby and BETA fly St. Petersburg to Tampa under a
+  federal pilot programme
+seoTitle: Joby and BETA fly electric aircraft to Tampa
+date: 2026-10-31T00:00:00.000Z
+updatedAt: 2026-10-31T00:00:00.000Z
 category: Industry/Business
-summary: "BETA Technologies and Joby Aviation flew electric aircraft from St. Petersburg's Albert Whitted Airport to Tampa International, as the state's transportation department became the seventh site to start flying under the U.S. eVTOL Integration Pilot Program. Neither company has started passenger service, and no fares or booking dates have been announced."
-description: "Joby and BETA flew electric aircraft from St. Pete to Tampa International as the federal eVTOL pilot programme reached Tampa Bay."
+summary: >-
+  BETA Technologies and Joby Aviation flew electric aircraft from St.
+  Petersburg's Albert Whitted Airport to Tampa International, as the state's
+  transportation department became the seventh site to start flying under the
+  U.S. eVTOL Integration Pilot Program. Neither company has started passenger
+  service, and no fares or booking dates have been announced.
+description: >-
+  Joby and BETA flew electric aircraft from St. Pete to Tampa International as
+  the federal eVTOL pilot programme reached Tampa Bay.
 tags:
   - joby
   - beta-technologies
@@ -15,43 +24,70 @@ tags:
   - faa
 hero:
   src: evtol-air-taxi-over-bay
-  alt: "A white electric air taxi with six tilting propellers flying low over a calm bay with a city skyline in the distance at sunrise, with no markings"
+  alt: >-
+    A white electric air taxi with six tilting propellers flying low over a calm
+    bay with a city skyline in the distance at sunrise, with no markings
   width: 1200
   height: 675
 images:
   - src: electric-fixed-wing-aircraft-apron
-    alt: "A white single-propeller electric airplane with long straight wings parked on an airport apron under a clear blue sky, with a control tower behind and no markings"
+    alt: >-
+      A white single-propeller electric airplane with long straight wings parked
+      on an airport apron under a clear blue sky, with a control tower behind
+      and no markings
     after: 2
     width: 1200
     height: 675
   - src: vertiport-landing-pad-airport
-    alt: "An empty rooftop landing pad with a white circle marking beside an airport terminal at sunrise, with a grey equipment cabinet at its edge and no aircraft"
+    alt: >-
+      An empty rooftop landing pad with a white circle marking beside an airport
+      terminal at sunrise, with a grey equipment cabinet at its edge and no
+      aircraft
     after: 5
     width: 1200
     height: 675
 sources:
-  - title: "Trump's Transportation Secretary Sean P. Duffy Marks Major Milestone in Administration's Successful eVTOL Pilot Program"
-    url: "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-marks-major-milestone-administrations"
-    publisher: "Federal Aviation Administration"
-    date: 2026-10-30
-  - title: "Joby Brings Its Vertical Takeoff and Landing Air Taxi to Florida"
-    url: "https://www.jobyaviation.com/news/joby-brings-its-vertical-takeoff-and-landing-air-taxi-to-florida"
-    publisher: "Joby Aviation"
-    date: 2026-10-30
-  - title: "BETA Completes 14 All-Electric Flights Across Florida Under U.S. DOT and FAA's eVTOL Integration Pilot Program"
-    url: "https://investors.beta.team/news-events/press-releases/detail/122/beta-completes-14-all-electric-flights-across-florida-under-u-s-dot-and-faas-evtol-integration-pilot-program"
-    publisher: "BETA Technologies"
-    date: 2026-10-30
-  - title: "An electric aircraft demonstration in Tampa offers a glimpse at possible future travel in Florida"
-    url: "https://www.wusf.org/transportation/2026-10-30/an-electric-aircraft-demonstration-in-tampa-offers-a-glimpse-at-possible-future-travel-in-florida"
-    publisher: "WUSF"
-    date: 2026-10-30
-  - title: "Electric air taxi flies from St. Pete to Tampa International Airport in Florida test"
-    url: "https://www.fox13news.com/news/electric-air-taxi-fly-from-st-pete-tampa-international-florida-test"
-    publisher: "FOX 13 Tampa Bay"
-    date: 2026-10-30
+  - title: >-
+      Trump's Transportation Secretary Sean P. Duffy Marks Major Milestone in
+      Administration's Successful eVTOL Pilot Program
+    url: >-
+      https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-marks-major-milestone-administrations
+    publisher: Federal Aviation Administration
+    date: 2026-10-30T00:00:00.000Z
+    kind: primary
+  - title: Joby Brings Its Vertical Takeoff and Landing Air Taxi to Florida
+    url: >-
+      https://www.jobyaviation.com/news/joby-brings-its-vertical-takeoff-and-landing-air-taxi-to-florida
+    publisher: Joby Aviation
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      BETA Completes 14 All-Electric Flights Across Florida Under U.S. DOT and
+      FAA's eVTOL Integration Pilot Program
+    url: >-
+      https://investors.beta.team/news-events/press-releases/detail/122/beta-completes-14-all-electric-flights-across-florida-under-u-s-dot-and-faas-evtol-integration-pilot-program
+    publisher: BETA Technologies
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      An electric aircraft demonstration in Tampa offers a glimpse at possible
+      future travel in Florida
+    url: >-
+      https://www.wusf.org/transportation/2026-10-30/an-electric-aircraft-demonstration-in-tampa-offers-a-glimpse-at-possible-future-travel-in-florida
+    publisher: WUSF
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Electric air taxi flies from St. Pete to Tampa International Airport in
+      Florida test
+    url: >-
+      https://www.fox13news.com/news/electric-air-taxi-fly-from-st-pete-tampa-international-florida-test
+    publisher: FOX 13 Tampa Bay
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Two electric aircraft flew across Tampa Bay this week as Florida joined a U.S. government programme meant to bring electric air taxis into everyday airspace. BETA Technologies' ALIA CX300 and Joby Aviation's S4 flew from Albert Whitted Airport in St. Petersburg to Tampa International Airport, according to the [Federal Aviation Administration](https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-marks-major-milestone-administrations). The FAA says the Florida Department of Transportation ran the flights with the two companies to test cargo deliveries and routes over the Tampa Bay area. Neither company is carrying paying passengers yet.
 
 ## A route with history

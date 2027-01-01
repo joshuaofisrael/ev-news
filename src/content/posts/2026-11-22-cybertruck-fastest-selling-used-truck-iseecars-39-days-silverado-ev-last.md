@@ -1,44 +1,64 @@
 ---
-title: The Cybertruck is now America’s fastest-selling used pickup, and it beats the average truck by nearly four weeks
+title: >-
+  The Cybertruck is now America’s fastest-selling used pickup, and it beats the
+  average truck by nearly four weeks
 date: '2026-11-22T14:10:00.000Z'
 updatedAt: '2026-11-22T14:10:00.000Z'
 category: Cars
-summary: An iSeeCars study of 1.1 million used-car sales in October 2026 found the Tesla Cybertruck sold in an average of 39.1 days, against 65.5 days for all used trucks. Electric pickups took three of the top four spots, but the Chevrolet Silverado EV came last.
-description: An iSeeCars study of 1.1 million used-car sales in October 2026 found the Tesla Cybertruck sold in an average of 39.1 days, against 65.5 days for all used trucks. Electric pickups took three of the top four spots, but the Chevrolet Silverado EV came last.
+summary: >-
+  An iSeeCars study of 1.1 million used-car sales in October 2026 found the
+  Tesla Cybertruck sold in an average of 39.1 days, against 65.5 days for all
+  used trucks. Electric pickups took three of the top four spots, but the
+  Chevrolet Silverado EV came last.
+description: >-
+  An iSeeCars study of 1.1 million used-car sales in October 2026 found the
+  Tesla Cybertruck sold in an average of 39.1 days, against 65.5 days for all
+  used trucks. Electric pickups took three of the top four spots, but the
+  Chevrolet Silverado EV came last.
 tags:
-- tesla
-- cybertruck
-- used evs
-- pickup-trucks
-- iseecars
+  - tesla
+  - cybertruck
+  - used evs
+  - pickup-trucks
+  - iseecars
 author: EV News Desk
 hero:
-  src: cybertruck-fastest-selling-used-truck-iseecars-39-days-silverado-ev-last-hero
-  alt: Unbadged pickup truck parked on a coastal road in morning fog, no people, logos or readable text
+  src: >-
+    cybertruck-fastest-selling-used-truck-iseecars-39-days-silverado-ev-last-hero
+  alt: >-
+    Unbadged pickup truck parked on a coastal road in morning fog, no people,
+    logos or readable text
   width: 1280
   height: 720
 images:
-- src: cybertruck-fastest-selling-used-truck-iseecars-39-days-silverado-ev-last-1
-  alt: 'Close crop: Unbadged pickup truck parked on a coastal road in morning fog, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: cybertruck-fastest-selling-used-truck-iseecars-39-days-silverado-ev-last-2
-  alt: 'Wider view: Unbadged pickup truck parked on a coastal road in morning fog, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: cybertruck-fastest-selling-used-truck-iseecars-39-days-silverado-ev-last-1
+    alt: >-
+      Close crop: Unbadged pickup truck parked on a coastal road in morning fog,
+      no people, logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: cybertruck-fastest-selling-used-truck-iseecars-39-days-silverado-ev-last-2
+    alt: >-
+      Wider view: Unbadged pickup truck parked on a coastal road in morning fog,
+      no people, logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'X Freeze on X: Cybertruck is the fastest-selling used truck'
-  url: https://x.com/XFreeze/status/2124041754278277534
-  publisher: X post
-  date: '2026-11-21'
-- title: Tesla's Cybertruck Is the Fastest-Selling Used Truck
-  url: https://www.iseecars.com/articles/teslas-cybertruck-is-the-fastest-selling-used-truck
-  publisher: iSeeCars
-  date: '2026-11-20'
+  - title: 'X Freeze on X: Cybertruck is the fastest-selling used truck'
+    url: 'https://x.com/XFreeze/status/2124041754278277534'
+    publisher: X post
+    date: '2026-11-21'
+    kind: secondary
+  - title: Tesla's Cybertruck Is the Fastest-Selling Used Truck
+    url: >-
+      https://www.iseecars.com/articles/teslas-cybertruck-is-the-fastest-selling-used-truck
+    publisher: iSeeCars
+    date: '2026-11-20'
+    kind: secondary
+verification: reported
 ---
-
 For a truck that drew so many jokes at launch, the Cybertruck is moving fast on the used market. An [X post on Saturday](https://x.com/XFreeze/status/2124041754278277534) highlighted new data showing it is now the fastest-selling used pickup in America.
 
 ## The numbers

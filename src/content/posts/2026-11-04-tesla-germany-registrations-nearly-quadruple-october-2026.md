@@ -1,9 +1,15 @@
 ---
-title: "Tesla's German Registrations Nearly Quadruple in October, KBA Data Show"
-description: "Tesla registered 2,932 new cars in Germany in October, up 290.9% on a year earlier, as German battery-electric registrations rose 79.5%, Reuters reported."
-summary: "Tesla registered 2,932 new cars in Germany in October, up 290.9% on a year earlier, as German battery-electric registrations rose 79.5%, Reuters reported."
-date: 2026-11-04
-updatedAt: 2026-11-04
+title: 'Tesla''s German Registrations Nearly Quadruple in October, KBA Data Show'
+description: >-
+  Tesla registered 2,932 new cars in Germany in October, up 290.9% on a year
+  earlier, as German battery-electric registrations rose 79.5%, Reuters
+  reported.
+summary: >-
+  Tesla registered 2,932 new cars in Germany in October, up 290.9% on a year
+  earlier, as German battery-electric registrations rose 79.5%, Reuters
+  reported.
+date: 2026-11-04T00:00:00.000Z
+updatedAt: 2026-11-04T00:00:00.000Z
 category: Cars
 tags:
   - tesla
@@ -11,35 +17,46 @@ tags:
   - ev-sales
 hero:
   src: tesla-germany-registrations-nearly-quadruple-october-2026-hero
-  alt: "Rows of new unbranded white and grey electric SUVs parked in a lot under an overcast autumn sky"
+  alt: >-
+    Rows of new unbranded white and grey electric SUVs parked in a lot under an
+    overcast autumn sky
   width: 1280
   height: 720
 images:
   - src: tesla-germany-registrations-nearly-quadruple-october-2026-1
-    alt: "Close crop: rows of new unbranded white and grey electric SUVs parked in a lot under an overcast autumn sky"
+    alt: >-
+      Close crop: rows of new unbranded white and grey electric SUVs parked in a
+      lot under an overcast autumn sky
     after: 2
     width: 1280
     height: 720
   - src: tesla-germany-registrations-nearly-quadruple-october-2026-2
-    alt: "Close crop: rows of new unbranded white and grey electric SUVs parked in a lot under an overcast autumn sky"
+    alt: >-
+      Close crop: rows of new unbranded white and grey electric SUVs parked in a
+      lot under an overcast autumn sky
     after: 5
     width: 1280
     height: 720
 sources:
-  - title: "Reuters via Euronext report"
-    url: "https://live.euronext.com/en/financial-news/teslas-new-registrations-germany-nearly-quadruple-october-kba-says"
-    publisher: "Reuters via Euronext"
-    date: 2026-11-04
-  - title: "Mein Tesla Blog report"
-    url: "https://mein-tesla-blog.de/blog/aktuelles/tesla-neuzulassungen-oktober-2026/"
-    publisher: "Mein Tesla Blog"
-    date: 2026-11-04
-  - title: "Tesla's car registrations in Germany were up 290% YoY in October"
-    url: "https://x.com/SawyerMerritt/status/2117972065881850311"
-    publisher: "Sawyer Merritt on X"
-    date: 2026-11-04
+  - title: Reuters via Euronext report
+    url: >-
+      https://live.euronext.com/en/financial-news/teslas-new-registrations-germany-nearly-quadruple-october-kba-says
+    publisher: Reuters via Euronext
+    date: 2026-11-04T00:00:00.000Z
+    kind: secondary
+  - title: Mein Tesla Blog report
+    url: >-
+      https://mein-tesla-blog.de/blog/aktuelles/tesla-neuzulassungen-oktober-2026/
+    publisher: Mein Tesla Blog
+    date: 2026-11-04T00:00:00.000Z
+    kind: secondary
+  - title: Tesla's car registrations in Germany were up 290% YoY in October
+    url: 'https://x.com/SawyerMerritt/status/2117972065881850311'
+    publisher: Sawyer Merritt on X
+    date: 2026-11-04T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 Tesla's new car registrations in Germany nearly quadrupled in October 2026 from a year earlier, according to figures from Germany's Federal Motor Transport Authority (KBA) [reported by Reuters via Euronext](https://live.euronext.com/en/financial-news/teslas-new-registrations-germany-nearly-quadruple-october-kba-says). Tesla registered 2,932 cars in the month, up 290.9%.
 
 From January to October, Tesla's German registrations rose 206.1% to 47,742.

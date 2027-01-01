@@ -1,12 +1,19 @@
 ---
-title: "EV charging levels explained: Level 1, Level 2 and DC fast charging"
-seoTitle: "EV charging levels explained: Level 1 vs Level 2 vs DC fast"
-date: 2026-11-02
-publishAt: 2026-11-02T11:00:00Z
-updatedAt: 2026-11-02
+title: 'EV charging levels explained: Level 1, Level 2 and DC fast charging'
+seoTitle: 'EV charging levels explained: Level 1 vs Level 2 vs DC fast'
+date: 2026-11-02T00:00:00.000Z
+publishAt: 2026-11-02T11:00:00.000Z
+updatedAt: 2026-11-02T00:00:00.000Z
 category: Charging
-summary: "Electric cars in the U.S. charge at three broad levels. Level 1 uses a household outlet, Level 2 uses 240 V or 208 V service and suits overnight charging, and DC fast charging bypasses the car's onboard charger for road trips. Here is what each one delivers, using federal Alternative Fuels Data Center figures."
-description: "Level 1, Level 2 and DC fast charging compared: voltage, power, range added per hour and where each one fits."
+summary: >-
+  Electric cars in the U.S. charge at three broad levels. Level 1 uses a
+  household outlet, Level 2 uses 240 V or 208 V service and suits overnight
+  charging, and DC fast charging bypasses the car's onboard charger for road
+  trips. Here is what each one delivers, using federal Alternative Fuels Data
+  Center figures.
+description: >-
+  Level 1, Level 2 and DC fast charging compared: voltage, power, range added
+  per hour and where each one fits.
 tags:
   - charging
   - explainer
@@ -15,31 +22,40 @@ tags:
   - nacs
 hero:
   src: dc-fast-chargers-palm-plaza-sunset
-  alt: "A row of tall DC fast charging units in an open plaza at sunset, with palm trees behind and no people or brand names"
+  alt: >-
+    A row of tall DC fast charging units in an open plaza at sunset, with palm
+    trees behind and no people or brand names
   width: 1200
   height: 675
 images:
   - src: dark-electric-pickup-home-garage-charging
-    alt: "A dark electric pickup parked in a home garage with a charging cable plugged into its side port from a wall unit"
+    alt: >-
+      A dark electric pickup parked in a home garage with a charging cable
+      plugged into its side port from a wall unit
     after: 3
     width: 1200
     height: 675
   - src: charging-connector-car-port-closeup
-    alt: "Close view of a charging connector seated in the open charge port of an electric car, with no logos visible"
+    alt: >-
+      Close view of a charging connector seated in the open charge port of an
+      electric car, with no logos visible
     after: 6
     width: 1200
     height: 675
 sources:
-  - title: "Developing Infrastructure to Charge Electric Vehicles"
-    url: "https://afdc.energy.gov/fuels/electricity-stations"
-    publisher: "U.S. Department of Energy, Alternative Fuels Data Center"
-    date: 2026-11-01
-  - title: "Electric Vehicle Charging Infrastructure Development"
-    url: "https://afdc.energy.gov/fuels/electricity-infrastructure-development"
-    publisher: "U.S. Department of Energy, Alternative Fuels Data Center"
-    date: 2026-11-01
+  - title: Developing Infrastructure to Charge Electric Vehicles
+    url: 'https://afdc.energy.gov/fuels/electricity-stations'
+    publisher: 'U.S. Department of Energy, Alternative Fuels Data Center'
+    date: 2026-11-01T00:00:00.000Z
+    kind: primary
+  - title: Electric Vehicle Charging Infrastructure Development
+    url: 'https://afdc.energy.gov/fuels/electricity-infrastructure-development'
+    publisher: 'U.S. Department of Energy, Alternative Fuels Data Center'
+    date: 2026-11-01T00:00:00.000Z
+    kind: primary
+verification: announced
+disclaimer: financial
 ---
-
 Electric cars in the United States charge at three broad levels: Level 1, Level 2 and DC fast charging. The difference is mostly about voltage, power and where the charger converts grid electricity into the direct current a battery stores. The figures below come from the federal [Alternative Fuels Data Center](https://afdc.energy.gov/fuels/electricity-stations) (AFDC), run by the Department of Energy.
 
 ## Level 1: the household outlet

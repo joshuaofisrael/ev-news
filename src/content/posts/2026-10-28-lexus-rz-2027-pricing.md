@@ -1,42 +1,59 @@
 ---
-title: "Lexus prices the 2027 RZ from $47,495, and the figure includes delivery"
-seoTitle: "Lexus prices the 2027 RZ from $47,495 with delivery"
-date: 2026-10-28
-updatedAt: 2026-10-28
+title: 'Lexus prices the 2027 RZ from $47,495, and the figure includes delivery'
+seoTitle: 'Lexus prices the 2027 RZ from $47,495 with delivery'
+date: 2026-10-28T00:00:00.000Z
+updatedAt: 2026-10-28T00:00:00.000Z
 category: Cars
-summary: "Lexus says the 2027 RZ starts at $47,495, and its pricing chart says that figure includes a $1,395 delivery fee. Battery sizes are 74.69 kWh and 76.96 kWh. Manufacturer-estimated range is 301 miles on one version. Autoblog's 2026 comparison is separate."
-description: "Lexus says the 2027 RZ starts at $47,495, including delivery, with a 301-mile estimate on one model."
+summary: >-
+  Lexus says the 2027 RZ starts at $47,495, and its pricing chart says that
+  figure includes a $1,395 delivery fee. Battery sizes are 74.69 kWh and 76.96
+  kWh. Manufacturer-estimated range is 301 miles on one version. Autoblog's 2026
+  comparison is separate.
+description: >-
+  Lexus says the 2027 RZ starts at $47,495, including delivery, with a 301-mile
+  estimate on one model.
 tags:
   - lexus
   - rz
   - pricing
 hero:
   src: lexus-rz-hero
-  alt: "A silver family crossover parked beside a plain charger in an empty lot, with no badges and no people"
+  alt: >-
+    A silver family crossover parked beside a plain charger in an empty lot,
+    with no badges and no people
   width: 1200
   height: 675
 images:
   - src: lexus-rz-port
-    alt: "An open charging-port door on a silver car, showing a plain inlet with no brand marks or text"
+    alt: >-
+      An open charging-port door on a silver car, showing a plain inlet with no
+      brand marks or text
     after: 4
     width: 1200
     height: 675
   - src: lexus-rz-street
-    alt: "A silver upright SUV on wet pavement beside a plain white charging post, with no emblems and no people"
+    alt: >-
+      A silver upright SUV on wet pavement beside a plain white charging post,
+      with no emblems and no people
     after: 8
     width: 1200
     height: 675
 sources:
-  - title: "2027 LEXUS RZ BRINGS BOLD ENERGY TO ALL-ELECTRIC LUXURY"
-    url: "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
-    publisher: "Lexus USA Newsroom"
-    date: 2026-10-26
-  - title: "2027 Lexus RZ Prices Rise as Sales Nearly Double"
-    url: "https://www.autoblog.com/news/2027-lexus-rz-prices-rise-as-sales-nearly-double"
-    publisher: "Autoblog"
-    date: 2026-10-27
+  - title: 2027 LEXUS RZ BRINGS BOLD ENERGY TO ALL-ELECTRIC LUXURY
+    url: >-
+      https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/
+    publisher: Lexus USA Newsroom
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+  - title: 2027 Lexus RZ Prices Rise as Sales Nearly Double
+    url: >-
+      https://www.autoblog.com/news/2027-lexus-rz-prices-rise-as-sales-nearly-double
+    publisher: Autoblog
+    date: 2026-10-27T00:00:00.000Z
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Lexus says the 2027 RZ will start at $47,495 and is expected at U.S. dealerships early next year. The [Lexus USA Newsroom post](https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/), dated 26 October 2026, calls that figure a starting manufacturer's suggested retail price. A pricing chart on the same page labels the column "MSRP + DPH" and says the prices include a delivery, processing, and handling fee of $1,395. The $47,495 figure, as Lexus prints it, already includes that fee.
 
 The post lists three powertrains: the RZ 350e, front-wheel drive; the RZ 450e, all-wheel drive; and the RZ 550e F SPORT, all-wheel drive. The chart lists six prices, each including the delivery fee. Lexus prints the RZ 350e at $47,495, the RZ 450e AWD at $50,995, the RZ 350e Premium at $49,970, the RZ 450e Premium AWD at $53,470, the RZ 450e Luxury AWD at $58,495, and the RZ 550e F SPORT AWD at $58,770. Lexus says the crossover is also offered in Premium, Luxury, and F SPORT grades, and that it is assembled at the Motomachi plant in Japan.

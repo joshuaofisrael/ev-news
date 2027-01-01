@@ -1,9 +1,19 @@
 ---
-title: "South Korean Consumer Group Plans KFTC Complaint Alleging Tesla Misled FSD Buyers"
-description: "Citizens United for Consumer Sovereignty plans to ask Korea's Fair Trade Commission to act on Tesla Full Self-Driving marketing that, the group alleges, pitched the package to owners whose China-built cars cannot legally run it."
-summary: "A South Korean consumer group plans to file a Korea Fair Trade Commission complaint alleging Tesla marketed Full Self-Driving to buyers of cars that cannot legally run it; Tesla's own figures put eligibility at about 20% of registered Teslas there."
-date: 2026-11-05
-updatedAt: 2026-11-05
+title: >-
+  South Korean Consumer Group Plans KFTC Complaint Alleging Tesla Misled FSD
+  Buyers
+description: >-
+  Citizens United for Consumer Sovereignty plans to ask Korea's Fair Trade
+  Commission to act on Tesla Full Self-Driving marketing that, the group
+  alleges, pitched the package to owners whose China-built cars cannot legally
+  run it.
+summary: >-
+  A South Korean consumer group plans to file a Korea Fair Trade Commission
+  complaint alleging Tesla marketed Full Self-Driving to buyers of cars that
+  cannot legally run it; Tesla's own figures put eligibility at about 20% of
+  registered Teslas there.
+date: 2026-11-05T00:00:00.000Z
+updatedAt: 2026-11-05T00:00:00.000Z
 category: Policy
 tags:
   - tesla
@@ -11,35 +21,50 @@ tags:
   - south-korea
 hero:
   src: tesla-south-korea-fsd-kftc-complaint-november-2026-hero
-  alt: "Unbranded white electric sedan on a rainy city street at dusk with neon reflections"
+  alt: >-
+    Unbranded white electric sedan on a rainy city street at dusk with neon
+    reflections
   width: 1280
   height: 720
 images:
   - src: tesla-south-korea-fsd-kftc-complaint-november-2026-1
-    alt: "Close crop: unbranded white electric sedan on a rainy city street at dusk with neon reflections"
+    alt: >-
+      Close crop: unbranded white electric sedan on a rainy city street at dusk
+      with neon reflections
     after: 2
     width: 1280
     height: 720
   - src: tesla-south-korea-fsd-kftc-complaint-november-2026-2
-    alt: "Close crop: unbranded white electric sedan on a rainy city street at dusk with neon reflections"
+    alt: >-
+      Close crop: unbranded white electric sedan on a rainy city street at dusk
+      with neon reflections
     after: 5
     width: 1280
     height: 720
 sources:
-  - title: "Tesla accused of selling FSD to Korean owners who can't legally use it"
-    url: "https://electrek.co/2026/11/04/tesla-fsd-south-korea-consumer-group-complaint-kftc/"
-    publisher: "Electrek"
-    date: 2026-11-04
-  - title: "Exclusive-Tesla misled South Korean customers about automated-driving tech, consumer group alleges"
-    url: "https://www.investing.com/news/stock-market-news/exclusivetesla-misled-south-korean-customers-about-automateddriving-tech-consumer-group-alleges-4996976"
-    publisher: "Reuters via Investing.com"
-    date: 2026-11-04
-  - title: "Tesla accused of misleading South Korea FSD buyers"
-    url: "https://www.straitstimes.com/asia/east-asia/tesla-misled-south-korean-customers-about-automated-driving-tech-consumer-group-alleges"
-    publisher: "The Straits Times"
-    date: 2026-11-04
+  - title: Tesla accused of selling FSD to Korean owners who can't legally use it
+    url: >-
+      https://electrek.co/2026/11/04/tesla-fsd-south-korea-consumer-group-complaint-kftc/
+    publisher: Electrek
+    date: 2026-11-04T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Exclusive-Tesla misled South Korean customers about automated-driving
+      tech, consumer group alleges
+    url: >-
+      https://www.investing.com/news/stock-market-news/exclusivetesla-misled-south-korean-customers-about-automateddriving-tech-consumer-group-alleges-4996976
+    publisher: Reuters via Investing.com
+    date: 2026-11-04T00:00:00.000Z
+    kind: secondary
+  - title: Tesla accused of misleading South Korea FSD buyers
+    url: >-
+      https://www.straitstimes.com/asia/east-asia/tesla-misled-south-korean-customers-about-automated-driving-tech-consumer-group-alleges
+    publisher: The Straits Times
+    date: 2026-11-04T00:00:00.000Z
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 A South Korean consumer group plans to ask the Korea Fair Trade Commission to intervene over Tesla's Full Self-Driving marketing, alleging the company pitched the paid package to buyers whose cars cannot legally run it. What the group alleges has not been adjudicated; the complaint described in reporting was still being prepared for filing, and no KFTC finding against Tesla is established in the sources reviewed here.
 
 [Electrek reported on 4 November](https://electrek.co/2026/11/04/tesla-fsd-south-korea-consumer-group-complaint-kftc/), citing Reuters, that Citizens United for Consumer Sovereignty planned to file the complaint with the KFTC on Thursday. Reuters reviewed the planned filing, according to that account. Related coverage appears via [Investing.com's Reuters wire](https://www.investing.com/news/stock-market-news/exclusivetesla-misled-south-korean-customers-about-automateddriving-tech-consumer-group-alleges-4996976) and [The Straits Times](https://www.straitstimes.com/asia/east-asia/tesla-misled-south-korean-customers-about-automated-driving-tech-consumer-group-alleges).

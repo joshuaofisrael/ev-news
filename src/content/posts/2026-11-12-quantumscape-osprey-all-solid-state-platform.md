@@ -1,43 +1,63 @@
 ---
-title: QuantumScape unveils Osprey, an all-solid-state cell platform with a sulfide cathode
+title: >-
+  QuantumScape unveils Osprey, an all-solid-state cell platform with a sulfide
+  cathode
 date: '2026-11-12T13:05:00.000Z'
 updatedAt: '2026-11-12T13:05:00.000Z'
 category: Batteries
-summary: QuantumScape says early Osprey cells reached 1,000 full cycles at about 80% capacity under one atmosphere of pressure, though the test cells are small lab samples.
-description: QuantumScape says early Osprey cells reached 1,000 full cycles at about 80% capacity under one atmosphere of pressure, though the test cells are small lab samples.
+summary: >-
+  QuantumScape says early Osprey cells reached 1,000 full cycles at about 80%
+  capacity under one atmosphere of pressure, though the test cells are small lab
+  samples.
+description: >-
+  QuantumScape says early Osprey cells reached 1,000 full cycles at about 80%
+  capacity under one atmosphere of pressure, though the test cells are small lab
+  samples.
 tags:
-- quantumscape
-- solid-state
-- batteries
-- sulfide
+  - quantumscape
+  - solid-state
+  - batteries
+  - sulfide
 author: EV News Desk
 hero:
   src: quantumscape-osprey-all-solid-state-platform-hero
-  alt: Macro view of a sliced battery pouch cell showing foil and separator layers on a metal table
+  alt: >-
+    Macro view of a sliced battery pouch cell showing foil and separator layers
+    on a metal table
   width: 1280
   height: 720
 images:
-- src: quantumscape-osprey-all-solid-state-platform-1
-  alt: 'Close crop: Macro view of a sliced battery pouch cell showing foil and separator layers on a metal table'
-  after: 2
-  width: 1280
-  height: 720
-- src: quantumscape-osprey-all-solid-state-platform-2
-  alt: 'Wider view: Macro view of a sliced battery pouch cell showing foil and separator layers on a metal table'
-  after: 4
-  width: 1280
-  height: 720
+  - src: quantumscape-osprey-all-solid-state-platform-1
+    alt: >-
+      Close crop: Macro view of a sliced battery pouch cell showing foil and
+      separator layers on a metal table
+    after: 2
+    width: 1280
+    height: 720
+  - src: quantumscape-osprey-all-solid-state-platform-2
+    alt: >-
+      Wider view: Macro view of a sliced battery pouch cell showing foil and
+      separator layers on a metal table
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: QuantumScape Expands Commercial Roadmap with Osprey, the Open All-Solid-State Platform for Battery Development
-  url: https://www.quantumscape.com/quantumscape-expands-commercial-roadmap-with-osprey-the-open-all-solid-state-platform-for-battery-development/
-  publisher: QuantumScape
-  date: '2026-11-11'
-- title: 'QuantumScape unveils Osprey all-solid-state cell: 1,000 cycles at 1 atm'
-  url: https://electrek.co/2026/11/11/quantumscape-osprey-all-solid-state-sulfide-battery/
-  publisher: Electrek
-  date: '2026-11-11'
+  - title: >-
+      QuantumScape Expands Commercial Roadmap with Osprey, the Open
+      All-Solid-State Platform for Battery Development
+    url: >-
+      https://www.quantumscape.com/quantumscape-expands-commercial-roadmap-with-osprey-the-open-all-solid-state-platform-for-battery-development/
+    publisher: QuantumScape
+    date: '2026-11-11'
+    kind: secondary
+  - title: 'QuantumScape unveils Osprey all-solid-state cell: 1,000 cycles at 1 atm'
+    url: >-
+      https://electrek.co/2026/11/11/quantumscape-osprey-all-solid-state-sulfide-battery/
+    publisher: Electrek
+    date: '2026-11-11'
+    kind: secondary
+verification: announced
 ---
-
 QuantumScape announced Osprey on 11 November, a new platform for all-solid-state batteries that pairs its ceramic separator and anode-free lithium-metal design with a solid sulfide-based cathode. In its [press release](https://www.quantumscape.com/quantumscape-expands-commercial-roadmap-with-osprey-the-open-all-solid-state-platform-for-battery-development/), the company said Osprey cells produced the first public data showing a sulfide-based cathode cycling 1,000 times at just one atmosphere of pressure.
 
 ## What QuantumScape is claiming

@@ -1,14 +1,21 @@
 ---
-title: "What the U.S. electric-vehicle label measures: range, MPGe, and charge time"
-seoTitle: "How the U.S. EV label states range and MPGe"
-date: 2026-10-29
-publishAt: 2026-10-29T19:00:00Z
-updatedAt: 2026-10-31
+title: 'What the U.S. electric-vehicle label measures: range, MPGe, and charge time'
+seoTitle: How the U.S. EV label states range and MPGe
+date: 2026-10-29T00:00:00.000Z
+publishAt: 2026-10-29T19:00:00.000Z
+updatedAt: 2026-10-31T00:00:00.000Z
 category: Cars
 news: false
 disclaimer: financial
-summary: "FuelEconomy.gov says an electric-vehicle label's range is combined city and highway miles from a full charge, and that MPGe uses the energy in a gallon of gasoline. A 2017 draft summary prints a 0.7 adjustment and 33.705 kWh per gallon. The label does not cover battery ageing or warranties, so this explainer adds Department of Energy, Geotab, Toyota, and Kia figures on both."
-description: "What the U.S. EV label's range and MPGe mean, and what it leaves out: battery ageing, and the 8-year or 10-year battery warranties some makers offer."
+summary: >-
+  FuelEconomy.gov says an electric-vehicle label's range is combined city and
+  highway miles from a full charge, and that MPGe uses the energy in a gallon of
+  gasoline. A 2017 draft summary prints a 0.7 adjustment and 33.705 kWh per
+  gallon. The label does not cover battery ageing or warranties, so this
+  explainer adds Department of Energy, Geotab, Toyota, and Kia figures on both.
+description: >-
+  What the U.S. EV label's range and MPGe mean, and what it leaves out: battery
+  ageing, and the 8-year or 10-year battery warranties some makers offer.
 tags:
   - explainer
   - epa
@@ -16,63 +23,80 @@ tags:
   - batteries
 hero:
   src: epa-label-hero
-  alt: "A white crossover on a chassis dynamometer in an empty laboratory, with blank monitors and no people"
+  alt: >-
+    A white crossover on a chassis dynamometer in an empty laboratory, with
+    blank monitors and no people
   width: 1200
   height: 675
 images:
   - src: epa-label-cycle
-    alt: "A white car's front wheel on indoor test rollers, with a coiled cable on the floor and no people"
+    alt: >-
+      A white car's front wheel on indoor test rollers, with a coiled cable on
+      the floor and no people
     after: 3
     width: 1200
     height: 675
   - src: epa-label-plug
-    alt: "A white charging connector seated in the port of a white car, with no logos or readable text"
+    alt: >-
+      A white charging connector seated in the port of a white car, with no
+      logos or readable text
     after: 6
     width: 1200
     height: 675
 sources:
-  - title: "Electric Vehicles: Learn More About the Label"
-    url: "https://www.fueleconomy.gov/feg/label/learn-more-electric-label.shtml"
-    publisher: "FuelEconomy.gov"
-    date: 2026-10-29
-  - title: "Frequently Asked Questions"
-    url: "https://www.fueleconomy.gov/feg/info.shtml"
-    publisher: "FuelEconomy.gov"
-    date: 2026-10-29
-  - title: "Detailed Test Information"
-    url: "https://www.fueleconomy.gov/feg/fe_test_schedules.shtml"
-    publisher: "FuelEconomy.gov"
-    date: 2026-10-29
-  - title: "EPA Test Procedures for Electric Vehicles and Plug-in Hybrids"
-    url: "https://www.fueleconomy.gov/feg/pdfs/EPA%20test%20procedure%20for%20EVs-PHEVs-11-14-2017.pdf"
-    publisher: "FuelEconomy.gov"
-    date: 2017-11-14
-  - title: "All-Electric Vehicles"
-    url: "https://www.fueleconomy.gov/feg/evtech.shtml"
-    publisher: "FuelEconomy.gov"
-    date: 2026-10-29
-  - title: "Electric Vehicle Benefits and Considerations"
-    url: "https://afdc.energy.gov/fuels/electricity-benefits"
-    publisher: "U.S. Department of Energy, Alternative Fuels Data Center"
-    date: 2026-10-31
-  - title: "Batteries for Electric Vehicles"
-    url: "https://afdc.energy.gov/vehicles/electric-batteries"
-    publisher: "U.S. Department of Energy, Alternative Fuels Data Center"
-    date: 2026-10-31
-  - title: "EV Battery Health: Key Findings from 22,700 Vehicle Data Analysis"
-    url: "https://www.geotab.com/blog/ev-battery-health/"
-    publisher: "Geotab"
-    date: 2026-04-28
-  - title: "Toyota Battery Warranty"
-    url: "https://www.toyota.com/electrified-vehicles/warranty/"
-    publisher: "Toyota Motor North America"
-    date: 2026-10-31
-  - title: "Kia Warranty: Up to 10-Year/100,000 Miles"
-    url: "https://www.kia.com/us/en/warranty"
-    publisher: "Kia America"
-    date: 2026-10-31
+  - title: 'Electric Vehicles: Learn More About the Label'
+    url: 'https://www.fueleconomy.gov/feg/label/learn-more-electric-label.shtml'
+    publisher: FuelEconomy.gov
+    date: 2026-10-29T00:00:00.000Z
+    kind: primary
+  - title: Frequently Asked Questions
+    url: 'https://www.fueleconomy.gov/feg/info.shtml'
+    publisher: FuelEconomy.gov
+    date: 2026-10-29T00:00:00.000Z
+    kind: primary
+  - title: Detailed Test Information
+    url: 'https://www.fueleconomy.gov/feg/fe_test_schedules.shtml'
+    publisher: FuelEconomy.gov
+    date: 2026-10-29T00:00:00.000Z
+    kind: primary
+  - title: EPA Test Procedures for Electric Vehicles and Plug-in Hybrids
+    url: >-
+      https://www.fueleconomy.gov/feg/pdfs/EPA%20test%20procedure%20for%20EVs-PHEVs-11-14-2017.pdf
+    publisher: FuelEconomy.gov
+    date: 2017-11-14T00:00:00.000Z
+    kind: primary
+  - title: All-Electric Vehicles
+    url: 'https://www.fueleconomy.gov/feg/evtech.shtml'
+    publisher: FuelEconomy.gov
+    date: 2026-10-29T00:00:00.000Z
+    kind: primary
+  - title: Electric Vehicle Benefits and Considerations
+    url: 'https://afdc.energy.gov/fuels/electricity-benefits'
+    publisher: 'U.S. Department of Energy, Alternative Fuels Data Center'
+    date: 2026-10-31T00:00:00.000Z
+    kind: primary
+  - title: Batteries for Electric Vehicles
+    url: 'https://afdc.energy.gov/vehicles/electric-batteries'
+    publisher: 'U.S. Department of Energy, Alternative Fuels Data Center'
+    date: 2026-10-31T00:00:00.000Z
+    kind: primary
+  - title: 'EV Battery Health: Key Findings from 22,700 Vehicle Data Analysis'
+    url: 'https://www.geotab.com/blog/ev-battery-health/'
+    publisher: Geotab
+    date: 2026-04-28T00:00:00.000Z
+    kind: secondary
+  - title: Toyota Battery Warranty
+    url: 'https://www.toyota.com/electrified-vehicles/warranty/'
+    publisher: Toyota Motor North America
+    date: 2026-10-31T00:00:00.000Z
+    kind: primary
+  - title: 'Kia Warranty: Up to 10-Year/100,000 Miles'
+    url: 'https://www.kia.com/us/en/warranty'
+    publisher: Kia America
+    date: 2026-10-31T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 The [electric-vehicle label page](https://www.fueleconomy.gov/feg/label/learn-more-electric-label.shtml) on FuelEconomy.gov says the driving-range figure is the approximate number of miles that can be travelled, in combined city and highway driving, on a full charge before the vehicle must be recharged. The same page says the charge-time figure is how long it takes to charge a fully empty battery on 240-volt service, unless the vehicle cannot take that voltage, and that a lower voltage than the one on the label means a longer charge. It says the label also shows how many kilowatt-hours the vehicle would use to travel 100 miles, and that any given vehicle may or may not be able to travel 100 miles on a full charge. This desk recorded the page on 29 October 2026. It does not show a publication day. The date in the source list is that access date.
 
 The page says vehicles that do not use liquid fuels, including electric vehicles, display miles per gallon of gasoline-equivalent, or MPGe. It says that figure is the miles the vehicle can go using a quantity of fuel with the same energy content as a gallon of gasoline, so vehicles on different fuels can be compared. The [FuelEconomy.gov FAQ](https://www.fueleconomy.gov/feg/info.shtml), recorded the same day, uses that definition. The FAQ says electric range comes from running the vehicle through each test cycle until the battery charge falls to the point that the vehicle cannot follow the cycle, then weighting and adjusting those distances. It says range cannot be calculated from fuel economy and battery capacity, because manufacturers do not generally design a vehicle to use the whole pack.

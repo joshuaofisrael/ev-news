@@ -1,39 +1,57 @@
 ---
-title: BYD sets 24 November launch for the third-generation Tang electric SUV, with up to 850 km of CLTC range
+title: >-
+  BYD sets 24 November launch for the third-generation Tang electric SUV, with
+  up to 850 km of CLTC range
 date: '2026-11-16T14:00:00.000Z'
 updatedAt: '2026-11-16T14:00:00.000Z'
 category: Cars
-summary: Pre-sales opened on 13 November from 225,000 yuan ($33,510). The five-seat SUV uses BYD's second-generation Blade Battery and flash charging, and joins the seven-seat Da Tang as a twin flagship.
-description: Pre-sales opened on 13 November from 225,000 yuan ($33,510). The five-seat SUV uses BYD's second-generation Blade Battery and flash charging, and joins the seven-seat Da Tang as a twin flagship.
+summary: >-
+  Pre-sales opened on 13 November from 225,000 yuan ($33,510). The five-seat SUV
+  uses BYD's second-generation Blade Battery and flash charging, and joins the
+  seven-seat Da Tang as a twin flagship.
+description: >-
+  Pre-sales opened on 13 November from 225,000 yuan ($33,510). The five-seat SUV
+  uses BYD's second-generation Blade Battery and flash charging, and joins the
+  seven-seat Da Tang as a twin flagship.
 tags:
-- byd
-- tang
-- china
-- suv
+  - byd
+  - tang
+  - china
+  - suv
 author: EV News Desk
 hero:
   src: byd-third-generation-tang-ev-launch-november-24-hero
-  alt: Unbadged electric SUV on a dusty desert road beside rows of solar panels, no logos or readable text
+  alt: >-
+    Unbadged electric SUV on a dusty desert road beside rows of solar panels, no
+    logos or readable text
   width: 1280
   height: 720
 images:
-- src: byd-third-generation-tang-ev-launch-november-24-1
-  alt: 'Close crop: Unbadged electric SUV on a dusty desert road beside rows of solar panels, no logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: byd-third-generation-tang-ev-launch-november-24-2
-  alt: 'Wider view: Unbadged electric SUV on a dusty desert road beside rows of solar panels, no logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: byd-third-generation-tang-ev-launch-november-24-1
+    alt: >-
+      Close crop: Unbadged electric SUV on a dusty desert road beside rows of
+      solar panels, no logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: byd-third-generation-tang-ev-launch-november-24-2
+    alt: >-
+      Wider view: Unbadged electric SUV on a dusty desert road beside rows of
+      solar panels, no logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: BYD to launch third-gen Tang 5-seat electric SUV on November 24 with up to 850 km range
-  url: https://cnevpost.com/2026/11/16/byd-to-launch-3rd-gen-tang-nov-24/
-  publisher: CnEVPost
-  date: '2026-11-16'
+  - title: >-
+      BYD to launch third-gen Tang 5-seat electric SUV on November 24 with up to
+      850 km range
+    url: 'https://cnevpost.com/2026/11/16/byd-to-launch-3rd-gen-tang-nov-24/'
+    publisher: CnEVPost
+    date: '2026-11-16'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 BYD will officially launch the third-generation Tang on 24 November, [CnEVPost reports](https://cnevpost.com/2026/11/16/byd-to-launch-3rd-gen-tang-nov-24/), citing the Chinese car site Yiche. The launch comes 11 days after pre-sales began.
 
 ## Prices and versions

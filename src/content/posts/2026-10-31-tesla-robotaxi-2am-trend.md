@@ -1,11 +1,18 @@
 ---
-title: "What people are discussing on X: Tesla Robotaxi extends its hours to 2 a.m."
-seoTitle: "Tesla Robotaxi extends its hours to 2 a.m."
-date: 2026-10-31
-updatedAt: 2026-10-31
+title: 'What people are discussing on X: Tesla Robotaxi extends its hours to 2 a.m.'
+seoTitle: Tesla Robotaxi extends its hours to 2 a.m.
+date: 2026-10-31T00:00:00.000Z
+updatedAt: 2026-10-31T00:00:00.000Z
 category: Cars
-summary: "An X trending page is headlined on Tesla's Robotaxi service extending its hours to 2 a.m. Tesla's official Robotaxi account says operating hours are now 6 a.m. to 2 a.m., alongside a rear camera view, trip sharing, a new Live Activity, Calm Mode and Grok in Model Y robotaxis. Tesla did not say which cities get the new hours."
-description: "X is discussing Tesla Robotaxi's new 6 a.m. to 2 a.m. hours and rider features. Tesla did not name the cities covered."
+summary: >-
+  An X trending page is headlined on Tesla's Robotaxi service extending its
+  hours to 2 a.m. Tesla's official Robotaxi account says operating hours are now
+  6 a.m. to 2 a.m., alongside a rear camera view, trip sharing, a new Live
+  Activity, Calm Mode and Grok in Model Y robotaxis. Tesla did not say which
+  cities get the new hours.
+description: >-
+  X is discussing Tesla Robotaxi's new 6 a.m. to 2 a.m. hours and rider
+  features. Tesla did not name the cities covered.
 tags:
   - tesla
   - robotaxi
@@ -13,39 +20,53 @@ tags:
   - texas
 hero:
   src: driverless-suv-late-night-downtown
-  alt: "A dark electric SUV with no driver visible travelling along an empty downtown street late at night under streetlights, with no badges"
+  alt: >-
+    A dark electric SUV with no driver visible travelling along an empty
+    downtown street late at night under streetlights, with no badges
   width: 1200
   height: 675
 images:
   - src: nhtsa-ads-street
-    alt: "A low white pod-shaped vehicle on a suburban street in daylight, with no driver visible and no readable badges"
+    alt: >-
+      A low white pod-shaped vehicle on a suburban street in daylight, with no
+      driver visible and no readable badges
     after: 2
     width: 1200
     height: 675
   - src: xpeng-robotaxi-cabin
-    alt: "Empty front seats in a minivan, with a wide screen showing a street map and no one at the wheel"
+    alt: >-
+      Empty front seats in a minivan, with a wide screen showing a street map
+      and no one at the wheel
     after: 4
     width: 1200
     height: 675
 sources:
-  - title: "Tesla Robotaxi Extends Hours to 2 a.m. with New Rider Features"
-    url: "https://x.com/i/trending/2115598446799274122"
-    publisher: "X"
-    date: 2026-10-30
-  - title: "Tesla Extends Robotaxi Hours to 2 AM With Share and Calm Mode"
-    url: "https://teslanorth.com/2026/10/29/robotaxi-hours-2am-calm-mode-share/"
-    publisher: "TeslaNorth"
-    date: 2026-10-29
-  - title: "Tesla Robotaxi Now Operates 20 Hours Per Day"
-    url: "https://driveteslacanada.ca/news/tesla-robotaxi-2am-operating-hours-new-features/"
-    publisher: "Drive Tesla Canada"
-    date: 2026-10-30
-  - title: "Tesla Robotaxi now runs until 2 a.m., adding trip sharing, Calm Mode, a live rear camera and Grok in Model Y"
-    url: "https://trendingtesla.com/tesla-robotaxi-hours-2am-calm-mode-trip-sharing-grok-model-y/"
-    publisher: "TrendingTesla"
-    date: 2026-10-30
+  - title: Tesla Robotaxi Extends Hours to 2 a.m. with New Rider Features
+    url: 'https://x.com/i/trending/2115598446799274122'
+    publisher: X
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: Tesla Extends Robotaxi Hours to 2 AM With Share and Calm Mode
+    url: 'https://teslanorth.com/2026/10/29/robotaxi-hours-2am-calm-mode-share/'
+    publisher: TeslaNorth
+    date: 2026-10-29T00:00:00.000Z
+    kind: secondary
+  - title: Tesla Robotaxi Now Operates 20 Hours Per Day
+    url: >-
+      https://driveteslacanada.ca/news/tesla-robotaxi-2am-operating-hours-new-features/
+    publisher: Drive Tesla Canada
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Tesla Robotaxi now runs until 2 a.m., adding trip sharing, Calm Mode, a
+      live rear camera and Grok in Model Y
+    url: >-
+      https://trendingtesla.com/tesla-robotaxi-hours-2am-calm-mode-trip-sharing-grok-model-y/
+    publisher: TrendingTesla
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+verification: reported
 ---
-
 What people are discussing on X this weekend is Tesla's driverless ride service staying open later. This desk opened a trending page titled ["Tesla Robotaxi Extends Hours to 2 a.m. with New Rider Features"](https://x.com/i/trending/2115598446799274122), which showed a last-updated date of 30 October 2026. X describes these pages as summaries of posts that may change. The page shows the topic is trending. It is not the source for the facts below, which come from Tesla's own announcement as reported by three Tesla news sites.
 
 According to [TeslaNorth](https://teslanorth.com/2026/10/29/robotaxi-hours-2am-calm-mode-share/), Tesla's official @robotaxi account posted a service update late on Thursday, 29 October, saying operating hours are now 6 a.m. to 2 a.m. That is a 20-hour daily window. TeslaNorth notes that the post does not name which cities the new hours cover. Tesla runs its Robotaxi service in Texas, and TeslaNorth reports recent rider offers in Dallas and Houston.

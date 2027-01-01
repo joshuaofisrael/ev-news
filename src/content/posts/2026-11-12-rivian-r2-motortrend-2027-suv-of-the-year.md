@@ -3,12 +3,16 @@ title: Rivian R2 named MotorTrend's 2027 SUV of the Year
 date: '2026-11-12T13:20:00.000Z'
 updatedAt: '2026-11-12T13:20:00.000Z'
 category: Cars
-summary: MotorTrend picked the Rivian R2 as its 2027 SUV of the Year from 32 contenders, giving Rivian its second Of The Year title after the R1T in 2022.
-description: MotorTrend picked the Rivian R2 as its 2027 SUV of the Year from 32 contenders, giving Rivian its second Of The Year title after the R1T in 2022.
+summary: >-
+  MotorTrend picked the Rivian R2 as its 2027 SUV of the Year from 32
+  contenders, giving Rivian its second Of The Year title after the R1T in 2022.
+description: >-
+  MotorTrend picked the Rivian R2 as its 2027 SUV of the Year from 32
+  contenders, giving Rivian its second Of The Year title after the R1T in 2022.
 tags:
-- rivian
-- r2
-- awards
+  - rivian
+  - r2
+  - awards
 author: EV News Desk
 hero:
   src: rivian-r2-motortrend-2027-suv-of-the-year-hero
@@ -16,31 +20,39 @@ hero:
   width: 1280
   height: 720
 images:
-- src: rivian-r2-motortrend-2027-suv-of-the-year-1
-  alt: 'Close crop: Unbadged electric crossover driving along a snowy northern highway'
-  after: 2
-  width: 1280
-  height: 720
-- src: rivian-r2-motortrend-2027-suv-of-the-year-2
-  alt: 'Wider view: Unbadged electric crossover driving along a snowy northern highway'
-  after: 4
-  width: 1280
-  height: 720
+  - src: rivian-r2-motortrend-2027-suv-of-the-year-1
+    alt: >-
+      Close crop: Unbadged electric crossover driving along a snowy northern
+      highway
+    after: 2
+    width: 1280
+    height: 720
+  - src: rivian-r2-motortrend-2027-suv-of-the-year-2
+    alt: >-
+      Wider view: Unbadged electric crossover driving along a snowy northern
+      highway
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: The Rivian R2 Is the 2027 MotorTrend SUV of the Year
-  url: https://www.motortrend.com/reviews/rivian-r2-2027-suv-of-the-year
-  publisher: MotorTrend
-  date: '2026-11-11'
-- title: Rivian R2 Is MotorTrend's 2027 SUV of the Year
-  url: https://rivian.com/stories/rivian-r2-is-motortrends-2027-suv-of-the-year
-  publisher: Rivian
-  date: '2026-11-11'
-- title: 'Rivian on X: R2 is MotorTrend''s 2027 SUV of the Year'
-  url: https://x.com/Rivian/status/2120489260071481572
-  publisher: X (Rivian)
-  date: '2026-11-11'
+  - title: The Rivian R2 Is the 2027 MotorTrend SUV of the Year
+    url: 'https://www.motortrend.com/reviews/rivian-r2-2027-suv-of-the-year'
+    publisher: MotorTrend
+    date: '2026-11-11'
+    kind: secondary
+  - title: Rivian R2 Is MotorTrend's 2027 SUV of the Year
+    url: 'https://rivian.com/stories/rivian-r2-is-motortrends-2027-suv-of-the-year'
+    publisher: Rivian
+    date: '2026-11-11'
+    kind: primary
+  - title: 'Rivian on X: R2 is MotorTrend''s 2027 SUV of the Year'
+    url: 'https://x.com/Rivian/status/2120489260071481572'
+    publisher: X (Rivian)
+    date: '2026-11-11'
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 The Rivian R2 is MotorTrend's 2027 SUV of the Year, the magazine [announced on 11 November](https://www.motortrend.com/reviews/rivian-r2-2027-suv-of-the-year). In its [own announcement](https://rivian.com/stories/rivian-r2-is-motortrends-2027-suv-of-the-year), Rivian said the R2 won against a field of 32 gas, hybrid and electric contenders, and the company also shared the result [on X](https://x.com/Rivian/status/2120489260071481572).
 
 ## A second title for Rivian
