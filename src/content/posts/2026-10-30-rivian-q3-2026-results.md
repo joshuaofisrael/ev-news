@@ -1,11 +1,17 @@
 ---
-title: "Rivian's third-quarter revenue rises 38% to $2.16 billion as R2 takes the lead"
-seoTitle: "Rivian Q3 2026 revenue rises 38% to $2.16 billion"
-date: 2026-10-30
-updatedAt: 2026-10-30
+title: Rivian's third-quarter revenue rises 38% to $2.16 billion as R2 takes the lead
+seoTitle: Rivian Q3 2026 revenue rises 38% to $2.16 billion
+date: 2026-10-30T00:00:00.000Z
+updatedAt: 2026-10-30T00:00:00.000Z
 category: Industry/Business
-summary: "Rivian says third-quarter 2026 revenue rose 38 percent to $2.155 billion on 19,248 deliveries, and that the R2 outsold the R1 and its delivery van. The net loss narrowed to $913 million, and the company raised the low end of its delivery outlook to 67,000 vehicles."
-description: "Rivian Q3 2026: revenue $2.155B, 19,248 deliveries, net loss $913M, R2 now its top seller."
+summary: >-
+  Rivian says third-quarter 2026 revenue rose 38 percent to $2.155 billion on
+  19,248 deliveries, and that the R2 outsold the R1 and its delivery van. The
+  net loss narrowed to $913 million, and the company raised the low end of its
+  delivery outlook to 67,000 vehicles.
+description: >-
+  Rivian Q3 2026: revenue $2.155B, 19,248 deliveries, net loss $913M, R2 now its
+  top seller.
 disclaimer: financial
 tags:
   - rivian
@@ -13,35 +19,46 @@ tags:
   - r2
 hero:
   src: ev-factory-robot-arms-suv-bodies
-  alt: "Robot arms working on rows of unpainted sport-utility vehicle bodies moving along a brightly lit factory assembly line, with no people"
+  alt: >-
+    Robot arms working on rows of unpainted sport-utility vehicle bodies moving
+    along a brightly lit factory assembly line, with no people
   width: 1200
   height: 675
 images:
   - src: dark-electric-pickups-factory-dusk
-    alt: "A row of dark electric pickup trucks with light-bar headlamps parked outside a factory building at dusk, with no badges and no people"
+    alt: >-
+      A row of dark electric pickup trucks with light-bar headlamps parked
+      outside a factory building at dusk, with no badges and no people
     after: 4
     width: 1200
     height: 675
   - src: grey-compact-electric-suv-showroom
-    alt: "A grey compact electric sport-utility vehicle with a slim light-bar headlamp on display in a bright, empty showroom"
+    alt: >-
+      A grey compact electric sport-utility vehicle with a slim light-bar
+      headlamp on display in a bright, empty showroom
     after: 8
     width: 1200
     height: 675
 sources:
-  - title: "Rivian Releases Third Quarter 2026 Financial Results"
-    url: "https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results"
-    publisher: "Rivian"
-    date: 2026-10-29
-  - title: "Rivian Q3 2026 shareholder letter (Exhibit 99.2)"
-    url: "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9923q26rivianearnings.htm"
-    publisher: "U.S. Securities and Exchange Commission"
-    date: 2026-10-29
-  - title: "Rivian beats Wall Street expectations as R2 ramps up"
-    url: "https://www.cnbc.com/2026/10/29/rivian-rivn-earnings-q3-2026.html"
-    publisher: "CNBC"
-    date: 2026-10-29
+  - title: Rivian Releases Third Quarter 2026 Financial Results
+    url: >-
+      https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results
+    publisher: Rivian
+    date: 2026-10-29T00:00:00.000Z
+    kind: primary
+  - title: Rivian Q3 2026 shareholder letter (Exhibit 99.2)
+    url: >-
+      https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9923q26rivianearnings.htm
+    publisher: U.S. Securities and Exchange Commission
+    date: 2026-10-29T00:00:00.000Z
+    kind: primary
+  - title: Rivian beats Wall Street expectations as R2 ramps up
+    url: 'https://www.cnbc.com/2026/10/29/rivian-rivn-earnings-q3-2026.html'
+    publisher: CNBC
+    date: 2026-10-29T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 Rivian says its revenue rose 38 percent from a year earlier to $2.155 billion in the third quarter of 2026, and that its smaller R2 sport-utility vehicle was its best seller for the first time. In its [results release](https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results) on 29 October, the company reports 19,248 deliveries, up 46 percent, and 19,751 vehicles built at its plant in Normal, Illinois. It says the R2 outsold both the R1 line and its electric delivery van in the quarter, and that it has added a second production shift for the R2.
 
 The company still lost money. Rivian reports a net loss of $913 million, compared with $1.173 billion a year earlier, and an operating loss of $881 million. Its adjusted loss before interest, taxes, depreciation, and amortisation, a measure the company defines itself, was $435 million, against $602 million a year before.

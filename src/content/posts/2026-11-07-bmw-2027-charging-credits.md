@@ -1,10 +1,14 @@
 ---
-title: "BMW offers $500 in public charging credits for eligible 2027 EVs"
-date: 2026-11-07
-updatedAt: 2026-11-07
+title: BMW offers $500 in public charging credits for eligible 2027 EVs
+date: 2026-11-07T00:00:00.000Z
+updatedAt: 2026-11-07T00:00:00.000Z
 category: Charging
-summary: "The package for the i5, i7 and iX3 combines a multi-network charging credit with IONNA funds and a year of discounted charging."
-description: "The package for the i5, i7 and iX3 combines a multi-network charging credit with IONNA funds and a year of discounted charging."
+summary: >-
+  The package for the i5, i7 and iX3 combines a multi-network charging credit
+  with IONNA funds and a year of discounted charging.
+description: >-
+  The package for the i5, i7 and iX3 combines a multi-network charging credit
+  with IONNA funds and a year of discounted charging.
 tags:
   - bmw
   - electric-vehicles
@@ -14,35 +18,42 @@ tags:
 author: EV News Desk
 hero:
   src: bmw-2027-charging-credits-hero
-  alt: "Highway EV charging hub with a solar canopy in the mountains"
+  alt: Highway EV charging hub with a solar canopy in the mountains
   width: 1280
   height: 720
 images:
   - src: bmw-2027-charging-credits-1
-    alt: "Close crop: Highway EV charging hub with a solar canopy in the mountains"
+    alt: 'Close crop: Highway EV charging hub with a solar canopy in the mountains'
     after: 2
     width: 1280
     height: 720
   - src: bmw-2027-charging-credits-2
-    alt: "Wider view: Highway EV charging hub with a solar canopy in the mountains"
+    alt: 'Wider view: Highway EV charging hub with a solar canopy in the mountains'
     after: 4
     width: 1280
     height: 720
 sources:
-  - title: "BMW expands public charging access and $500 package for 2027 EVs"
-    url: "https://newsroom.bmwgroup.com/americas/bmw-expands-public-charging-access-and-introduces-new-500-charging-package-for-model-year-2027-electric-vehicles/"
-    publisher: "BMW Group"
-    date: 2026-11-07
-  - title: "BMW offers US customers $500 in public charging credits for 2027 EVs"
-    url: "https://www.electrive.com/2026/11/06/bmw-offers-us-customers-500-in-public-charging-credits-for-2027-evs/"
-    publisher: "electrive"
-    date: 2026-11-07
-  - title: "BMW giving new EV buyers $500 free charging"
-    url: "https://insideevs.com/news/814588/bmw-giving-new-ev-buyers-500-free-charging/"
-    publisher: "InsideEVs"
-    date: 2026-11-07
+  - title: BMW expands public charging access and $500 package for 2027 EVs
+    url: >-
+      https://newsroom.bmwgroup.com/americas/bmw-expands-public-charging-access-and-introduces-new-500-charging-package-for-model-year-2027-electric-vehicles/
+    publisher: BMW Group
+    date: 2026-11-07T00:00:00.000Z
+    kind: secondary
+  - title: BMW offers US customers $500 in public charging credits for 2027 EVs
+    url: >-
+      https://www.electrive.com/2026/11/06/bmw-offers-us-customers-500-in-public-charging-credits-for-2027-evs/
+    publisher: electrive
+    date: 2026-11-07T00:00:00.000Z
+    kind: secondary
+  - title: BMW giving new EV buyers $500 free charging
+    url: >-
+      https://insideevs.com/news/814588/bmw-giving-new-ev-buyers-500-free-charging/
+    publisher: InsideEVs
+    date: 2026-11-07T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 BMW of North America is offering up to $500 in public charging credits to customers who buy or lease eligible 2027 electric vehicles, adding a charging incentive to the i5, i7 and iX3.
 
 Announced on November 5, the package splits the benefit into a $300 BMW ChargingNetwork credit and a separate $200 credit for use at IONNA stations. Buyers also receive a complimentary one-year BMW Membership at IONNA, which provides a 25% discount on charging during the membership period, BMW said.

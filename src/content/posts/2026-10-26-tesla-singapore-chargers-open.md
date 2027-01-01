@@ -1,42 +1,60 @@
 ---
-title: "Tesla opens four Singapore fast chargers to other EVs, while SimplyGo adds charging search and pay"
-seoTitle: "Tesla opens four Singapore fast chargers to other EVs"
-date: 2026-10-26
-updatedAt: 2026-10-26
+title: >-
+  Tesla opens four Singapore fast chargers to other EVs, while SimplyGo adds
+  charging search and pay
+seoTitle: Tesla opens four Singapore fast chargers to other EVs
+date: 2026-10-26T00:00:00.000Z
+updatedAt: 2026-10-26T00:00:00.000Z
 category: Charging
-summary: "The Straits Times says four 250 kW Tesla bays at Dunearn Village are the first in Singapore open to non-Tesla cars. Tesla's other 18 sites stay Tesla-only."
-description: "Four 250 kW Tesla bays at Dunearn Village are Singapore's first open to other EVs, The Straits Times says; 18 sites stay Tesla-only."
+summary: >-
+  The Straits Times says four 250 kW Tesla bays at Dunearn Village are the first
+  in Singapore open to non-Tesla cars. Tesla's other 18 sites stay Tesla-only.
+description: >-
+  Four 250 kW Tesla bays at Dunearn Village are Singapore's first open to other
+  EVs, The Straits Times says; 18 sites stay Tesla-only.
 tags:
   - tesla
   - singapore
   - charging-networks
 hero:
   src: tesla-sg-hero
-  alt: "Four white fast-charging posts in a covered car park with tropical plants, one hatchback plugged in, and no readable logos"
+  alt: >-
+    Four white fast-charging posts in a covered car park with tropical plants,
+    one hatchback plugged in, and no readable logos
   width: 1280
   height: 720
 images:
   - src: tesla-sg-plug
-    alt: "A close-up of a charging connector in a silver car's charge port, with no readable logos"
+    alt: >-
+      A close-up of a charging connector in a silver car's charge port, with no
+      readable logos
     after: 3
     width: 1280
     height: 720
   - src: tesla-sg-condo
-    alt: "Wall-mounted chargers above empty bays in a residential car park at night, with no readable logos"
+    alt: >-
+      Wall-mounted chargers above empty bays in a residential car park at night,
+      with no readable logos
     after: 5
     width: 1280
     height: 720
 sources:
-  - title: "Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo rolls out search and pay"
-    url: "https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay"
-    publisher: "The Straits Times"
-    date: 2026-10-25
-  - title: "Supercharging Other EVs"
-    url: "https://www.tesla.com/en_sg/support/charging/supercharging-other-evs"
-    publisher: "Tesla"
-    date: 2026-10-25
+  - title: >-
+      Faster charging, fewer apps: Tesla opens chargers to other EVs; SimplyGo
+      rolls out search and pay
+    url: >-
+      https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay
+    publisher: The Straits Times
+    date: 2026-10-25T00:00:00.000Z
+    kind: secondary
+  - title: Supercharging Other EVs
+    url: 'https://www.tesla.com/en_sg/support/charging/supercharging-other-evs'
+    publisher: Tesla
+    date: 2026-10-25T00:00:00.000Z
+    kind: primary
+verification: announced
+disclaimer: financial
 ---
-
 Four Tesla charging bays at Dunearn Village, a shopping mall in Singapore's Bukit Timah area, are open to all electric cars, [The Straits Times](https://www.straitstimes.com/singapore/transport/faster-charging-fewer-apps-tesla-opens-chargers-to-other-evs-simplygo-rolls-out-search-and-pay) reported on 25 October. The paper says they are the first Tesla high-speed chargers in Singapore open to non-Tesla vehicles, and that they started operating in early October.
 
 The Straits Times says the bays are rated at 250 kW and can add more than 280 km of range in 15 minutes, while most fast chargers on Singapore's public network are rated at 50 to 120 kW. Drivers need the Tesla app. Non-Tesla cars pay 63 to 91 Singapore cents per kWh depending on time of day, against 47 to 67 cents for Tesla owners. Tesla's other 18 Singapore sites remain Tesla-only, and the paper says the company did not comment on whether it would open them.

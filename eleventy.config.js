@@ -5,6 +5,7 @@ import { freshNewsPosts, renderNewsSitemap } from "./lib/news-sitemap.js";
 import { absoluteUrl, pathPrefixFromSiteUrl, prefixRootUrls } from "./lib/site-url.js";
 import { buildCrumbs, renderBreadcrumbNav, renderJsonLd } from "./lib/structured-data.js";
 import { figureCaption, imageFilesReady, insertBodyImages } from "./lib/article-images.js";
+import { formatSourceAge, sourceAgeDays, verificationLabel } from "./lib/accuracy.js";
 import { insertFollowOn, selectFollowOn } from "./lib/follow-on.js";
 import { heroThumbReady, heroThumbSrc } from "./lib/thumbnails.js";
 import { metaDescription } from "./lib/meta-description.js";
@@ -61,6 +62,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("displayDate", formatDisplayDate);
   eleventyConfig.addFilter("isoDate", toIso);
   eleventyConfig.addFilter("rfc822", toRfc822);
+  eleventyConfig.addFilter("verificationLabel", verificationLabel);
+  eleventyConfig.addFilter("sourceAgeDays", (articleDate, sourceDate) => sourceAgeDays(articleDate, sourceDate));
+  eleventyConfig.addFilter("formatSourceAge", formatSourceAge);
   eleventyConfig.addFilter("isFreshNews", (value) => isFreshNews(value));
   eleventyConfig.addFilter("freshNewsPosts", (posts) => freshNewsPosts(posts));
   eleventyConfig.addShortcode("newsSitemap", function (posts) {

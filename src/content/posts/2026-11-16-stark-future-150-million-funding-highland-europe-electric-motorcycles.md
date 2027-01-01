@@ -1,39 +1,55 @@
 ---
-title: Electric motorcycle maker Stark Future raises more than €150 million at a €1.2 billion valuation
+title: >-
+  Electric motorcycle maker Stark Future raises more than €150 million at a €1.2
+  billion valuation
 date: '2026-11-16T13:50:00.000Z'
 updatedAt: '2026-11-16T13:50:00.000Z'
 category: Industry/Business
-summary: Highland Europe led the round in the Barcelona company, maker of the VARG off-road bikes, with Morgan Stanley Investment Management's 1GT strategy and Axon Partners. A second close remains open.
-description: Highland Europe led the round in the Barcelona company, maker of the VARG off-road bikes, with Morgan Stanley Investment Management's 1GT strategy and Axon Partners. A second close remains open.
+summary: >-
+  Highland Europe led the round in the Barcelona company, maker of the VARG
+  off-road bikes, with Morgan Stanley Investment Management's 1GT strategy and
+  Axon Partners. A second close remains open.
+description: >-
+  Highland Europe led the round in the Barcelona company, maker of the VARG
+  off-road bikes, with Morgan Stanley Investment Management's 1GT strategy and
+  Axon Partners. A second close remains open.
 tags:
-- stark-future
-- electric-motorcycles
-- funding
-- spain
+  - stark-future
+  - electric-motorcycles
+  - funding
+  - spain
 author: EV News Desk
 hero:
   src: stark-future-150-million-funding-highland-europe-electric-motorcycles-hero
-  alt: Electric motor and gearbox on a dynamometer test stand with orange high-voltage cables, no logos or readable text
+  alt: >-
+    Electric motor and gearbox on a dynamometer test stand with orange
+    high-voltage cables, no logos or readable text
   width: 1280
   height: 720
 images:
-- src: stark-future-150-million-funding-highland-europe-electric-motorcycles-1
-  alt: 'Close crop: Electric motor and gearbox on a dynamometer test stand with orange high-voltage cables, no logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: stark-future-150-million-funding-highland-europe-electric-motorcycles-2
-  alt: 'Wider view: Electric motor and gearbox on a dynamometer test stand with orange high-voltage cables, no logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: stark-future-150-million-funding-highland-europe-electric-motorcycles-1
+    alt: >-
+      Close crop: Electric motor and gearbox on a dynamometer test stand with
+      orange high-voltage cables, no logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: stark-future-150-million-funding-highland-europe-electric-motorcycles-2
+    alt: >-
+      Wider view: Electric motor and gearbox on a dynamometer test stand with
+      orange high-voltage cables, no logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Stark Future Financing Round Tops €150 Million, Led by Highland Europe
-  url: https://theevreport.com/stark-future-financing-round-highland-europe
-  publisher: The EV Report
-  date: '2026-11-16'
+  - title: 'Stark Future Financing Round Tops €150 Million, Led by Highland Europe'
+    url: 'https://theevreport.com/stark-future-financing-round-highland-europe'
+    publisher: The EV Report
+    date: '2026-11-16'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Stark Future, the Barcelona-based maker of VARG electric motorcycles, has closed a financing round worth more than €150 million in total, [The EV Report says](https://theevreport.com/stark-future-financing-round-highland-europe), citing the company's announcement on 16 November. The deal values the company at €1.2 billion before the new money.
 
 ## Who invested

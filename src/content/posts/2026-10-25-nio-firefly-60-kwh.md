@@ -1,11 +1,19 @@
 ---
-title: "Firefly's new 60 kWh pack is rated at 560 km CLTC, and the outright price starts at 136,800 yuan"
-seoTitle: "Firefly 60 kWh pack: 560 km CLTC from 136,800 yuan"
-date: 2026-10-25
-updatedAt: 2026-10-25
+title: >-
+  Firefly's new 60 kWh pack is rated at 560 km CLTC, and the outright price
+  starts at 136,800 yuan
+seoTitle: 'Firefly 60 kWh pack: 560 km CLTC from 136,800 yuan'
+date: 2026-10-25T00:00:00.000Z
+updatedAt: 2026-10-25T00:00:00.000Z
 category: Batteries
-summary: "Firefly says its new 60 kWh pack reaches 560 km on the CLTC cycle, with outright prices from 136,800 yuan or 79,800 yuan under battery rental at 599 yuan a month. CnEVPost reports a 17,000 yuan permanent upgrade from the 42 kWh pack."
-description: "Firefly says a new 60 kWh pack is rated at 560 km CLTC. Outright prices start at 136,800 yuan, or 79,800 yuan with a 599 yuan monthly battery rental."
+summary: >-
+  Firefly says its new 60 kWh pack reaches 560 km on the CLTC cycle, with
+  outright prices from 136,800 yuan or 79,800 yuan under battery rental at 599
+  yuan a month. CnEVPost reports a 17,000 yuan permanent upgrade from the 42 kWh
+  pack.
+description: >-
+  Firefly says a new 60 kWh pack is rated at 560 km CLTC. Outright prices start
+  at 136,800 yuan, or 79,800 yuan with a 599 yuan monthly battery rental.
 tags:
   - firefly
   - nio
@@ -13,31 +21,40 @@ tags:
   - china
 hero:
   src: firefly-60-hero
-  alt: "A light green compact hatchback parked on a city street in daylight, with no people and no readable badges"
+  alt: >-
+    A light green compact hatchback parked on a city street in daylight, with no
+    people and no readable badges
   width: 1280
   height: 720
 images:
   - src: firefly-60-swap
-    alt: "A battery-swap bay with a car lifted over a pack on a service lift, and no people in the frame"
+    alt: >-
+      A battery-swap bay with a car lifted over a pack on a service lift, and no
+      people in the frame
     after: 4
     width: 1280
     height: 720
   - src: firefly-60-pack
-    alt: "A silver rectangular battery pack standing on a metal frame in a bright workshop, with no logos"
+    alt: >-
+      A silver rectangular battery pack standing on a metal frame in a bright
+      workshop, with no logos
     after: 7
     width: 1280
     height: 720
 sources:
-  - title: "firefly萤火虫长续航60kWh电池正式发布，CLTC续航达560km"
-    url: "https://www.firefly.com.cn/news/20261023001"
-    publisher: "firefly"
-    date: 2026-10-23
-  - title: "Nio Firefly launches larger 60-kWh battery pack, extending range to 560 km"
-    url: "https://cnevpost.com/2026/10/23/nio-firefly-launches-60-kwh-battery-pack/"
-    publisher: "CnEVPost"
-    date: 2026-10-23
+  - title: firefly萤火虫长续航60kWh电池正式发布，CLTC续航达560km
+    url: 'https://www.firefly.com.cn/news/20261023001'
+    publisher: firefly
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+  - title: 'Nio Firefly launches larger 60-kWh battery pack, extending range to 560 km'
+    url: 'https://cnevpost.com/2026/10/23/nio-firefly-launches-60-kwh-battery-pack/'
+    publisher: CnEVPost
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Firefly, Nio's small-car brand, said on 23 October 2026 that a long-range 60 kWh battery is on sale, with a CLTC range of up to 560 km. The [company release](https://www.firefly.com.cn/news/20261023001) says a Firefly with that pack starts at 136,800 yuan outright. Under the BaaS battery-rental plan the car starts at 79,800 yuan, and the battery service fee is 599 yuan a month. The release says the brand now offers two packs, the 60 kWh long-range battery and a 42 kWh standard-range battery. It says the 60 kWh pack uses ternary lithium cells and keeps the same acceleration and energy use as the 42 kWh car. It says cumulative deliveries have exceeded 90,000 since the brand went on sale. It does not, on that page, print a CLTC figure for the 42 kWh pack, an upgrade price, or a monthly fee for the smaller battery.
 
 [CnEVPost](https://cnevpost.com/2026/10/23/nio-firefly-launches-60-kwh-battery-pack/), the same day, reports the range change the release leaves unstated. It says the new pack raises CLTC range to 560 km from 420 km, an increase of 140 km, or about 33 percent, and that the car had previously been offered only with the 42 kWh battery. It says the 60 kWh pack uses ternary lithium cells and the 42 kWh pack uses lithium iron phosphate. It says both versions accelerate from 0 to 100 km/h in 7.9 seconds. Those cell-chemistry and acceleration details for the pair of packs are CnEVPost's account of what Firefly said. The company release confirms ternary lithium for the 60 kWh pack and says acceleration is unchanged. It does not print 7.9 seconds or the letters LFP.

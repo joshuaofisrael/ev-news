@@ -1,51 +1,78 @@
 ---
-title: Aptera's first customer solar EV is finished, and it is going to the man who invested the most
+title: >-
+  Aptera's first customer solar EV is finished, and it is going to the man who
+  invested the most
 date: '2026-11-19T17:20:00.000Z'
 updatedAt: '2026-11-19T17:20:00.000Z'
 category: Industry/Business
-summary: Aptera has completed its first solar electric vehicle for a customer, a matte black car for its biggest community investor. It has $9.2 million in cash against the roughly $25 million it says it needs for series production.
-description: Aptera has completed its first solar electric vehicle for a customer, a matte black car for its biggest community investor. It has $9.2 million in cash against the roughly $25 million it says it needs for series production.
+summary: >-
+  Aptera has completed its first solar electric vehicle for a customer, a matte
+  black car for its biggest community investor. It has $9.2 million in cash
+  against the roughly $25 million it says it needs for series production.
+description: >-
+  Aptera has completed its first solar electric vehicle for a customer, a matte
+  black car for its biggest community investor. It has $9.2 million in cash
+  against the roughly $25 million it says it needs for series production.
 tags:
-- aptera
-- solar-ev
-- startups
-- ev-deliveries
+  - aptera
+  - solar-ev
+  - startups
+  - ev-deliveries
 author: EV News Desk
 hero:
   src: aptera-first-customer-solar-ev-built-top-investor-9-2-million-cash-hero
-  alt: Unbadged electric vehicle on a dusty desert road beside rows of solar panels, no people, logos or readable text
+  alt: >-
+    Unbadged electric vehicle on a dusty desert road beside rows of solar
+    panels, no people, logos or readable text
   width: 1280
   height: 720
 images:
-- src: aptera-first-customer-solar-ev-built-top-investor-9-2-million-cash-1
-  alt: 'Close crop: Unbadged electric vehicle on a dusty desert road beside rows of solar panels, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: aptera-first-customer-solar-ev-built-top-investor-9-2-million-cash-2
-  alt: 'Wider view: Unbadged electric vehicle on a dusty desert road beside rows of solar panels, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: aptera-first-customer-solar-ev-built-top-investor-9-2-million-cash-1
+    alt: >-
+      Close crop: Unbadged electric vehicle on a dusty desert road beside rows
+      of solar panels, no people, logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: aptera-first-customer-solar-ev-built-top-investor-9-2-million-cash-2
+    alt: >-
+      Wider view: Unbadged electric vehicle on a dusty desert road beside rows
+      of solar panels, no people, logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Electrek on X: Aptera has finished building its first solar electric vehicle for a paying customer'
-  url: https://x.com/ElectrekCo/status/2123440464078504385
-  publisher: Electrek on X
-  date: '2026-11-19'
-- title: 'Teslarati on X: Aptera completed its first customer delivery of its solar-powered EV today'
-  url: https://x.com/Teslarati/status/2123457406441013457
-  publisher: Teslarati on X
-  date: '2026-11-19'
-- title: Aptera (SEV) completes its first customer solar EV, for its top crowdfunder
-  url: https://electrek.co/2026/11/19/aptera-sev-first-solar-ev-customer-delivery-investor/
-  publisher: Electrek
-  date: '2026-11-19'
-- title: Aptera completes its first solar electric vehicle for customer delivery
-  url: https://www.globenewswire.com/news-release/2026/11/19/3406502/0/en/aptera-completes-its-first-solar-electric-vehicle-for-customer-delivery.html
-  publisher: GlobeNewswire
-  date: '2026-11-19'
+  - title: >-
+      Electrek on X: Aptera has finished building its first solar electric
+      vehicle for a paying customer
+    url: 'https://x.com/ElectrekCo/status/2123440464078504385'
+    publisher: Electrek on X
+    date: '2026-11-19'
+    kind: secondary
+  - title: >-
+      Teslarati on X: Aptera completed its first customer delivery of its
+      solar-powered EV today
+    url: 'https://x.com/Teslarati/status/2123457406441013457'
+    publisher: Teslarati on X
+    date: '2026-11-19'
+    kind: secondary
+  - title: >-
+      Aptera (SEV) completes its first customer solar EV, for its top
+      crowdfunder
+    url: >-
+      https://electrek.co/2026/11/19/aptera-sev-first-solar-ev-customer-delivery-investor/
+    publisher: Electrek
+    date: '2026-11-19'
+    kind: secondary
+  - title: Aptera completes its first solar electric vehicle for customer delivery
+    url: >-
+      https://www.globenewswire.com/news-release/2026/11/19/3406502/0/en/aptera-completes-its-first-solar-electric-vehicle-for-customer-delivery.html
+    publisher: GlobeNewswire
+    date: '2026-11-19'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 After years of delays, Aptera has a finished car with a customer's name on it. "@aptera_motors has finished building its first solar electric vehicle for a paying customer, its No. 1 "Accelerator" investor, Martin Hartono," [Electrek posted on X](https://x.com/ElectrekCo/status/2123440464078504385) on Thursday. "It comes a week after Aptera reported $9.2 million in cash against the roughly $25 million it says it needs for series production."
 
 ## The first car

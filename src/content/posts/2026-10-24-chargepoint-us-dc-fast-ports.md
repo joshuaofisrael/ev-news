@@ -1,58 +1,88 @@
 ---
-title: "ChargePoint's U.S. DC fast-charging count passed 5,000 ports in an AFDC reading, inside a national network Paren put at 80,964"
-seoTitle: "ChargePoint passes 5,000 U.S. DC fast-charging ports"
-date: 2026-10-24
-updatedAt: 2026-10-26
+title: >-
+  ChargePoint's U.S. DC fast-charging count passed 5,000 ports in an AFDC
+  reading, inside a national network Paren put at 80,964
+seoTitle: 'ChargePoint passes 5,000 U.S. DC fast-charging ports'
+date: 2026-10-24T00:00:00.000Z
+updatedAt: 2026-10-26T00:00:00.000Z
 category: Charging
-summary: "EVChargingStations.com says the Alternative Fuels Data Center listed 5,004 ChargePoint DC fast ports in the United States on 22 October. Paren's third-quarter report put the whole public fast-charging network at 80,964 ports, with Tesla still the largest operator."
-description: "An AFDC reading on 22 October listed 5,004 ChargePoint DC fast ports in the U.S. Paren put the national public fast-charging network at 80,964 ports."
+summary: >-
+  EVChargingStations.com says the Alternative Fuels Data Center listed 5,004
+  ChargePoint DC fast ports in the United States on 22 October. Paren's
+  third-quarter report put the whole public fast-charging network at 80,964
+  ports, with Tesla still the largest operator.
+description: >-
+  An AFDC reading on 22 October listed 5,004 ChargePoint DC fast ports in the
+  U.S. Paren put the national public fast-charging network at 80,964 ports.
 tags:
   - chargepoint
   - charging
   - tesla
 hero:
   src: us-dcfc-hero
-  alt: "A highway fast-charging canopy with several stalls and a white crossover under the roof, in daylight, with no people and no readable network names"
+  alt: >-
+    A highway fast-charging canopy with several stalls and a white crossover
+    under the roof, in daylight, with no people and no readable network names
   width: 1280
   height: 720
 images:
   - src: us-dcfc-level2
-    alt: "A row of white wall-mounted Level 2 chargers with coiled cables in an indoor parking garage, with no cars and no people"
+    alt: >-
+      A row of white wall-mounted Level 2 chargers with coiled cables in an
+      indoor parking garage, with no cars and no people
     after: 3
     width: 1280
     height: 720
   - src: us-dcfc-connectors
-    alt: "Two different charging connectors holstered side by side on a white pedestal, one smaller and rounder and one larger, with no readable logos"
+    alt: >-
+      Two different charging connectors holstered side by side on a white
+      pedestal, one smaller and rounder and one larger, with no readable logos
     after: 7
     width: 1280
     height: 720
 sources:
-  - title: "ChargePoint’s US DC Fast-Charging Network Reaches 5,000+ Stalls"
-    url: "https://evchargingstations.com/chargingnews/chargepoints-fast-charging-5000/"
-    publisher: "EVChargingStations.com"
-    date: 2026-10-23
-  - title: "US EV Fast Charging — Q3 2026"
-    url: "https://www.paren.app/reports/us-ev-fast-charging-q3-2026"
-    publisher: "Paren"
-    date: 2026-10-13
-  - title: "Tesla still leads US fast-charger growth – but it's raised its prices"
-    url: "https://electrek.co/2026/10/13/tesla-still-leads-us-supercharger-growth-but-its-raised-prices/"
-    publisher: "Electrek"
-    date: 2026-10-13
-  - title: "Paren data: US EV fast-charging network passes 80,000 ports in Q3, Tesla still on top, Ionna jumps to No. 2 in new ports"
-    url: "https://evwire.com/p/us-ev-fast-charging-network-q3-2026-paren-report"
-    publisher: "EVwire"
-    date: 2026-10-13
-  - title: "US fast charging network surpasses 80,000 ports in Q3 2026, Tesla's market share dips below 50%"
-    url: "https://www.evinfrastructurenews.com/charging-installation/us-fast-charging-network-q3-2026-tesla-market-share"
-    publisher: "EV Infrastructure News"
-    date: 2026-10-13
-  - title: "Alternative Fuels Data Center: Search for Alternative Fueling and Charging Stations"
-    url: "https://afdc.energy.gov/stations"
-    publisher: "U.S. Department of Energy Alternative Fuels Data Center"
-    date: 2026-10-24
+  - title: 'ChargePoint’s US DC Fast-Charging Network Reaches 5,000+ Stalls'
+    url: >-
+      https://evchargingstations.com/chargingnews/chargepoints-fast-charging-5000/
+    publisher: EVChargingStations.com
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+  - title: US EV Fast Charging — Q3 2026
+    url: 'https://www.paren.app/reports/us-ev-fast-charging-q3-2026'
+    publisher: Paren
+    date: 2026-10-13T00:00:00.000Z
+    kind: secondary
+  - title: Tesla still leads US fast-charger growth – but it's raised its prices
+    url: >-
+      https://electrek.co/2026/10/13/tesla-still-leads-us-supercharger-growth-but-its-raised-prices/
+    publisher: Electrek
+    date: 2026-10-13T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Paren data: US EV fast-charging network passes 80,000 ports in Q3, Tesla
+      still on top, Ionna jumps to No. 2 in new ports
+    url: 'https://evwire.com/p/us-ev-fast-charging-network-q3-2026-paren-report'
+    publisher: EVwire
+    date: 2026-10-13T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      US fast charging network surpasses 80,000 ports in Q3 2026, Tesla's market
+      share dips below 50%
+    url: >-
+      https://www.evinfrastructurenews.com/charging-installation/us-fast-charging-network-q3-2026-tesla-market-share
+    publisher: EV Infrastructure News
+    date: 2026-10-13T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Alternative Fuels Data Center: Search for Alternative Fueling and Charging
+      Stations
+    url: 'https://afdc.energy.gov/stations'
+    publisher: U.S. Department of Energy Alternative Fuels Data Center
+    date: 2026-10-24T00:00:00.000Z
+    kind: primary
+verification: announced
+disclaimer: financial
 ---
-
 ChargePoint's U.S. DC fast-charging network has moved past 5,000 ports in one published reading of federal station data. [EVChargingStations.com](https://evchargingstations.com/chargingnews/chargepoints-fast-charging-5000/) reported on 23 October 2026 that the Alternative Fuels Data Center listed 5,004 ChargePoint DC fast-charging ports as of 22 October. The same article said that count made ChargePoint fourth by port count, after Tesla's Supercharger network, Electrify America, and EVgo, and that most of the equipment on the ChargePoint network is owned by other businesses.
 
 This desk opened the [AFDC station locator](https://afdc.energy.gov/stations) on 24 October 2026. The page is a live search tool. It did not display a saved total for 22 October, and the public data-service host used to query station counts did not resolve from this desk's network. The 5,004 figure is that outlet's dated reading of AFDC. It is not a number re-counted here on 24 October.

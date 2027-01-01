@@ -1,56 +1,81 @@
 ---
-title: Tesla FSD v15 is landing in cars now, and early owners say the “why did you disengage” popup is gone for good
+title: >-
+  Tesla FSD v15 is landing in cars now, and early owners say the “why did you
+  disengage” popup is gone for good
 date: '2026-11-22T14:00:00.000Z'
 updatedAt: '2026-11-22T14:00:00.000Z'
 category: Cars
-summary: Tesla has started rolling out FSD (Supervised) v15.0.1 in software update 2026.38.6.11, starting with HW4 Model Y cars. It adds Tesla Reality View, Speed Camera Slowdown and Bike Rack Mode, and removes the disengagement feedback menu.
-description: Tesla has started rolling out FSD (Supervised) v15.0.1 in software update 2026.38.6.11, starting with HW4 Model Y cars. It adds Tesla Reality View, Speed Camera Slowdown and Bike Rack Mode, and removes the disengagement feedback menu.
+summary: >-
+  Tesla has started rolling out FSD (Supervised) v15.0.1 in software update
+  2026.38.6.11, starting with HW4 Model Y cars. It adds Tesla Reality View,
+  Speed Camera Slowdown and Bike Rack Mode, and removes the disengagement
+  feedback menu.
+description: >-
+  Tesla has started rolling out FSD (Supervised) v15.0.1 in software update
+  2026.38.6.11, starting with HW4 Model Y cars. It adds Tesla Reality View,
+  Speed Camera Slowdown and Bike Rack Mode, and removes the disengagement
+  feedback menu.
 tags:
-- tesla
-- fsd
-- software-update
-- autonomous-driving
-- model-y
+  - tesla
+  - fsd
+  - software-update
+  - autonomous-driving
+  - model-y
 author: EV News Desk
 hero:
-  src: tesla-fsd-v15-0-1-rollout-reality-view-speed-camera-slowdown-disengagement-popup-gone-hero
-  alt: Wall-mounted EV chargers in a clean home garage, no people, logos or readable text
+  src: >-
+    tesla-fsd-v15-0-1-rollout-reality-view-speed-camera-slowdown-disengagement-popup-gone-hero
+  alt: >-
+    Wall-mounted EV chargers in a clean home garage, no people, logos or
+    readable text
   width: 1280
   height: 720
 images:
-- src: tesla-fsd-v15-0-1-rollout-reality-view-speed-camera-slowdown-disengagement-popup-gone-1
-  alt: 'Close crop: Wall-mounted EV chargers in a clean home garage, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: tesla-fsd-v15-0-1-rollout-reality-view-speed-camera-slowdown-disengagement-popup-gone-2
-  alt: 'Wider view: Wall-mounted EV chargers in a clean home garage, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: >-
+      tesla-fsd-v15-0-1-rollout-reality-view-speed-camera-slowdown-disengagement-popup-gone-1
+    alt: >-
+      Close crop: Wall-mounted EV chargers in a clean home garage, no people,
+      logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: >-
+      tesla-fsd-v15-0-1-rollout-reality-view-speed-camera-slowdown-disengagement-popup-gone-2
+    alt: >-
+      Wider view: Wall-mounted EV chargers in a clean home garage, no people,
+      logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Sawyer Merritt on X: Tesla FSD v15.0.1 release notes'
-  url: https://x.com/SawyerMerritt/status/2124235497442558376
-  publisher: Sawyer Merritt on X
-  date: '2026-11-21'
-- title: 'Sawyer Merritt on X: FSD v15 downloading on a Model Y'
-  url: https://x.com/SawyerMerritt/status/2124271378073530460
-  publisher: Sawyer Merritt on X
-  date: '2026-11-21'
-- title: 'Sawyer Merritt on X: the disengagement popup is gone in v15'
-  url: https://x.com/SawyerMerritt/status/2124321661075992654
-  publisher: Sawyer Merritt on X
-  date: '2026-11-22'
-- title: 'Tesla Software Intelligence on X: FSD v15.0.1 release notes'
-  url: https://x.com/TeslaSI/status/2124229673056113100
-  publisher: TeslaSI on X
-  date: '2026-11-21'
-- title: 2026.38.6.11 (FSD 15) Official Tesla Release Notes
-  url: https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes
-  publisher: Not a Tesla App
-  date: '2026-11-22'
+  - title: 'Sawyer Merritt on X: Tesla FSD v15.0.1 release notes'
+    url: 'https://x.com/SawyerMerritt/status/2124235497442558376'
+    publisher: Sawyer Merritt on X
+    date: '2026-11-21'
+    kind: secondary
+  - title: 'Sawyer Merritt on X: FSD v15 downloading on a Model Y'
+    url: 'https://x.com/SawyerMerritt/status/2124271378073530460'
+    publisher: Sawyer Merritt on X
+    date: '2026-11-21'
+    kind: secondary
+  - title: 'Sawyer Merritt on X: the disengagement popup is gone in v15'
+    url: 'https://x.com/SawyerMerritt/status/2124321661075992654'
+    publisher: Sawyer Merritt on X
+    date: '2026-11-22'
+    kind: secondary
+  - title: 'Tesla Software Intelligence on X: FSD v15.0.1 release notes'
+    url: 'https://x.com/TeslaSI/status/2124229673056113100'
+    publisher: TeslaSI on X
+    date: '2026-11-21'
+    kind: secondary
+  - title: 2026.38.6.11 (FSD 15) Official Tesla Release Notes
+    url: >-
+      https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes
+    publisher: Not a Tesla App
+    date: '2026-11-22'
+    kind: secondary
+verification: reported
 ---
-
 The FSD update Tesla owners have been waiting for is now arriving in garages. Tesla investor and commentator Sawyer Merritt [posted the release notes on X](https://x.com/SawyerMerritt/status/2124235497442558376) on Saturday, and hours later [shared that v15 was downloading](https://x.com/SawyerMerritt/status/2124271378073530460) on his own Model Y.
 
 ## Who gets it first

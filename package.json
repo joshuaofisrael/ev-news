@@ -12,6 +12,7 @@
     "build:preview": "ELEVENTY_ENV=development eleventy --output=_site-preview",
     "indexnow": "node scripts/ping-indexnow.js",
     "legal-hold": "node scripts/legal-hold-check.js",
+    "legal-gate-checks": "node scripts/legal-gate-checks.mjs",
     "thumbnails": "node scripts/build-thumbnails.js",
     "test": "node --test && node scripts/legal-hold-check.js"
   },
@@ -20,6 +21,9 @@
     "gray-matter": "^4.0.3"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "pa11y": "^10.0.0",
+    "playwright": "^1.66.1",
     "sharp": "^0.35.5"
   }
 }

@@ -3,41 +3,56 @@ title: Tesla says Chicago's first 50 Semis are on their way
 date: '2026-11-12T13:00:00.000Z'
 updatedAt: '2026-11-12T13:00:00.000Z'
 category: Industry/Business
-summary: Tesla's Semi account said on 11 November that 50 trucks are en route to Chicago, a rare delivery figure for a vehicle Tesla does not report in its quarterly numbers.
-description: Tesla's Semi account said on 11 November that 50 trucks are en route to Chicago, a rare delivery figure for a vehicle Tesla does not report in its quarterly numbers.
+summary: >-
+  Tesla's Semi account said on 11 November that 50 trucks are en route to
+  Chicago, a rare delivery figure for a vehicle Tesla does not report in its
+  quarterly numbers.
+description: >-
+  Tesla's Semi account said on 11 November that 50 trucks are en route to
+  Chicago, a rare delivery figure for a vehicle Tesla does not report in its
+  quarterly numbers.
 tags:
-- tesla
-- semi
-- trucks
-- chicago
+  - tesla
+  - semi
+  - trucks
+  - chicago
 author: EV News Desk
 hero:
   src: tesla-semi-first-50-trucks-chicago-hero
-  alt: Aerial golden-hour view of a large EV factory campus with solar canopies and truck docks
+  alt: >-
+    Aerial golden-hour view of a large EV factory campus with solar canopies and
+    truck docks
   width: 1280
   height: 720
 images:
-- src: tesla-semi-first-50-trucks-chicago-1
-  alt: 'Close crop: Aerial golden-hour view of a large EV factory campus with solar canopies and truck docks'
-  after: 2
-  width: 1280
-  height: 720
-- src: tesla-semi-first-50-trucks-chicago-2
-  alt: 'Wider view: Aerial golden-hour view of a large EV factory campus with solar canopies and truck docks'
-  after: 4
-  width: 1280
-  height: 720
+  - src: tesla-semi-first-50-trucks-chicago-1
+    alt: >-
+      Close crop: Aerial golden-hour view of a large EV factory campus with
+      solar canopies and truck docks
+    after: 2
+    width: 1280
+    height: 720
+  - src: tesla-semi-first-50-trucks-chicago-2
+    alt: >-
+      Wider view: Aerial golden-hour view of a large EV factory campus with
+      solar canopies and truck docks
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Tesla confirms rare new delivery of 50 Semi electric trucks in Chicago
-  url: https://electrek.co/2026/11/11/tesla-semi-delivery-50-trucks-chicago-hmd/
-  publisher: Electrek
-  date: '2026-11-11'
-- title: Tesla Says Chicago's First 50 Semis Are on Their Way
-  url: https://teslanorth.com/2026/11/11/tesla-chicago-first-50-semis-delivery/
-  publisher: Tesla North
-  date: '2026-11-11'
+  - title: Tesla confirms rare new delivery of 50 Semi electric trucks in Chicago
+    url: 'https://electrek.co/2026/11/11/tesla-semi-delivery-50-trucks-chicago-hmd/'
+    publisher: Electrek
+    date: '2026-11-11'
+    kind: secondary
+  - title: Tesla Says Chicago's First 50 Semis Are on Their Way
+    url: 'https://teslanorth.com/2026/11/11/tesla-chicago-first-50-semis-delivery/'
+    publisher: Tesla North
+    date: '2026-11-11'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Tesla said on 11 November that "Chicago's first 50 Semis" are en route for delivery, in a post on its official Tesla Semi account on X reported by [Electrek](https://electrek.co/2026/11/11/tesla-semi-delivery-50-trucks-chicago-hmd/) and [Tesla North](https://teslanorth.com/2026/11/11/tesla-chicago-first-50-semis-delivery/). The post showed four Semis parked at sunset and did not name a customer.
 
 ## Who the trucks are probably for

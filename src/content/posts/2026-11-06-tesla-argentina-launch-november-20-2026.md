@@ -1,11 +1,16 @@
 ---
-title: "Tesla Latinoamérica says it will arrive in Argentina on 20 November"
-seoTitle: "Tesla Argentina launch date 20 November 2026, Unicenter exhibition"
-date: 2026-11-06
-updatedAt: 2026-11-06
+title: Tesla Latinoamérica says it will arrive in Argentina on 20 November
+seoTitle: 'Tesla Argentina launch date 20 November 2026, Unicenter exhibition'
+date: 2026-11-06T00:00:00.000Z
+updatedAt: 2026-11-06T00:00:00.000Z
 category: Industry/Business
-summary: "Tesla Latinoamérica said on X that the company arrives in Argentina on 20 November. Infobae and LA NACION report a Level 1 Unicenter Martínez exhibition with two vehicles first, with a fuller sales point expected in 2027."
-description: "Tesla Latinoamérica announced an Argentina arrival date of 20 November 2026. Local outlets describe an initial Unicenter Martínez exhibition."
+summary: >-
+  Tesla Latinoamérica said on X that the company arrives in Argentina on 20
+  November. Infobae and LA NACION report a Level 1 Unicenter Martínez exhibition
+  with two vehicles first, with a fuller sales point expected in 2027.
+description: >-
+  Tesla Latinoamérica announced an Argentina arrival date of 20 November 2026.
+  Local outlets describe an initial Unicenter Martínez exhibition.
 tags:
   - tesla
   - argentina
@@ -13,35 +18,43 @@ tags:
   - market-entry
 hero:
   src: tesla-argentina-launch-november-20-2026-hero
-  alt: "Unbadged white electric hatchback charging at a curb charger on a wet overcast day"
+  alt: >-
+    Unbadged white electric hatchback charging at a curb charger on a wet
+    overcast day
   width: 1280
   height: 720
 images:
   - src: tesla-argentina-launch-november-20-2026-1
-    alt: "Close crop of an unbadged white electric hatchback at a curb charger"
+    alt: Close crop of an unbadged white electric hatchback at a curb charger
     after: 2
     width: 1280
     height: 720
   - src: tesla-argentina-launch-november-20-2026-2
-    alt: "Wider view of a curb charger beside an unmarked white electric hatchback"
+    alt: Wider view of a curb charger beside an unmarked white electric hatchback
     after: 5
     width: 1280
     height: 720
 sources:
-  - title: "Tesla Latinoamérica on X: Llegamos a Argentina el 20 de Noviembre"
-    url: "https://x.com/Tesla_LatAm/status/2118674774440435905"
-    publisher: "Tesla Latinoamérica on X"
-    date: 2026-11-06
-  - title: "Tesla confirmó su llegada a la Argentina para los próximos días"
-    url: "https://www.infobae.com/economia/2026/11/06/tesla-confirmo-su-llegada-a-la-argentina-para-los-proximos-dias-los-detalles-del-desembarco-de-los-autos-electricos-de-elon-musk/"
-    publisher: "Infobae"
-    date: 2026-11-06
-  - title: "Tesla confirmó la fecha en la que llegará a la Argentina"
-    url: "https://www.lanacion.com.ar/autos/tesla-confirmo-la-fecha-en-la-que-llegara-a-la-argentina-nid06112026/"
-    publisher: "LA NACION"
-    date: 2026-11-06
+  - title: 'Tesla Latinoamérica on X: Llegamos a Argentina el 20 de Noviembre'
+    url: 'https://x.com/Tesla_LatAm/status/2118674774440435905'
+    publisher: Tesla Latinoamérica on X
+    date: 2026-11-06T00:00:00.000Z
+    kind: secondary
+  - title: Tesla confirmó su llegada a la Argentina para los próximos días
+    url: >-
+      https://www.infobae.com/economia/2026/11/06/tesla-confirmo-su-llegada-a-la-argentina-para-los-proximos-dias-los-detalles-del-desembarco-de-los-autos-electricos-de-elon-musk/
+    publisher: Infobae
+    date: 2026-11-06T00:00:00.000Z
+    kind: secondary
+  - title: Tesla confirmó la fecha en la que llegará a la Argentina
+    url: >-
+      https://www.lanacion.com.ar/autos/tesla-confirmo-la-fecha-en-la-que-llegara-a-la-argentina-nid06112026/
+    publisher: LA NACION
+    date: 2026-11-06T00:00:00.000Z
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Tesla Latinoamérica said the company will arrive in Argentina on 20 November 2026.
 
 On [X](https://x.com/Tesla_LatAm/status/2118674774440435905), the verified Tesla Latinoamérica account posted a short video of Buenos Aires scenes with the line "Llegamos a Argentina el 20 de Noviembre." That sentence is the full official date commitment in the post. Tesla did not name models, prices, or a store format in that update.

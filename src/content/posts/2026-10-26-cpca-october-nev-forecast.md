@@ -1,42 +1,63 @@
 ---
-title: "China's passenger-car association forecasts about 1.07 million NEV retail sales in October, with penetration near 66.9 percent"
-seoTitle: "CPCA forecasts 1.07 million NEV retail sales in October"
-date: 2026-10-26
-updatedAt: 2026-10-26
+title: >-
+  China's passenger-car association forecasts about 1.07 million NEV retail
+  sales in October, with penetration near 66.9 percent
+seoTitle: CPCA forecasts 1.07 million NEV retail sales in October
+date: 2026-10-26T00:00:00.000Z
+updatedAt: 2026-10-26T00:00:00.000Z
 category: Industry/Business
-summary: "The China Passenger Car Association's 23 October forecast puts October passenger-car retail near 1.60 million and new-energy retail near 1.07 million, with penetration around 66.9 percent. CnEVPost reads that new-energy figure as down 16.5 percent from a year earlier. The month's final count is not in the forecast."
-description: "The China Passenger Car Association forecasts about 1.07 million October NEV retail sales and penetration near 66.9 percent."
+summary: >-
+  The China Passenger Car Association's 23 October forecast puts October
+  passenger-car retail near 1.60 million and new-energy retail near 1.07
+  million, with penetration around 66.9 percent. CnEVPost reads that new-energy
+  figure as down 16.5 percent from a year earlier. The month's final count is
+  not in the forecast.
+description: >-
+  The China Passenger Car Association forecasts about 1.07 million October NEV
+  retail sales and penetration near 66.9 percent.
 tags:
   - china
   - sales
   - cpca
 hero:
   src: cpca-oct-hero
-  alt: "A bright showroom with several electric crossovers and sedans on the floor, and no readable badges"
+  alt: >-
+    A bright showroom with several electric crossovers and sedans on the floor,
+    and no readable badges
   width: 1280
   height: 720
 images:
   - src: cpca-oct-lot
-    alt: "An aerial view of a port car lot filled with rows of new vehicles, with no readable markings"
+    alt: >-
+      An aerial view of a port car lot filled with rows of new vehicles, with no
+      readable markings
     after: 4
     width: 1280
     height: 720
   - src: cpca-oct-street
-    alt: "A city street with traffic and cars that have green license plates, and no readable badges"
+    alt: >-
+      A city street with traffic and cars that have green license plates, and no
+      readable badges
     after: 8
     width: 1280
     height: 720
 sources:
-  - title: "【预测】10月狭义乘用车零售预计160.0万辆，新能源预计107.0万辆"
-    url: "https://cpcaauto.com/newslist.php?id=4362&types=csjd"
-    publisher: "China Passenger Car Association"
-    date: 2026-10-23
-  - title: "CPCA forecasts weak China NEV retail sales in October as peak season falters"
-    url: "https://cnevpost.com/2026/10/23/cpca-forecasts-weak-china-nev-retail-oct-2026/"
-    publisher: "CnEVPost"
-    date: 2026-10-23
+  - title: 【预测】10月狭义乘用车零售预计160.0万辆，新能源预计107.0万辆
+    url: 'https://cpcaauto.com/newslist.php?id=4362&types=csjd'
+    publisher: China Passenger Car Association
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      CPCA forecasts weak China NEV retail sales in October as peak season
+      falters
+    url: >-
+      https://cnevpost.com/2026/10/23/cpca-forecasts-weak-china-nev-retail-oct-2026/
+    publisher: CnEVPost
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 The China Passenger Car Association forecast on 23 October 2026 that October retail of narrow passenger cars would be about 1.60 million, and that new-energy retail would be about 1.07 million, with a retail penetration rate of about 66.9 percent. The [forecast page](https://cpcaauto.com/newslist.php?id=4362&types=csjd), timestamped 18:36:52 that day, says the 1.60 million is down 1.1 percent from September and down 28.9 percent from a year earlier. It says new-energy volume is supported by orders already taken, that penetration around 66.9 percent is a bit below September's quarter-end high, and that the pullback fits a normal seasonal pattern. It does not print a year-on-year percentage for the October new-energy forecast itself.
 
 September, in the same note, was already a soft "golden September." Retail was 1.618 million, down 28.0 percent from a year earlier and up 5.0 percent from August. Conventional-fuel retail was 534,000, with a year-on-year drop the association describes as more than 40 percent, which it ties to oil prices staying high. New-energy retail was 1.084 million, down 16.7 percent from a year earlier, at a penetration rate of 67.0 percent, which the association says was another record. The October forecast is a smaller market than that September, on the association's own comparison, and a slightly lower new-energy share.

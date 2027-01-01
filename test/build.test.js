@@ -474,28 +474,33 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   assert.match(coverage, /EV data<\/a>/);
   assert.match(llms, /\/data\//);
 
-  const beacon = `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${site.cloudflareAnalyticsToken}"}'></script>`;
   for (const page of [home, about, privacy, contact, thanks]) {
-    assert.match(page, new RegExp(`${esc(beacon)}\\s*</body>`));
+    assert.doesNotMatch(
+      page,
+      /<script defer src="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js"/,
+    );
     assert.match(
       page,
       /script-src 'self' 'unsafe-inline' https:\/\/static\.cloudflareinsights\.com/,
     );
-    const revealAt = page.lastIndexOf("/assets/js/reveal.js");
-    const beaconAt = page.lastIndexOf("beacon.min.js");
-    assert.ok(revealAt > 0 && revealAt < beaconAt);
-    assert.match(page, /beacon.min.js" data-cf-beacon/);
+    assert.match(page, /static\.cloudflareinsights\.com\/beacon\.min\.js/);
+    assert.match(page, new RegExp(esc(site.cloudflareAnalyticsToken)));
+    assert.match(page, /globalPrivacyControl/);
+    assert.match(page, /page_location/);
     assert.match(page, /connect-src https:\/\/cloudflareinsights\.com/);
+    assert.match(page, /data-consent-open>Cookie settings</);
   }
-  assert.match(privacy, /cookieless Cloudflare Web Analytics/);
+  assert.match(privacy, /cookieless first-party measurement/);
   assert.match(privacy, /https:\/\/policies\.google\.com\/technologies\/ads/);
   assert.match(privacy, /Visitors in the EU and the UK see a consent choice/);
   assert.match(privacy, /Google Analytics 4/);
   assert.match(privacy, new RegExp(`measurement ID ${esc(site.gaMeasurementId)}`));
   assert.match(privacy, /runs only after you accept/);
-  assert.match(privacy, /Cookie choices button in the footer/);
+  assert.match(privacy, /Cookie settings control in the footer/);
   assert.match(privacy, /https:\/\/tools\.google\.com\/dlpage\/gaoptout/);
-  assert.match(privacy, /ad storage, ad user data, and ad personalization/);
+  assert.match(privacy, /ad_storage, analytics_storage, ad_user_data, and ad_personalization/);
+  assert.match(privacy, /Global Privacy Control/);
+  assert.match(privacy, /without query strings/);
   const adsenseScript = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}" crossorigin="anonymous"></script>`;
   const adsenseMeta = `<meta name="google-adsense-account" content="${site.adsenseClient}">`;
   for (const page of [home, about, privacy, contact, thanks]) {
@@ -582,12 +587,11 @@ test("production build omits drafts and the sources gate fails closed", { timeou
   assert.match(revealJs, /prefers-reduced-motion/);
   assert.match(read("_site", "404.html"), /noindex/);
 
-  const europeFile = fs.readFileSync(
-    path.join(root, "src/content/posts/2026-10-23-europe-september-ev-shares.md"),
-    "utf8",
+  const europeMatter = matter(
+    fs.readFileSync(path.join(root, "src/content/posts/2026-10-23-europe-september-ev-shares.md"), "utf8"),
   );
-  const europeSummary = europeFile.match(/^summary:\s+"([^"]+)"/m)[1];
-  const europeDescription = europeFile.match(/^description:\s+"([^"]+)"/m)[1];
+  const europeSummary = String(europeMatter.data.summary || "");
+  const europeDescription = String(europeMatter.data.description || "");
   assert.ok(europeSummary.length > 155);
   assert.ok(europeDescription.length <= 155);
   assert.doesNotMatch(europeDescription, /…/);

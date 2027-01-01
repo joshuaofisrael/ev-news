@@ -1,48 +1,57 @@
 ---
-title: Rivian CEO calls 2027 an 'inflection year' as R2 and point-to-point driving
+title: >-
+  Rivian CEO calls 2027 an 'inflection year' as R2 and point-to-point driving
   ramp up
 date: '2026-11-11T14:45:00.000Z'
 updatedAt: '2026-11-11T14:45:00.000Z'
 category: Industry/Business
-summary: On Rivian's fifth IPO anniversary, RJ Scaringe told CNBC that the midsize
-  R2 and a coming point-to-point driver-assistance rollout are central to the company's
-  next year.
-description: On Rivian's fifth IPO anniversary, RJ Scaringe told CNBC that the midsize
-  R2 and a coming point-to-point driver-assistance rollout are central to the company's
-  next year.
+summary: >-
+  On Rivian's fifth IPO anniversary, RJ Scaringe told CNBC that the midsize R2
+  and a coming point-to-point driver-assistance rollout are central to the
+  company's next year.
+description: >-
+  On Rivian's fifth IPO anniversary, RJ Scaringe told CNBC that the midsize R2
+  and a coming point-to-point driver-assistance rollout are central to the
+  company's next year.
 tags:
-- rivian
-- r2
-- autonomy
-- scaringe
+  - rivian
+  - r2
+  - autonomy
+  - scaringe
 author: EV News Desk
 hero:
   src: rivian-scaringe-2027-inflection-r2-autonomy-hero
-  alt: Unbadged electric SUV charging in a snowy residential driveway, no logos or
+  alt: >-
+    Unbadged electric SUV charging in a snowy residential driveway, no logos or
     text
   width: 1280
   height: 720
 images:
-- src: rivian-scaringe-2027-inflection-r2-autonomy-1
-  alt: 'Close crop: Unbadged electric SUV charging in a snowy residential driveway,
-    no logos or text'
-  after: 2
-  width: 1280
-  height: 720
-- src: rivian-scaringe-2027-inflection-r2-autonomy-2
-  alt: 'Wider view: Unbadged electric SUV charging in a snowy residential driveway,
-    no logos or text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: rivian-scaringe-2027-inflection-r2-autonomy-1
+    alt: >-
+      Close crop: Unbadged electric SUV charging in a snowy residential
+      driveway, no logos or text
+    after: 2
+    width: 1280
+    height: 720
+  - src: rivian-scaringe-2027-inflection-r2-autonomy-2
+    alt: >-
+      Wider view: Unbadged electric SUV charging in a snowy residential
+      driveway, no logos or text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Rivian CEO says new R2 SUV, autonomy make 2027 an ‘inflection year’ as EV
-    maker marks five years since IPO
-  url: https://www.cnbc.com/2026/11/10/rivian-r2-autonomy-2027-rj-scaringe.html
-  publisher: CNBC
-  date: '2026-11-10'
+  - title: >-
+      Rivian CEO says new R2 SUV, autonomy make 2027 an ‘inflection year’ as EV
+      maker marks five years since IPO
+    url: 'https://www.cnbc.com/2026/11/10/rivian-r2-autonomy-2027-rj-scaringe.html'
+    publisher: CNBC
+    date: '2026-11-10'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Rivian founder and chief executive RJ Scaringe told CNBC in an interview published on 10 November, the fifth anniversary of the company's IPO, that "2027 is really an inflection year for us." He said he was "excited to start to really show what we believe so fully, the potential of the business."
 
 The comments came as Rivian ramps up its midsize R2 SUV, which Scaringe said remains the core of the business and the vehicle that will showcase new technology. CNBC reported an entry-level R2 price of about $45,000. Rivian delivered a record 19,248 vehicles in the third quarter of 2026, up 46% from a year earlier, and said R2 was already its best-selling model by volume, ahead of the R1 range and the commercial van.

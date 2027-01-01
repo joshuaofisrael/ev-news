@@ -35,7 +35,7 @@
       banner.id = "mtm-consent";
       banner.setAttribute("role", "region");
       banner.setAttribute("aria-label", "Cookie choices");
-      banner.innerHTML = '<div class="wrap mtm-consent-bar"><p>Google Analytics 4 stays off until you accept. Accept also allows the advertising cookies this site uses with Google AdSense. Reject leaves analytics and those ad signals off.</p><div class="mtm-consent-actions"><button type="button" class="acc">Accept</button><button type="button" class="rej">Reject</button></div></div>';
+      banner.innerHTML = '<div class="wrap mtm-consent-bar"><p>Optional analytics (Google Analytics 4 and Cloudflare Web Analytics) stay off until you accept. Reject, or a Global Privacy Control signal, leaves them off. The Google AdSense loader is not currently served on this site; if advertising returns, it stays behind this same choice.</p><div class="mtm-consent-actions"><button type="button" class="acc">Accept</button><button type="button" class="rej">Reject</button></div></div>';
       place(banner);
       banner.querySelector(".acc").addEventListener("click", function () {
         api.write("granted");
@@ -57,6 +57,7 @@
       openBanner(true);
     });
 
+    if (api.gpcEnabled && api.gpcEnabled()) return;
     if (!api.read()) openBanner(false);
   })();
 </script>

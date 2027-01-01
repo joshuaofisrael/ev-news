@@ -9,6 +9,9 @@ layout: layouts/base.njk
     </p>
     <h1>{{ title }}</h1>
     <p class="byline">By <a href="{{ '/about/' | url }}">{{ author or site.author }}</a></p>
+    {% if verification %}
+    <p class="piece-label verification-label">{{ verification | verificationLabel }}</p>
+    {% endif %}
     {% if label == "analysis" %}
     <p class="piece-label">Analysis</p>
     {% elif label == "speculation" %}
@@ -26,7 +29,7 @@ layout: layouts/base.njk
   {% elif disclaimer == "legal" %}
   <p class="article-disclaimer" role="note">This is not legal advice. It is a report. A decision about your own situation belongs with a lawyer licensed where you live.</p>
   {% elif disclaimer == "financial" %}
-  <p class="article-disclaimer" role="note">This is not financial, tax, or investment advice. It is a report. Confirm the figures with the cited source and a qualified adviser.</p>
+  <p class="article-disclaimer" role="note">This is not financial, tax, or investment advice, and it is not a price, range, or incentive guarantee. Figures can change. Confirm them with the cited official source and a qualified adviser before you rely on them.</p>
   {% endif %}
   {% if hero and hero.src %}
   <figure class="story-figure story-hero{% if not (hero.src | imageFilesReady) %} is-slot{% endif %}">
@@ -39,6 +42,7 @@ layout: layouts/base.njk
     {% if hero.src | imageFilesReady %}
     <div class="ai-frame">
     {% include "partials/picture.njk" %}
+    <span class="ai-label">AI-generated</span>
     </div>
     {% else %}
     {% include "partials/picture.njk" %}
@@ -84,8 +88,19 @@ layout: layouts/base.njk
         {% endif %}
         <span class="source-meta">
           <span class="source-publisher">{{ source.publisher }}</span>
+          {% if source.kind %}
+          <span aria-hidden="true"> · </span>
+          <span class="source-kind">{{ source.kind }}</span>
+          {% endif %}
           <span aria-hidden="true"> · </span>
           <time datetime="{{ source.date | isoDate }}">{{ source.date | displayDate }}</time>
+          {% if legalGate.showSourceAge %}
+          {% set age = page.date | sourceAgeDays(source.date) %}
+          {% if age != null %}
+          <span aria-hidden="true"> · </span>
+          <span class="source-age">{{ age | formatSourceAge }}</span>
+          {% endif %}
+          {% endif %}
         </span>
       </li>
       {% endfor %}

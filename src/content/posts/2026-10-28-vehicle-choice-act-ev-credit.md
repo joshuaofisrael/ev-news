@@ -1,11 +1,17 @@
 ---
-title: "A House bill would raise the new EV credit to $15,000. It is not law."
-seoTitle: "House bill proposes a $15,000 EV credit"
-date: 2026-10-28
-updatedAt: 2026-10-28
+title: 'A House bill would raise the new EV credit to $15,000. It is not law.'
+seoTitle: 'House bill proposes a $15,000 EV credit'
+date: 2026-10-28T00:00:00.000Z
+updatedAt: 2026-10-28T00:00:00.000Z
 category: Policy
-summary: "Rep. Greg Landsman's office says the 21st Century Vehicle Choice Act would double the new clean-vehicle credit from $7,500 to $15,000. The introduced text of H.R. 10881 has been referred to three committees. It is not law, and it records no committee vote."
-description: "A House bill introduced on 22 October would raise clean-vehicle credits. It is in committee and is not law."
+summary: >-
+  Rep. Greg Landsman's office says the 21st Century Vehicle Choice Act would
+  double the new clean-vehicle credit from $7,500 to $15,000. The introduced
+  text of H.R. 10881 has been referred to three committees. It is not law, and
+  it records no committee vote.
+description: >-
+  A House bill introduced on 22 October would raise clean-vehicle credits. It is
+  in committee and is not law.
 disclaimer: financial
 tags:
   - us-policy
@@ -13,35 +19,45 @@ tags:
   - congress
 hero:
   src: vehicle-choice-desk
-  alt: "Blank paper, a pen, and a closed folder on a wooden desk, with no writing and no seals"
+  alt: >-
+    Blank paper, a pen, and a closed folder on a wooden desk, with no writing
+    and no seals
   width: 1200
   height: 675
 images:
   - src: vehicle-choice-charger
-    alt: "A plain white hatchback parked beside an unbranded curbside charger, with no badges and no people"
+    alt: >-
+      A plain white hatchback parked beside an unbranded curbside charger, with
+      no badges and no people
     after: 3
     width: 1200
     height: 675
   - src: vehicle-choice-cable
-    alt: "A black electric-vehicle charging connector in a wall holster beside a driveway, with no logos"
+    alt: >-
+      A black electric-vehicle charging connector in a wall holster beside a
+      driveway, with no logos
     after: 7
     width: 1200
     height: 675
 sources:
-  - title: "Landsman Introduces Bill to Reduce the Cost of EVs and Gas for Americans"
-    url: "https://landsman.house.gov/media/press-releases/landsman-introduces-bill-to-reduce-the-cost-of-evs-and-gas-for-americans"
-    publisher: "Office of Representative Greg Landsman"
-    date: 2026-10-22
-  - title: "H.R. 10881 (IH) — 21st Century Vehicle Choice Act"
-    url: "https://www.govinfo.gov/app/details/BILLS-119hr10881ih"
-    publisher: "GovInfo"
-    date: 2026-10-22
-  - title: "H.R.10881 — 119th Congress (2025-2026)"
-    url: "https://www.congress.gov/bill/119th-congress/house-bill/10881/text"
-    publisher: "Congress.gov"
-    date: 2026-10-22
+  - title: Landsman Introduces Bill to Reduce the Cost of EVs and Gas for Americans
+    url: >-
+      https://landsman.house.gov/media/press-releases/landsman-introduces-bill-to-reduce-the-cost-of-evs-and-gas-for-americans
+    publisher: Office of Representative Greg Landsman
+    date: 2026-10-22T00:00:00.000Z
+    kind: primary
+  - title: H.R. 10881 (IH) — 21st Century Vehicle Choice Act
+    url: 'https://www.govinfo.gov/app/details/BILLS-119hr10881ih'
+    publisher: GovInfo
+    date: 2026-10-22T00:00:00.000Z
+    kind: primary
+  - title: H.R.10881 — 119th Congress (2025-2026)
+    url: 'https://www.congress.gov/bill/119th-congress/house-bill/10881/text'
+    publisher: Congress.gov
+    date: 2026-10-22T00:00:00.000Z
+    kind: primary
+verification: announced
 ---
-
 A bill introduced in the U.S. House on 22 October 2026 would, as its sponsor's office describes it, double the tax credit for a new electric vehicle from $7,500 to $15,000. It is not law. The introduced text shows a referral to committee and does not record a hearing, a markup, or a floor vote.
 
 The [press release](https://landsman.house.gov/media/press-releases/landsman-introduces-bill-to-reduce-the-cost-of-evs-and-gas-for-americans) from the office of Representative Greg Landsman, Democrat of Ohio, is dated 22 October 2026. The office says the 21st Century Vehicle Choice Act would double the new clean-vehicle credit from $7,500 to $15,000, double the used clean-vehicle credit from $4,000 to up to $8,000, and raise the alternative-fuel vehicle refueling property credit from 30 percent to 50 percent. In that same sentence the office says the change would allow more of the purchase price of charging stations to be claimed as a tax deduction. The office says the bill would make the incentives permanent. It also describes a study of where drivers use the most gasoline, a Vehicle Choice Report on the variety of vehicles and on purchase prices and ownership costs, and a study of critical minerals for electric vehicles, hybrids, and batteries.

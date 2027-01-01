@@ -1,11 +1,19 @@
 ---
-title: "China exported 337,104 new-energy vehicles to Brazil in the first eight months of 2026, up 159.4 percent, Xinhua reported"
-seoTitle: "China's NEV exports to Brazil up 159.4% in eight months"
-date: 2026-10-25
-updatedAt: 2026-10-27
+title: >-
+  China exported 337,104 new-energy vehicles to Brazil in the first eight months
+  of 2026, up 159.4 percent, Xinhua reported
+seoTitle: China's NEV exports to Brazil up 159.4% in eight months
+date: 2026-10-25T00:00:00.000Z
+updatedAt: 2026-10-27T00:00:00.000Z
 category: Industry/Business
-summary: "Xinhua, citing the China Passenger Car Association, says China exported 337,104 new-energy vehicles to Brazil in January through August 2026, up 159.4 percent. ABVE counts 22,246 battery-electric registrations in Brazil in September, up 172.3 percent."
-description: "Xinhua, citing the China Passenger Car Association, says China exported 337,104 new-energy vehicles to Brazil in the first eight months of 2026."
+summary: >-
+  Xinhua, citing the China Passenger Car Association, says China exported
+  337,104 new-energy vehicles to Brazil in January through August 2026, up 159.4
+  percent. ABVE counts 22,246 battery-electric registrations in Brazil in
+  September, up 172.3 percent.
+description: >-
+  Xinhua, citing the China Passenger Car Association, says China exported
+  337,104 new-energy vehicles to Brazil in the first eight months of 2026.
 tags:
   - brazil
   - china
@@ -13,35 +21,52 @@ tags:
   - trade
 hero:
   src: brazil-nev-hero
-  alt: "A car carrier at a port terminal with rows of new cars on deck and cranes in the background"
+  alt: >-
+    A car carrier at a port terminal with rows of new cars on deck and cranes in
+    the background
   width: 1280
   height: 720
 images:
   - src: brazil-nev-street
-    alt: "A wide city avenue with traffic, a long city bus, and tall buildings, in daylight"
+    alt: >-
+      A wide city avenue with traffic, a long city bus, and tall buildings, in
+      daylight
     after: 4
     width: 1280
     height: 720
   - src: brazil-nev-charging
-    alt: "A white hatchback plugged into a charger beside a palm tree, with no readable badges"
+    alt: >-
+      A white hatchback plugged into a charger beside a palm tree, with no
+      readable badges
     after: 8
     width: 1280
     height: 720
 sources:
-  - title: "Economic Watch: Chinese automakers shift gears in Brazil with local production push"
-    url: "https://english.news.cn/20261023/1bab49e2f85d4dc0985b113e83cf8f14/c.html"
-    publisher: "Xinhua"
-    date: 2026-10-23
-  - title: "Carros chineses dominam o mercado brasileiro de elétricos enquanto a produção local avança"
-    url: "https://portuguese.people.com.cn/n3/2026/1022/c309813-20511489.html"
-    publisher: "People's Daily"
-    date: 2026-10-22
-  - title: "Eletrificados leves ultrapassam a marca de 1 milhão de unidades vendidas no Brasil"
-    url: "https://abve.org.br/eletrificados-leves-ultrapassam-a-marca-de-1-milhao-de-unidades-vendidas-no-brasil/"
-    publisher: "ABVE"
-    date: 2026-10-08
+  - title: >-
+      Economic Watch: Chinese automakers shift gears in Brazil with local
+      production push
+    url: 'https://english.news.cn/20261023/1bab49e2f85d4dc0985b113e83cf8f14/c.html'
+    publisher: Xinhua
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Carros chineses dominam o mercado brasileiro de elétricos enquanto a
+      produção local avança
+    url: 'https://portuguese.people.com.cn/n3/2026/1022/c309813-20511489.html'
+    publisher: People's Daily
+    date: 2026-10-22T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Eletrificados leves ultrapassam a marca de 1 milhão de unidades vendidas
+      no Brasil
+    url: >-
+      https://abve.org.br/eletrificados-leves-ultrapassam-a-marca-de-1-milhao-de-unidades-vendidas-no-brasil/
+    publisher: ABVE
+    date: 2026-10-08T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 China exported 337,104 new-energy vehicles to Brazil in the first eight months of 2026, up 159.4 percent from a year earlier, and Brazil was the largest destination for those exports, [Xinhua](https://english.news.cn/20261023/1bab49e2f85d4dc0985b113e83cf8f14/c.html) reported on 23 October 2026, citing data from the China Passenger Car Association. Cui Dongshu, the association's secretary-general, told Xinhua that a growing local manufacturing presence is expected to reshape Chinese automakers' export strategies in Brazil. The same dispatch says battery-electric registrations in Brazil rose 172.3 percent from a year earlier to 22,246 in September, according to the Brazilian Electric Vehicle Association.
 
 That September battery-electric count is the association's own figure. [ABVE](https://abve.org.br/eletrificados-leves-ultrapassam-a-marca-de-1-milhao-de-unidades-vendidas-no-brasil/), the Brazilian Electric Vehicle Association, on a page dated 8 October 2026, says battery-electric vehicles had 22,246 registrations in September, 41.9 percent of the electrified light vehicles it counts. That was down 18.1 percent from August's 27,166, and up 172.3 percent from 8,169 in September 2025. ABVE says electrified light vehicles, which in its definition are battery-electric, plug-in hybrid, and conventional hybrid models with electric drive, totaled 53,126 in September. That was down 7.4 percent from August's record 57,386, and up 148.9 percent from 21,342 a year earlier. Their share of light vehicles was 19.8 percent, against 21.8 percent in August and 9.2 percent in September 2025. ABVE attributes the total light-vehicle market, 268,721 in September, to Fenabrave. Plug-in vehicles, battery-electric and plug-in hybrid together, were 42,448, up 159.4 percent from 16,363 in September 2025. That 159.4 percent is a September registration comparison. The 159.4 percent in Xinhua's export sentence is an eight-month trade comparison. They are the same rate on different series.

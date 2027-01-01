@@ -1,44 +1,65 @@
 ---
-title: Congress is reportedly days from a deal to ban Chinese cars, with a carve-out for Mercedes
+title: >-
+  Congress is reportedly days from a deal to ban Chinese cars, with a carve-out
+  for Mercedes
 date: '2026-11-20T14:15:00.000Z'
 updatedAt: '2026-11-20T14:15:00.000Z'
 category: Policy
-summary: US lawmakers are close to a deal on legislation that would ban Chinese cars, shutting out brands such as BYD and Geely, Bloomberg reports. Negotiators are adjusting the bill so Mercedes-Benz, nearly 20% owned by Chinese investors, is not caught.
-description: US lawmakers are close to a deal on legislation that would ban Chinese cars, shutting out brands such as BYD and Geely, Bloomberg reports. Negotiators are adjusting the bill so Mercedes-Benz, nearly 20% owned by Chinese investors, is not caught.
+summary: >-
+  US lawmakers are close to a deal on legislation that would ban Chinese cars,
+  shutting out brands such as BYD and Geely, Bloomberg reports. Negotiators are
+  adjusting the bill so Mercedes-Benz, nearly 20% owned by Chinese investors, is
+  not caught.
+description: >-
+  US lawmakers are close to a deal on legislation that would ban Chinese cars,
+  shutting out brands such as BYD and Geely, Bloomberg reports. Negotiators are
+  adjusting the bill so Mercedes-Benz, nearly 20% owned by Chinese investors, is
+  not caught.
 tags:
-- china
-- policy
-- byd
-- geely
-- mercedes-benz
+  - china
+  - policy
+  - byd
+  - geely
+  - mercedes-benz
 author: EV News Desk
 hero:
   src: us-lawmakers-near-deal-ban-chinese-cars-byd-geely-mercedes-exemption-hero
-  alt: Empty hearing room dais with microphones and nameplate stands, no people, logos or readable text
+  alt: >-
+    Empty hearing room dais with microphones and nameplate stands, no people,
+    logos or readable text
   width: 1280
   height: 720
 images:
-- src: us-lawmakers-near-deal-ban-chinese-cars-byd-geely-mercedes-exemption-1
-  alt: 'Close crop: Empty hearing room dais with microphones and nameplate stands, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: us-lawmakers-near-deal-ban-chinese-cars-byd-geely-mercedes-exemption-2
-  alt: 'Wider view: Empty hearing room dais with microphones and nameplate stands, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: us-lawmakers-near-deal-ban-chinese-cars-byd-geely-mercedes-exemption-1
+    alt: >-
+      Close crop: Empty hearing room dais with microphones and nameplate stands,
+      no people, logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: us-lawmakers-near-deal-ban-chinese-cars-byd-geely-mercedes-exemption-2
+    alt: >-
+      Wider view: Empty hearing room dais with microphones and nameplate stands,
+      no people, logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Sawyer Merritt on X: U.S. lawmakers are closing in on a deal to ban Chinese cars from the US'
-  url: https://x.com/SawyerMerritt/status/2123567146382835896
-  publisher: Sawyer Merritt on X
-  date: '2026-11-20'
-- title: US lawmakers near deal to ban Chinese cars, spare Mercedes (Bloomberg)
-  url: https://www.businesstimes.com.sg/international/us-lawmakers-near-deal-ban-chinese-cars-spare-mercedes
-  publisher: The Business Times
-  date: '2026-11-20'
+  - title: >-
+      Sawyer Merritt on X: U.S. lawmakers are closing in on a deal to ban
+      Chinese cars from the US
+    url: 'https://x.com/SawyerMerritt/status/2123567146382835896'
+    publisher: Sawyer Merritt on X
+    date: '2026-11-20'
+    kind: secondary
+  - title: 'US lawmakers near deal to ban Chinese cars, spare Mercedes (Bloomberg)'
+    url: >-
+      https://www.businesstimes.com.sg/international/us-lawmakers-near-deal-ban-chinese-cars-spare-mercedes
+    publisher: The Business Times
+    date: '2026-11-20'
+    kind: secondary
+verification: reported
 ---
-
 A formal US ban on Chinese cars may be weeks from becoming law. "U.S. lawmakers in Washington are closing in on a deal to ban Chinese cars from the US," Sawyer Merritt [posted on X](https://x.com/SawyerMerritt/status/2123567146382835896) on Thursday evening, citing Bloomberg. "This would prevent automakers such as BYD and Geely from entering this market."
 
 ## What is being negotiated

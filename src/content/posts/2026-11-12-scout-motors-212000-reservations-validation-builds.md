@@ -1,15 +1,23 @@
 ---
-title: Scout Motors reports about 212,000 reservations as its South Carolina plant starts validation builds
+title: >-
+  Scout Motors reports about 212,000 reservations as its South Carolina plant
+  starts validation builds
 date: '2026-11-12T13:10:00.000Z'
 updatedAt: '2026-11-12T13:10:00.000Z'
 category: Industry/Business
-summary: Scout chief executive Scott Keogh told CNBC the brand has about 212,000 reservations, mostly for extended-range models, as its Blythewood factory begins building validation vehicles.
-description: Scout chief executive Scott Keogh told CNBC the brand has about 212,000 reservations, mostly for extended-range models, as its Blythewood factory begins building validation vehicles.
+summary: >-
+  Scout chief executive Scott Keogh told CNBC the brand has about 212,000
+  reservations, mostly for extended-range models, as its Blythewood factory
+  begins building validation vehicles.
+description: >-
+  Scout chief executive Scott Keogh told CNBC the brand has about 212,000
+  reservations, mostly for extended-range models, as its Blythewood factory
+  begins building validation vehicles.
 tags:
-- scout-motors
-- volkswagen
-- erev
-- manufacturing
+  - scout-motors
+  - volkswagen
+  - erev
+  - manufacturing
 author: EV News Desk
 hero:
   src: scout-motors-212000-reservations-validation-builds-hero
@@ -17,27 +25,34 @@ hero:
   width: 1280
   height: 720
 images:
-- src: scout-motors-212000-reservations-validation-builds-1
-  alt: 'Close crop: Robotic arms welding electric car bodies on an assembly line'
-  after: 2
-  width: 1280
-  height: 720
-- src: scout-motors-212000-reservations-validation-builds-2
-  alt: 'Wider view: Robotic arms welding electric car bodies on an assembly line'
-  after: 4
-  width: 1280
-  height: 720
+  - src: scout-motors-212000-reservations-validation-builds-1
+    alt: 'Close crop: Robotic arms welding electric car bodies on an assembly line'
+    after: 2
+    width: 1280
+    height: 720
+  - src: scout-motors-212000-reservations-validation-builds-2
+    alt: 'Wider view: Robotic arms welding electric car bodies on an assembly line'
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Scout Motors has 212,000 vehicle reservations as $2 billion South Carolina plant nears completion
-  url: https://www.cnbc.com/2026/11/12/scout-motors-reservations-south-carolina-plant.html
-  publisher: CNBC
-  date: '2026-11-12'
-- title: Scout Is Finally Building Real Vehicles At Its $2-Billion Factory
-  url: https://www.motor1.com/news/815073/scout-builds-terra-traveler-prototypes-factory/
-  publisher: Motor1
-  date: '2026-11-12'
+  - title: >-
+      Scout Motors has 212,000 vehicle reservations as $2 billion South Carolina
+      plant nears completion
+    url: >-
+      https://www.cnbc.com/2026/11/12/scout-motors-reservations-south-carolina-plant.html
+    publisher: CNBC
+    date: '2026-11-12'
+    kind: secondary
+  - title: Scout Is Finally Building Real Vehicles At Its $2-Billion Factory
+    url: >-
+      https://www.motor1.com/news/815073/scout-builds-terra-traveler-prototypes-factory/
+    publisher: Motor1
+    date: '2026-11-12'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Volkswagen-backed Scout Motors has about 212,000 reservations for its Terra pickup and Traveler SUV, chief executive Scott Keogh [told CNBC](https://www.cnbc.com/2026/11/12/scout-motors-reservations-south-carolina-plant.html) in an interview published on 12 November. The figure came as Scout said construction of its South Carolina production center has entered its final phase and the first validation vehicles are being built there, [Motor1 reported](https://www.motor1.com/news/815073/scout-builds-terra-traveler-prototypes-factory/).
 
 ## What buyers are reserving

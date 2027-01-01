@@ -1,11 +1,17 @@
 ---
-title: "Leapmotor launches the B03X small electric SUV in Thailand from 499,000 baht"
-seoTitle: "Leapmotor B03X Thailand price, range and specs"
-date: 2026-10-31
-updatedAt: 2026-10-31
+title: 'Leapmotor launches the B03X small electric SUV in Thailand from 499,000 baht'
+seoTitle: 'Leapmotor B03X Thailand price, range and specs'
+date: 2026-10-31T00:00:00.000Z
+updatedAt: 2026-10-31T00:00:00.000Z
 category: Cars
-summary: "Leapmotor has launched the B03X small electric SUV in Thailand in two trims. Bangkok Motorhaus reports regular prices of 549,000 and 609,000 baht, with early-bird prices of 499,000 and 569,000 baht for the first 3,000 reservations. Both use LFP batteries, with NEDC ranges of 340 km and 450 km."
-description: "Leapmotor's B03X arrives in Thailand from 499,000 baht early-bird, with 340–450 km NEDC range and 30–80% DC charging in about 16 minutes."
+summary: >-
+  Leapmotor has launched the B03X small electric SUV in Thailand in two trims.
+  Bangkok Motorhaus reports regular prices of 549,000 and 609,000 baht, with
+  early-bird prices of 499,000 and 569,000 baht for the first 3,000
+  reservations. Both use LFP batteries, with NEDC ranges of 340 km and 450 km.
+description: >-
+  Leapmotor's B03X arrives in Thailand from 499,000 baht early-bird, with
+  340–450 km NEDC range and 30–80% DC charging in about 16 minutes.
 tags:
   - leapmotor
   - b03x
@@ -13,35 +19,47 @@ tags:
   - electric-suv
 hero:
   src: small-electric-suv-bangkok-street
-  alt: "A small light-coloured electric SUV with no badges driving along a busy Bangkok street in daylight, with a blurred tuk-tuk behind"
+  alt: >-
+    A small light-coloured electric SUV with no badges driving along a busy
+    Bangkok street in daylight, with a blurred tuk-tuk behind
   width: 1200
   height: 675
 images:
   - src: charging-connector-car-port-closeup
-    alt: "Close-up of a charging connector plugged into the charging port of a silver car"
+    alt: >-
+      Close-up of a charging connector plugged into the charging port of a
+      silver car
     after: 2
     width: 1200
     height: 675
   - src: grey-compact-electric-suv-showroom
-    alt: "A grey compact electric sport-utility vehicle with a slim light-bar headlamp on display in a bright, empty showroom"
+    alt: >-
+      A grey compact electric sport-utility vehicle with a slim light-bar
+      headlamp on display in a bright, empty showroom
     after: 5
     width: 1200
     height: 675
 sources:
-  - title: "Leapmotor B03X ราคา 499,000 บาท EV SUV ไม่ถึง 5 แสน สเปก 2 รุ่น"
-    url: "https://bangkokmotorhaus.com/news/leapmotor-b03x-thailand-launch-price/"
-    publisher: "Bangkok Motorhaus"
-    date: 2026-10-30
-  - title: "ราคาอย่างเป็นทางการ LEAPMOTOR B03X รถไฟฟ้า 100% เริ่ม 499,000 บาท"
-    url: "https://mgronline.com/motoring/detail/9690000104425"
-    publisher: "MGR Online"
-    date: 2026-10-30
-  - title: "Leapmotor เปิดตัว B03X รถ SUV ไฟฟ้า วิ่งไกล 450 กม. ชาร์จไว 16 นาที ราคาเริ่ม 4.99 แสนบาท"
-    url: "https://ev.iphonemod.net/leapmotor-b03x-thailand-launch/"
-    publisher: "iPhoneMod EV"
-    date: 2026-10-30
+  - title: 'Leapmotor B03X ราคา 499,000 บาท EV SUV ไม่ถึง 5 แสน สเปก 2 รุ่น'
+    url: 'https://bangkokmotorhaus.com/news/leapmotor-b03x-thailand-launch-price/'
+    publisher: Bangkok Motorhaus
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: 'ราคาอย่างเป็นทางการ LEAPMOTOR B03X รถไฟฟ้า 100% เริ่ม 499,000 บาท'
+    url: 'https://mgronline.com/motoring/detail/9690000104425'
+    publisher: MGR Online
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Leapmotor เปิดตัว B03X รถ SUV ไฟฟ้า วิ่งไกล 450 กม. ชาร์จไว 16 นาที
+      ราคาเริ่ม 4.99 แสนบาท
+    url: 'https://ev.iphonemod.net/leapmotor-b03x-thailand-launch/'
+    publisher: iPhoneMod EV
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Leapmotor's B03X small electric SUV is now on sale in Thailand, with a headline price of 499,000 baht. That figure needs one caveat. [Bangkok Motorhaus](https://bangkokmotorhaus.com/news/leapmotor-b03x-thailand-launch-price/) reports that the regular prices are 549,000 baht for the Style trim and 609,000 baht for the Design trim, and that the first 3,000 customers who reserve get early-bird prices of 499,000 and 569,000 baht. [MGR Online](https://mgronline.com/motoring/detail/9690000104425) lists 499,000 and 569,000 baht as the official prices without that condition, so buyers should check which price applies when they order.
 
 Bangkok Motorhaus describes the B03X as the first electric SUV that Leapmotor Thailand is selling under its own operation. MGR Online reports that the car is fully imported from China, and that Leapmotor sells abroad through Leapmotor International, in which Stellantis holds 51%.

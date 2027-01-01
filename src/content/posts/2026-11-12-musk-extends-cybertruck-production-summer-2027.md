@@ -3,44 +3,65 @@ title: Musk says Tesla will build the Cybertruck through the end of summer 2027
 date: '2026-11-12T13:25:00.000Z'
 updatedAt: '2026-11-12T13:25:00.000Z'
 category: Cars
-summary: Elon Musk pushed the Cybertruck's end date back again on 11 November, saying production will run through the end of summer 2027 to work through more of the order backlog.
-description: Elon Musk pushed the Cybertruck's end date back again on 11 November, saying production will run through the end of summer 2027 to work through more of the order backlog.
+summary: >-
+  Elon Musk pushed the Cybertruck's end date back again on 11 November, saying
+  production will run through the end of summer 2027 to work through more of the
+  order backlog.
+description: >-
+  Elon Musk pushed the Cybertruck's end date back again on 11 November, saying
+  production will run through the end of summer 2027 to work through more of the
+  order backlog.
 tags:
-- tesla
-- cybertruck
-- production
+  - tesla
+  - cybertruck
+  - production
 author: EV News Desk
 hero:
   src: musk-extends-cybertruck-production-summer-2027-hero
-  alt: Unbadged electric pickup towing an enclosed trailer on a rural road at golden hour
+  alt: >-
+    Unbadged electric pickup towing an enclosed trailer on a rural road at
+    golden hour
   width: 1280
   height: 720
 images:
-- src: musk-extends-cybertruck-production-summer-2027-1
-  alt: 'Close crop: Unbadged electric pickup towing an enclosed trailer on a rural road at golden hour'
-  after: 2
-  width: 1280
-  height: 720
-- src: musk-extends-cybertruck-production-summer-2027-2
-  alt: 'Wider view: Unbadged electric pickup towing an enclosed trailer on a rural road at golden hour'
-  after: 4
-  width: 1280
-  height: 720
+  - src: musk-extends-cybertruck-production-summer-2027-1
+    alt: >-
+      Close crop: Unbadged electric pickup towing an enclosed trailer on a rural
+      road at golden hour
+    after: 2
+    width: 1280
+    height: 720
+  - src: musk-extends-cybertruck-production-summer-2027-2
+    alt: >-
+      Wider view: Unbadged electric pickup towing an enclosed trailer on a rural
+      road at golden hour
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Elon Musk on X: Cybertruck production extended through the end of summer 2027'
-  url: https://x.com/elonmusk/status/2120565056429814073
-  publisher: X (Elon Musk)
-  date: '2026-11-11'
-- title: Tesla extends Cybertruck production to late summer 2027 amid fan backlash
-  url: https://electrek.co/2026/11/11/tesla-extends-cybertruck-production-summer-2027-fan-backlash/
-  publisher: Electrek
-  date: '2026-11-11'
-- title: Tesla extending Cybertruck production through summer 2027 to clear backlog, Elon Musk says
-  url: https://www.cbsnews.com/news/tesla-extend-cybertruck-production-backlog/
-  publisher: CBS News
-  date: '2026-11-11'
+  - title: >-
+      Elon Musk on X: Cybertruck production extended through the end of summer
+      2027
+    url: 'https://x.com/elonmusk/status/2120565056429814073'
+    publisher: X (Elon Musk)
+    date: '2026-11-11'
+    kind: secondary
+  - title: Tesla extends Cybertruck production to late summer 2027 amid fan backlash
+    url: >-
+      https://electrek.co/2026/11/11/tesla-extends-cybertruck-production-summer-2027-fan-backlash/
+    publisher: Electrek
+    date: '2026-11-11'
+    kind: secondary
+  - title: >-
+      Tesla extending Cybertruck production through summer 2027 to clear
+      backlog, Elon Musk says
+    url: 'https://www.cbsnews.com/news/tesla-extend-cybertruck-production-backlog/'
+    publisher: CBS News
+    date: '2026-11-11'
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Tesla will keep the Cybertruck line running longer than planned. Chief executive Elon Musk [wrote on X](https://x.com/elonmusk/status/2120565056429814073) on 11 November that production will be extended "through the end of summer 2027" so the company can work through more of its Cybertruck order backlog. [CBS News](https://www.cbsnews.com/news/tesla-extend-cybertruck-production-backlog/) and [Electrek](https://electrek.co/2026/11/11/tesla-extends-cybertruck-production-summer-2027-fan-backlash/) both reported the new date.
 
 ## The third end date in a week

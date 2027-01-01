@@ -1,11 +1,19 @@
 ---
-title: "September's electric-car shares in France and Germany, and the 2035 proposal beside them"
-seoTitle: "France and Germany EV shares in September 2026"
-date: 2026-10-23
-updatedAt: 2026-10-27
+title: >-
+  September's electric-car shares in France and Germany, and the 2035 proposal
+  beside them
+seoTitle: France and Germany EV shares in September 2026
+date: 2026-10-23T00:00:00.000Z
+updatedAt: 2026-10-27T00:00:00.000Z
 category: Policy
-summary: "France's September electric-car share was 41.7 percent in the AAA Data table, and Germany's was 34.5 percent at the KBA. A 34.6 percent German figure is a separate compilation. The 90 percent CO2 idea is a reported negotiating position, not the short joint statement's text, and it is not law."
-description: "France's September electric-car share was 41.7 percent and Germany's was 34.5 percent at the KBA. A reported 90 percent CO2 idea is not law."
+summary: >-
+  France's September electric-car share was 41.7 percent in the AAA Data table,
+  and Germany's was 34.5 percent at the KBA. A 34.6 percent German figure is a
+  separate compilation. The 90 percent CO2 idea is a reported negotiating
+  position, not the short joint statement's text, and it is not law.
+description: >-
+  France's September electric-car share was 41.7 percent and Germany's was 34.5
+  percent at the KBA. A reported 90 percent CO2 idea is not law.
 tags:
   - europe
   - policy
@@ -13,56 +21,87 @@ tags:
 label: analysis
 hero:
   src: europe-ev-hero
-  alt: "An electric crossover on a European city street in daylight, with people on the sidewalk in the distance"
-  caption: "AI-generated image"
+  alt: >-
+    An electric crossover on a European city street in daylight, with people on
+    the sidewalk in the distance
+  caption: AI-generated image
   width: 1280
   height: 720
 images:
   - src: europe-ev-hub
-    alt: "Several electric cars parked in a row at an outdoor charging hub, with no people in the frame"
-    caption: "AI-generated image"
+    alt: >-
+      Several electric cars parked in a row at an outdoor charging hub, with no
+      people in the frame
+    caption: AI-generated image
     width: 1280
     height: 720
   - src: europe-ev-curb
-    alt: "A silver electric crossover and a curbside charger on a city street, with no people in the frame"
-    caption: "AI-generated image"
+    alt: >-
+      A silver electric crossover and a curbside charger on a city street, with
+      no people in the frame
+    caption: AI-generated image
     width: 1280
     height: 720
 sources:
-  - title: "Fahrzeugzulassungen im September 2026"
-    url: "https://www.kba.de/DE/Presse/Pressemitteilungen/Fahrzeugzulassungen/2026/pm41_2026_n_09_26_pm_komplett.html"
-    publisher: "Kraftfahrt-Bundesamt"
-    date: 2026-10-05
-  - title: "Immatriculations mensuelles par énergie — Septembre 2026"
-    url: "https://ccfa.fr/wp-content/uploads/2026/10/Immatriculations-mensuelles-par-energie-Septembre-2026.pdf"
-    publisher: "AAA DATA, via the Comité des Constructeurs Français d'Automobiles"
-    date: 2026-10-01
-  - title: "Les voitures neuves hybrides (43 %) conservent une part de marché supérieure à celle des électriques (42 %), dans un contexte de prix des carburants à des niveaux records"
-    url: "https://www.aaa-data.fr/actualites/immatriculations-marche-automobile-france-octobre-2026/"
-    publisher: "AAA DATA"
-    date: 2026-10-01
-  - title: "Déclaration de presse conjointe franco-allemande sur l'avenir de l'industrie automobile européenne"
-    url: "https://jp.diplomatie.gouv.fr/fr/declaration-de-presse-conjointe-franco-allemande-sur-lavenir-de-lindustrie-automobile-europeenne"
-    publisher: "French Ministry for Europe and Foreign Affairs"
-    date: 2026-10-19
-  - title: "France, Germany strike deal on car emissions and UK special status"
-    url: "https://live.euronext.com/en/financial-news/france-germany-strike-deal-car-emissions-and-uk-special-status"
-    publisher: "Reuters"
-    date: 2026-10-16
-  - title: "France and Germany strike car-industry deal linking 2035 engine rules to 'Made in Europe' push"
-    url: "https://www.euronews.com/2026/10/16/france-and-germany-strike-car-industry-deal-linking-2035-engine-rules-to-made-in-europe-pu"
-    publisher: "Euronews"
-    date: 2026-10-16
-  - title: "Europe's EV surge accelerates as Paris and Berlin move to weaken 2035 target"
-    url: "https://www.emobilityeurope.org/wp-content/uploads/2026/10/EV-Bulletin-September-2026.pdf"
-    publisher: "E-Mobility Europe and New AutoMotive"
-    date: 2026-10-23
-  - title: "E-Mobility Intelligence Brief – October 22, 2026"
-    url: "https://www.automotiveworld.com/intelligence-briefs/e-mobility-intelligence-brief-october-22-2026/"
-    publisher: "Automotive World"
-    date: 2026-10-22
+  - title: Fahrzeugzulassungen im September 2026
+    url: >-
+      https://www.kba.de/DE/Presse/Pressemitteilungen/Fahrzeugzulassungen/2026/pm41_2026_n_09_26_pm_komplett.html
+    publisher: Kraftfahrt-Bundesamt
+    date: 2026-10-05T00:00:00.000Z
+    kind: secondary
+  - title: Immatriculations mensuelles par énergie — Septembre 2026
+    url: >-
+      https://ccfa.fr/wp-content/uploads/2026/10/Immatriculations-mensuelles-par-energie-Septembre-2026.pdf
+    publisher: 'AAA DATA, via the Comité des Constructeurs Français d''Automobiles'
+    date: 2026-10-01T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Les voitures neuves hybrides (43 %) conservent une part de marché
+      supérieure à celle des électriques (42 %), dans un contexte de prix des
+      carburants à des niveaux records
+    url: >-
+      https://www.aaa-data.fr/actualites/immatriculations-marche-automobile-france-octobre-2026/
+    publisher: AAA DATA
+    date: 2026-10-01T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Déclaration de presse conjointe franco-allemande sur l'avenir de
+      l'industrie automobile européenne
+    url: >-
+      https://jp.diplomatie.gouv.fr/fr/declaration-de-presse-conjointe-franco-allemande-sur-lavenir-de-lindustrie-automobile-europeenne
+    publisher: French Ministry for Europe and Foreign Affairs
+    date: 2026-10-19T00:00:00.000Z
+    kind: secondary
+  - title: 'France, Germany strike deal on car emissions and UK special status'
+    url: >-
+      https://live.euronext.com/en/financial-news/france-germany-strike-deal-car-emissions-and-uk-special-status
+    publisher: Reuters
+    date: 2026-10-16T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      France and Germany strike car-industry deal linking 2035 engine rules to
+      'Made in Europe' push
+    url: >-
+      https://www.euronews.com/2026/10/16/france-and-germany-strike-car-industry-deal-linking-2035-engine-rules-to-made-in-europe-pu
+    publisher: Euronews
+    date: 2026-10-16T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Europe's EV surge accelerates as Paris and Berlin move to weaken 2035
+      target
+    url: >-
+      https://www.emobilityeurope.org/wp-content/uploads/2026/10/EV-Bulletin-September-2026.pdf
+    publisher: E-Mobility Europe and New AutoMotive
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+  - title: 'E-Mobility Intelligence Brief – October 22, 2026'
+    url: >-
+      https://www.automotiveworld.com/intelligence-briefs/e-mobility-intelligence-brief-october-22-2026/
+    publisher: Automotive World
+    date: 2026-10-22T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 France's September battery-electric share was 41.7 percent of new passenger cars, and Germany's federal motor authority put the German share at 34.5 percent. A 34.6 percent German figure appears in a separate European compilation, and in an Automotive World brief that cites it. Reuters and Euronews report that France and Germany want the EU's 2035 car target reset to a 90 percent CO2 cut without offsets. The short joint statement does not print that percentage. None of these pages is a new EU law.
 
 ## France and Germany, from the national releases

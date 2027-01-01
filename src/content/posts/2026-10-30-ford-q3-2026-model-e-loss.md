@@ -1,11 +1,20 @@
 ---
-title: "Ford's EV unit loses $1.1 billion in the third quarter as it readies the Fathom"
-seoTitle: "Ford's Model e EV unit loses $1.1 billion in Q3 2026"
-date: 2026-10-30
-updatedAt: 2026-10-30
+title: >-
+  Ford's EV unit loses $1.1 billion in the third quarter as it readies the
+  Fathom
+seoTitle: Ford's Model e EV unit loses $1.1 billion in Q3 2026
+date: 2026-10-30T00:00:00.000Z
+updatedAt: 2026-10-30T00:00:00.000Z
 category: Industry/Business
-summary: "Ford says its Model e electric-vehicle segment lost $1.058 billion before interest and taxes in the third quarter of 2026, a 25 percent improvement on a year earlier, on 34,000 wholesales. The company still expects a Model e loss of about $4 billion for the year, and says the Fathom pickup launches in the fourth quarter of 2027."
-description: "Ford Q3 2026: Model e EBIT loss $1.06B on 34,000 wholesales; full-year EV loss about $4B."
+summary: >-
+  Ford says its Model e electric-vehicle segment lost $1.058 billion before
+  interest and taxes in the third quarter of 2026, a 25 percent improvement on a
+  year earlier, on 34,000 wholesales. The company still expects a Model e loss
+  of about $4 billion for the year, and says the Fathom pickup launches in the
+  fourth quarter of 2027.
+description: >-
+  Ford Q3 2026: Model e EBIT loss $1.06B on 34,000 wholesales; full-year EV loss
+  about $4B.
 disclaimer: financial
 tags:
   - ford
@@ -14,31 +23,41 @@ tags:
   - fathom
 hero:
   src: dark-electric-pickup-home-garage-charging
-  alt: "A dark electric pickup truck plugged into a wall-mounted charger in a home garage at dusk, with the door open to a lit house across the street"
+  alt: >-
+    A dark electric pickup truck plugged into a wall-mounted charger in a home
+    garage at dusk, with the door open to a lit house across the street
   width: 1200
   height: 675
 images:
   - src: ev-battery-pack-workshop-stand
-    alt: "A large electric-vehicle battery pack resting on a steel stand in a clean workshop, with tool cabinets and test benches behind"
+    alt: >-
+      A large electric-vehicle battery pack resting on a steel stand in a clean
+      workshop, with tool cabinets and test benches behind
     after: 3
     width: 1200
     height: 675
   - src: electric-pickups-suvs-dealer-lot-grey-sky
-    alt: "Electric pickup trucks and sport-utility vehicles parked in a row on a wet dealer lot under a heavy grey sky, with no badges and no people"
+    alt: >-
+      Electric pickup trucks and sport-utility vehicles parked in a row on a wet
+      dealer lot under a heavy grey sky, with no badges and no people
     after: 7
     width: 1200
     height: 675
 sources:
-  - title: "Ford third-quarter 2026 earnings release (Exhibit 99)"
-    url: "https://www.sec.gov/Archives/edgar/data/37996/000003799626000190/exhibit99tooctober282026.htm"
-    publisher: "U.S. Securities and Exchange Commission"
-    date: 2026-10-28
-  - title: "Ford (F) Q3 2026 earnings call transcript"
-    url: "https://www.fool.com/earnings/call-transcripts/2026/10/29/ford-f-q3-2026-earnings-call-transcript/"
-    publisher: "The Motley Fool"
-    date: 2026-10-29
+  - title: Ford third-quarter 2026 earnings release (Exhibit 99)
+    url: >-
+      https://www.sec.gov/Archives/edgar/data/37996/000003799626000190/exhibit99tooctober282026.htm
+    publisher: U.S. Securities and Exchange Commission
+    date: 2026-10-28T00:00:00.000Z
+    kind: primary
+  - title: Ford (F) Q3 2026 earnings call transcript
+    url: >-
+      https://www.fool.com/earnings/call-transcripts/2026/10/29/ford-f-q3-2026-earnings-call-transcript/
+    publisher: The Motley Fool
+    date: 2026-10-29T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 Ford's electric-vehicle business, Model e, lost $1.058 billion before interest and taxes in the third quarter of 2026, according to the company's [earnings release](https://www.sec.gov/Archives/edgar/data/37996/000003799626000190/exhibit99tooctober282026.htm) filed with the U.S. Securities and Exchange Commission on 28 October. That is a 25 percent smaller loss than the $1.410 billion a year earlier, but it came on far fewer vehicles: Model e wholesales fell 31 percent, from 50,000 to 34,000, and segment revenue fell from $1.8 billion to $1.2 billion. Ford still expects Model e to lose about $4 billion in 2026.
 
 Across the company, Ford reports third-quarter revenue of $49.5 billion, down 2 percent, net income of $2 billion, and adjusted earnings before interest and taxes of $2.7 billion. Adjusted earnings per share were 49 cents. Adjusted measures are Ford's own definitions.

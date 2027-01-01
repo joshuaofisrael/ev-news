@@ -1,9 +1,15 @@
 ---
-title: "Germany's Battery-Electric Share Hits Record 37% in October, KBA Data Show"
-description: "German BEV registrations reached 94,086 in October 2026 — 37% of all new cars — overtaking petrol and diesel combined for a second month, Electrek reported from KBA figures."
-summary: "German BEV registrations reached 94,086 in October 2026 — 37% of all new cars — overtaking petrol and diesel combined for a second month, Electrek reported from KBA figures."
-date: 2026-11-04
-updatedAt: 2026-11-05
+title: 'Germany''s Battery-Electric Share Hits Record 37% in October, KBA Data Show'
+description: >-
+  German BEV registrations reached 94,086 in October 2026 — 37% of all new cars
+  — overtaking petrol and diesel combined for a second month, Electrek reported
+  from KBA figures.
+summary: >-
+  German BEV registrations reached 94,086 in October 2026 — 37% of all new cars
+  — overtaking petrol and diesel combined for a second month, Electrek reported
+  from KBA figures.
+date: 2026-11-04T00:00:00.000Z
+updatedAt: 2026-11-05T00:00:00.000Z
 category: Cars
 tags:
   - germany
@@ -12,35 +18,47 @@ tags:
   - kba
 hero:
   src: germany-bev-share-record-37-percent-october-2026-hero
-  alt: "Rows of unbadged electric sedans in a wet night dealership lot under tall lights"
+  alt: >-
+    Rows of unbadged electric sedans in a wet night dealership lot under tall
+    lights
   width: 1280
   height: 720
 images:
   - src: germany-bev-share-record-37-percent-october-2026-1
-    alt: "Close crop: rows of unbadged electric sedans in a wet night dealership lot under tall lights"
+    alt: >-
+      Close crop: rows of unbadged electric sedans in a wet night dealership lot
+      under tall lights
     after: 2
     width: 1280
     height: 720
   - src: germany-bev-share-record-37-percent-october-2026-2
-    alt: "Close crop: rows of unbadged electric sedans in a wet night dealership lot under tall lights"
+    alt: >-
+      Close crop: rows of unbadged electric sedans in a wet night dealership lot
+      under tall lights
     after: 5
     width: 1280
     height: 720
 sources:
-  - title: "Germany electric car sales hit a record 37% market share"
-    url: "https://electrek.co/2026/11/04/germany-electric-car-sales-record-37-percent-share/"
-    publisher: "Electrek (Fred Lambert) citing KBA"
-    date: 2026-11-04
-  - title: "X post on Germany October BEV share and Tesla segment"
-    url: "https://x.com/piloly/status/2117961628469563415"
-    publisher: "piloly on X"
-    date: 2026-11-04
-  - title: "Tesla's German Registrations Nearly Quadruple in October, KBA Data Show"
-    url: "https://evnewsdesk.com/articles/2026-11-04-tesla-germany-registrations-nearly-quadruple-october-2026/"
-    publisher: "EV News Desk"
-    date: 2026-11-04
+  - title: Germany electric car sales hit a record 37% market share
+    url: >-
+      https://electrek.co/2026/11/04/germany-electric-car-sales-record-37-percent-share/
+    publisher: Electrek (Fred Lambert) citing KBA
+    date: 2026-11-04T00:00:00.000Z
+    kind: secondary
+  - title: X post on Germany October BEV share and Tesla segment
+    url: 'https://x.com/piloly/status/2117961628469563415'
+    publisher: piloly on X
+    date: 2026-11-04T00:00:00.000Z
+    kind: secondary
+  - title: 'Tesla''s German Registrations Nearly Quadruple in October, KBA Data Show'
+    url: >-
+      https://evnewsdesk.com/articles/2026-11-04-tesla-germany-registrations-nearly-quadruple-october-2026/
+    publisher: EV News Desk
+    date: 2026-11-04T00:00:00.000Z
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Germany's battery-electric vehicles took a record 37% share of new car registrations in October 2026, according to Federal Motor Transport Authority (KBA) figures [reported by Electrek](https://electrek.co/2026/11/04/germany-electric-car-sales-record-37-percent-share/). BEVs logged 94,086 registrations, up 79.5% year on year, out of 254,492 total new cars (+1.7%). Electrek said it was the second month in a row that BEVs outsold petrol and diesel combined.
 
 This piece is about the overall market mix — not Tesla's unit count. For Tesla's nearly quadrupled German registrations in the same month, see [our earlier KBA roundup](https://evnewsdesk.com/articles/2026-11-04-tesla-germany-registrations-nearly-quadruple-october-2026/).

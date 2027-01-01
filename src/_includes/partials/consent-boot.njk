@@ -5,6 +5,7 @@
 
     var KEY = "mtm-analytics-consent";
     var ID = "{{ site.gaMeasurementId }}";
+    var CF_TOKEN = "{{ site.cloudflareAnalyticsToken }}";
     window.dataLayer = window.dataLayer || [];
     function gtag() { window.dataLayer.push(arguments); }
     window.gtag = window.gtag || gtag;
@@ -14,6 +15,12 @@
     }
     function write(value) {
       try { localStorage.setItem(KEY, value); } catch (err) {}
+    }
+    function gpcEnabled() {
+      try {
+        if (navigator.globalPrivacyControl === true) return true;
+      } catch (err) {}
+      return false;
     }
     function isGaName(name) {
       return name === "_ga" || name.indexOf("_ga_") === 0 || name === "_gid" || name === "_gat" || name.indexOf("_gat_") === 0;
@@ -56,17 +63,34 @@
         }
       }
     }
+    function cleanPageLocation() {
+      try {
+        return location.origin + location.pathname;
+      } catch (err) {
+        return undefined;
+      }
+    }
     function grantSignals() {
       window["ga-disable-" + ID] = false;
       gtag("consent", "update", {
         "analytics_storage": "granted",
-        "ad_storage": "granted",
-        "ad_user_data": "granted",
-        "ad_personalization": "granted"
+        "ad_storage": "denied",
+        "ad_user_data": "denied",
+        "ad_personalization": "denied"
       });
+    }
+    function loadCloudflareBeacon() {
+      if (!CF_TOKEN || window.__mtmCfLoaded) return;
+      window.__mtmCfLoaded = true;
+      var script = document.createElement("script");
+      script.defer = true;
+      script.src = "https://static.cloudflareinsights.com/beacon.min.js";
+      script.setAttribute("data-cf-beacon", JSON.stringify({ token: CF_TOKEN }));
+      document.head.appendChild(script);
     }
     function loadGa() {
       grantSignals();
+      loadCloudflareBeacon();
       if (window.__mtmGaLoaded) return;
       window.__mtmGaLoaded = true;
       var script = document.createElement("script");
@@ -74,7 +98,11 @@
       script.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
       document.head.appendChild(script);
       gtag("js", new Date());
-      gtag("config", ID);
+      gtag("config", ID, {
+        "anonymize_ip": true,
+        "page_location": cleanPageLocation(),
+        "send_page_view": true
+      });
     }
     function denyGa() {
       window["ga-disable-" + ID] = true;
@@ -94,14 +122,24 @@
       "ad_user_data": "denied",
       "ad_personalization": "denied"
     });
-    if (read() === "granted") loadGa();
-    else window["ga-disable-" + ID] = true;
+
+    var stored = read();
+    if (gpcEnabled()) {
+      write("denied");
+      denyGa();
+    } else if (stored === "granted") {
+      loadGa();
+    } else {
+      window["ga-disable-" + ID] = true;
+      if (stored === "denied") denyGa();
+    }
 
     window.mtmConsent = {
       read: read,
       write: write,
       loadGa: loadGa,
-      denyGa: denyGa
+      denyGa: denyGa,
+      gpcEnabled: gpcEnabled
     };
   })();
 </script>

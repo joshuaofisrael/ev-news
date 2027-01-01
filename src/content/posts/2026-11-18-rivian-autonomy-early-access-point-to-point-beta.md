@@ -1,40 +1,58 @@
 ---
-title: Rivian starts picking owners for its point-to-point Autonomy Early Access beta, beginning in two states
+title: >-
+  Rivian starts picking owners for its point-to-point Autonomy Early Access
+  beta, beginning in two states
 date: '2026-11-18T13:40:00.000Z'
 updatedAt: '2026-11-18T13:40:00.000Z'
 category: Cars
-summary: Applicants need an R2 or a Gen 2 R1, a paid Autonomy+ subscription and a good driving safety score, and must agree to weekly use, feedback and an NDA. More details are due at Rivian's AI and Autonomy Day on 9 December.
-description: Applicants need an R2 or a Gen 2 R1, a paid Autonomy+ subscription and a good driving safety score, and must agree to weekly use, feedback and an NDA. More details are due at Rivian's AI and Autonomy Day on 9 December.
+summary: >-
+  Applicants need an R2 or a Gen 2 R1, a paid Autonomy+ subscription and a good
+  driving safety score, and must agree to weekly use, feedback and an NDA. More
+  details are due at Rivian's AI and Autonomy Day on 9 December.
+description: >-
+  Applicants need an R2 or a Gen 2 R1, a paid Autonomy+ subscription and a good
+  driving safety score, and must agree to weekly use, feedback and an NDA. More
+  details are due at Rivian's AI and Autonomy Day on 9 December.
 tags:
-- rivian
-- autonomy
-- driver-assistance
-- r2
-- beta
+  - rivian
+  - autonomy
+  - driver-assistance
+  - r2
+  - beta
 author: EV News Desk
 hero:
   src: rivian-autonomy-early-access-point-to-point-beta-hero
-  alt: Unbadged electric crossover on a misty mountain road through pine forest, no logos or readable text
+  alt: >-
+    Unbadged electric crossover on a misty mountain road through pine forest, no
+    logos or readable text
   width: 1280
   height: 720
 images:
-- src: rivian-autonomy-early-access-point-to-point-beta-1
-  alt: 'Close crop: Unbadged electric crossover on a misty mountain road through pine forest, no logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: rivian-autonomy-early-access-point-to-point-beta-2
-  alt: 'Wider view: Unbadged electric crossover on a misty mountain road through pine forest, no logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: rivian-autonomy-early-access-point-to-point-beta-1
+    alt: >-
+      Close crop: Unbadged electric crossover on a misty mountain road through
+      pine forest, no logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: rivian-autonomy-early-access-point-to-point-beta-2
+    alt: >-
+      Wider view: Unbadged electric crossover on a misty mountain road through
+      pine forest, no logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Rivian Is Inviting Owners To Beta Test Its New Point-To-Point Assisted Driving Tech
-  url: https://autos.yahoo.com/ev-and-future-tech/articles/rivian-inviting-owners-beta-test-220305694.html
-  publisher: InsideEVs via Yahoo Autos
-  date: '2026-11-17'
+  - title: >-
+      Rivian Is Inviting Owners To Beta Test Its New Point-To-Point Assisted
+      Driving Tech
+    url: >-
+      https://autos.yahoo.com/ev-and-future-tech/articles/rivian-inviting-owners-beta-test-220305694.html
+    publisher: InsideEVs via Yahoo Autos
+    date: '2026-11-17'
+    kind: secondary
+verification: reported
 ---
-
 Rivian has begun inviting owners into its Autonomy Early Access Program, a beta for the point-to-point assisted driving software it is developing, [InsideEVs reports](https://autos.yahoo.com/ev-and-future-tech/articles/rivian-inviting-owners-beta-test-220305694.html). The system is "eyes-on", meaning the driver still has to watch the road.
 
 ## Who can join

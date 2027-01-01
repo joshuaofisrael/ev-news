@@ -1,46 +1,67 @@
 ---
-title: "Latvia recognises Tesla Assisted Driving, which Teslarati calls the 10th EU country"
-seoTitle: "Latvia recognises Tesla Assisted Driving"
-date: 2026-10-28
-updatedAt: 2026-10-28
+title: >-
+  Latvia recognises Tesla Assisted Driving, which Teslarati calls the 10th EU
+  country
+seoTitle: Latvia recognises Tesla Assisted Driving
+date: 2026-10-28T00:00:00.000Z
+updatedAt: 2026-10-28T00:00:00.000Z
 category: Cars
-summary: "Latvia's road-safety directorate recognised a Dutch provisional EU type approval for Tesla Assisted Driving on 26 October 2026, the Ministry of Economics says. Teslarati calls Latvia the tenth EU country. The system is still described as Level 2."
-description: "Latvia recognised Tesla Assisted Driving on 26 October. Teslarati calls it the 10th EU country."
+summary: >-
+  Latvia's road-safety directorate recognised a Dutch provisional EU type
+  approval for Tesla Assisted Driving on 26 October 2026, the Ministry of
+  Economics says. Teslarati calls Latvia the tenth EU country. The system is
+  still described as Level 2.
+description: >-
+  Latvia recognised Tesla Assisted Driving on 26 October. Teslarati calls it the
+  10th EU country.
 tags:
   - tesla
   - driver-assistance
   - latvia
 hero:
   src: latvia-assist-hero
-  alt: "A dark sedan on a wet gravel road with snow along the shoulders and bare trees, with no plates and no people"
+  alt: >-
+    A dark sedan on a wet gravel road with snow along the shoulders and bare
+    trees, with no plates and no people
   width: 1200
   height: 675
 images:
   - src: latvia-assist-cabin
-    alt: "An empty car interior with a steering wheel, a blank screen, and a small camera by the mirror, with no person"
+    alt: >-
+      An empty car interior with a steering wheel, a blank screen, and a small
+      camera by the mirror, with no person
     after: 4
     width: 1200
     height: 675
   - src: latvia-assist-road
-    alt: "A salted winter road through bare trees with a distant unbranded car, and no signs or people"
+    alt: >-
+      A salted winter road through bare trees with a distant unbranded car, and
+      no signs or people
     after: 7
     width: 1200
     height: 675
 sources:
-  - title: "Valainis: “Tesla” vadītāja palīgsistēmas atzīšana apliecina Latvijas atvērtību modernajām tehnoloģijām"
-    url: "https://www.em.gov.lv/lv/jaunums/valainis-tesla-vaditaja-paligsistemas-atzisana-apliecina-latvijas-atvertibu-modernajam-tehnologijam"
-    publisher: "Latvian Ministry of Economics"
-    date: 2026-10-27
-  - title: "Beidzot arī Latvijā ir oficiāli atzīta \"Tesla\" pašbraukšanas sistēma"
-    url: "https://www.delfi.lv/auto/42826658/zinas/120140132/beidzot-ari-latvija-ir-oficiali-atzita-tesla-pasbrauksanas-sistema"
-    publisher: "Delfi"
-    date: 2026-10-27
-  - title: "Tesla Assisted Driving expands to tenth EU country"
-    url: "https://www.teslarati.com/tesla-expands-fsd-tad-tenth-eu-country/"
-    publisher: "Teslarati"
-    date: 2026-10-26
+  - title: >-
+      Valainis: “Tesla” vadītāja palīgsistēmas atzīšana apliecina Latvijas
+      atvērtību modernajām tehnoloģijām
+    url: >-
+      https://www.em.gov.lv/lv/jaunums/valainis-tesla-vaditaja-paligsistemas-atzisana-apliecina-latvijas-atvertibu-modernajam-tehnologijam
+    publisher: Latvian Ministry of Economics
+    date: 2026-10-27T00:00:00.000Z
+    kind: secondary
+  - title: Beidzot arī Latvijā ir oficiāli atzīta "Tesla" pašbraukšanas sistēma
+    url: >-
+      https://www.delfi.lv/auto/42826658/zinas/120140132/beidzot-ari-latvija-ir-oficiali-atzita-tesla-pasbrauksanas-sistema
+    publisher: Delfi
+    date: 2026-10-27T00:00:00.000Z
+    kind: secondary
+  - title: Tesla Assisted Driving expands to tenth EU country
+    url: 'https://www.teslarati.com/tesla-expands-fsd-tad-tenth-eu-country/'
+    publisher: Teslarati
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+verification: reported
 ---
-
 Latvia's road-traffic safety directorate has recognised a Dutch provisional European Union type approval for the system now called Tesla Assisted Driving. The [Ministry of Economics](https://www.em.gov.lv/lv/jaunums/valainis-tesla-vaditaja-paligsistemas-atzisana-apliecina-latvijas-atvertibu-modernajam-tehnologijam) said on 27 October 2026 that the directorate, CSDD, took that step on 26 October. The ministry's statement, published in Latvian, says the system was previously called Full Self-Driving (Supervised). This report is an account of those documents. It is not an endorsement of the system.
 
 The ministry says the decision matters for Latvia's openness to new technology and investment. Economics minister Viktors Valainis, in the same statement, says concrete decisions should show investors that Latvia welcomes modern technology and creates conditions for its use. The ministry says it has worked on the question for the past two years with the Ministry of Transport, CSDD, and technology companies, and that the two ministries are still working on wider rules for testing and using remotely controlled and autonomous vehicles. Those sentences are the ministry's account of its own work.

@@ -1,15 +1,21 @@
 ---
-title: Global EV sales rose 8% in October as Europe's battery-electric sales jumped 49%
+title: >-
+  Global EV sales rose 8% in October as Europe's battery-electric sales jumped
+  49%
 date: '2026-11-12T13:15:00.000Z'
 updatedAt: '2026-11-12T13:15:00.000Z'
 category: Industry/Business
-summary: Benchmark Mineral Intelligence counted 2.09 million EVs sold worldwide in October, up 8% on a year earlier, with Europe up 36% and China still down 12%.
-description: Benchmark Mineral Intelligence counted 2.09 million EVs sold worldwide in October, up 8% on a year earlier, with Europe up 36% and China still down 12%.
+summary: >-
+  Benchmark Mineral Intelligence counted 2.09 million EVs sold worldwide in
+  October, up 8% on a year earlier, with Europe up 36% and China still down 12%.
+description: >-
+  Benchmark Mineral Intelligence counted 2.09 million EVs sold worldwide in
+  October, up 8% on a year earlier, with Europe up 36% and China still down 12%.
 tags:
-- ev-sales
-- europe
-- china
-- north-america
+  - ev-sales
+  - europe
+  - china
+  - north-america
 author: EV News Desk
 hero:
   src: global-ev-sales-october-2026-europe-bev-up-49-percent-hero
@@ -17,27 +23,36 @@ hero:
   width: 1280
   height: 720
 images:
-- src: global-ev-sales-october-2026-europe-bev-up-49-percent-1
-  alt: 'Close crop: Flatbed rail cars loaded with rows of new unbadged electric sedans at dusk'
-  after: 2
-  width: 1280
-  height: 720
-- src: global-ev-sales-october-2026-europe-bev-up-49-percent-2
-  alt: 'Wider view: Flatbed rail cars loaded with rows of new unbadged electric sedans at dusk'
-  after: 4
-  width: 1280
-  height: 720
+  - src: global-ev-sales-october-2026-europe-bev-up-49-percent-1
+    alt: >-
+      Close crop: Flatbed rail cars loaded with rows of new unbadged electric
+      sedans at dusk
+    after: 2
+    width: 1280
+    height: 720
+  - src: global-ev-sales-october-2026-europe-bev-up-49-percent-2
+    alt: >-
+      Wider view: Flatbed rail cars loaded with rows of new unbadged electric
+      sedans at dusk
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Europe's electric car sales jump 49% as global EV sales grow
-  url: https://electrek.co/2026/11/11/europes-electric-car-sales-jump-49-as-global-ev-sales-grow/
-  publisher: Electrek
-  date: '2026-11-11'
-- title: Global EV sales up 8% YoY to 2.09 million in October 2026
-  url: https://www.evinfrastructurenews.com/emobility/global-ev-sales-up-to-2-million-october-2026
-  publisher: EV Infrastructure News
-  date: '2026-11-12'
+  - title: Europe's electric car sales jump 49% as global EV sales grow
+    url: >-
+      https://electrek.co/2026/11/11/europes-electric-car-sales-jump-49-as-global-ev-sales-grow/
+    publisher: Electrek
+    date: '2026-11-11'
+    kind: secondary
+  - title: Global EV sales up 8% YoY to 2.09 million in October 2026
+    url: >-
+      https://www.evinfrastructurenews.com/emobility/global-ev-sales-up-to-2-million-october-2026
+    publisher: EV Infrastructure News
+    date: '2026-11-12'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Drivers bought 2.09 million electric vehicles around the world in October, 8% more than in October 2025, according to new data from Benchmark Mineral Intelligence reported by [Electrek](https://electrek.co/2026/11/11/europes-electric-car-sales-jump-49-as-global-ev-sales-grow/) and [EV Infrastructure News](https://www.evinfrastructurenews.com/emobility/global-ev-sales-up-to-2-million-october-2026). The total was 3% lower than September's, and sales for the first ten months of 2026 reached 17.5 million, up 5%. Benchmark's figures cover battery-electric cars and plug-in hybrids in the passenger car and light vehicle market.
 
 ## October by region

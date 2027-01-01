@@ -1,11 +1,17 @@
 ---
-title: "Volkswagen pauses development work on the electric ID. Golf to save money"
-seoTitle: "VW pauses electric ID. Golf development work over costs"
-date: 2026-10-31
-updatedAt: 2026-10-31
+title: Volkswagen pauses development work on the electric ID. Golf to save money
+seoTitle: VW pauses electric ID. Golf development work over costs
+date: 2026-10-31T00:00:00.000Z
+updatedAt: 2026-10-31T00:00:00.000Z
 category: Cars
-summary: "Volkswagen has paused development work on the electric ID. Golf because its Wolfsburg home plant is about €300 million short of a cost target. Brand chief Thomas Schäfer says the project is paused, not cancelled, and VW now expects the car in the early 2030s."
-description: "VW pauses ID. Golf development work as Wolfsburg misses a €300m cost target; brand chief says the project is not cancelled."
+summary: >-
+  Volkswagen has paused development work on the electric ID. Golf because its
+  Wolfsburg home plant is about €300 million short of a cost target. Brand chief
+  Thomas Schäfer says the project is paused, not cancelled, and VW now expects
+  the car in the early 2030s.
+description: >-
+  VW pauses ID. Golf development work as Wolfsburg misses a €300m cost target;
+  brand chief says the project is not cancelled.
 tags:
   - volkswagen
   - id-golf
@@ -13,35 +19,48 @@ tags:
   - wolfsburg
 hero:
   src: compact-electric-hatchback-german-street
-  alt: "A pale blue five-door electric hatchback with no badges parked on a cobbled street lined with half-timbered houses at dusk, with no people"
+  alt: >-
+    A pale blue five-door electric hatchback with no badges parked on a cobbled
+    street lined with half-timbered houses at dusk, with no people
   width: 1200
   height: 675
 images:
   - src: ev-factory-robot-arms-suv-bodies
-    alt: "Robot arms working on rows of unpainted sport-utility vehicle bodies moving along a brightly lit factory assembly line, with no people"
+    alt: >-
+      Robot arms working on rows of unpainted sport-utility vehicle bodies
+      moving along a brightly lit factory assembly line, with no people
     after: 2
     width: 1200
     height: 675
   - src: idcross-lfp-charging
-    alt: "A grey crossover parked at a home wallbox at dusk, with a cable running to the car and no people in the frame"
+    alt: >-
+      A grey crossover parked at a home wallbox at dusk, with a cable running to
+      the car and no people in the frame
     after: 5
     width: 1200
     height: 675
 sources:
-  - title: "Volkswagen pauses development work on the ID. Golf"
-    url: "https://www.heise.de/en/news/Volkswagen-pauses-development-work-on-the-ID-Golf-11506575.html"
-    publisher: "heise autos"
-    date: 2026-10-30
-  - title: "Volkswagen pauses the Golf EV as it faces urgent need for action"
-    url: "https://electrek.co/2026/10/30/volkswagen-pauses-golf-ev-faces-urgent-need-for-action/"
-    publisher: "Electrek"
-    date: 2026-10-30
-  - title: "VW suspends work on electric Golf as retrenchment hits HQ"
-    url: "https://money.usnews.com/investing/news/articles/2026-10-30/vw-suspends-work-on-electric-golf-as-retrenchment-hits-hq"
-    publisher: "Reuters, via U.S. News & World Report"
-    date: 2026-10-30
+  - title: Volkswagen pauses development work on the ID. Golf
+    url: >-
+      https://www.heise.de/en/news/Volkswagen-pauses-development-work-on-the-ID-Golf-11506575.html
+    publisher: heise autos
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: Volkswagen pauses the Golf EV as it faces urgent need for action
+    url: >-
+      https://electrek.co/2026/10/30/volkswagen-pauses-golf-ev-faces-urgent-need-for-action/
+    publisher: Electrek
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: VW suspends work on electric Golf as retrenchment hits HQ
+    url: >-
+      https://money.usnews.com/investing/news/articles/2026-10-30/vw-suspends-work-on-electric-golf-as-retrenchment-hits-hq
+    publisher: 'Reuters, via U.S. News & World Report'
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Volkswagen has paused preliminary development work on the electric ID. Golf, the battery-powered successor to its best-known car, because its Wolfsburg headquarters plant is missing a cost target. "We simply can't afford this work right now," VW brand chief Thomas Schäfer said in an internal interview, according to [heise autos](https://www.heise.de/en/news/Volkswagen-pauses-development-work-on-the-ID-Golf-11506575.html). He stressed that the project is not dead: "We're pausing the work, not canceling it."
 
 ## Why VW hit pause

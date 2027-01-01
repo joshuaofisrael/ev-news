@@ -1,47 +1,65 @@
 ---
-title: Audi's electric A4 slips to 2029 as VW Group's SSP platform hits more delays, Autocar reports
+title: >-
+  Audi's electric A4 slips to 2029 as VW Group's SSP platform hits more delays,
+  Autocar reports
 date: '2026-11-15T13:50:00.000Z'
 updatedAt: '2026-11-15T13:50:00.000Z'
 category: Industry/Business
-summary: The BMW i3 and electric C-Class rival had been due at Ingolstadt in 2028. Autocar says software problems and Audi's own requests, including footwells and a 48-volt system, have pushed it back.
-description: The BMW i3 and electric C-Class rival had been due at Ingolstadt in 2028. Autocar says software problems and Audi's own requests, including footwells and a 48-volt system, have pushed it back.
+summary: >-
+  The BMW i3 and electric C-Class rival had been due at Ingolstadt in 2028.
+  Autocar says software problems and Audi's own requests, including footwells
+  and a 48-volt system, have pushed it back.
+description: >-
+  The BMW i3 and electric C-Class rival had been due at Ingolstadt in 2028.
+  Autocar says software problems and Audi's own requests, including footwells
+  and a 48-volt system, have pushed it back.
 tags:
-- audi
-- volkswagen
-- ssp
-- a4
+  - audi
+  - volkswagen
+  - ssp
+  - a4
 author: EV News Desk
 hero:
   src: audi-electric-a4-delayed-2029-ssp-platform-hero
-  alt: Cutaway unbadged EV skateboard chassis on a plinth in an empty expo hall, no logos or readable text
+  alt: >-
+    Cutaway unbadged EV skateboard chassis on a plinth in an empty expo hall, no
+    logos or readable text
   width: 1280
   height: 720
 images:
-- src: audi-electric-a4-delayed-2029-ssp-platform-1
-  alt: 'Close crop: Cutaway unbadged EV skateboard chassis on a plinth in an empty expo hall, no logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: audi-electric-a4-delayed-2029-ssp-platform-2
-  alt: 'Wider view: Cutaway unbadged EV skateboard chassis on a plinth in an empty expo hall, no logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: audi-electric-a4-delayed-2029-ssp-platform-1
+    alt: >-
+      Close crop: Cutaway unbadged EV skateboard chassis on a plinth in an empty
+      expo hall, no logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: audi-electric-a4-delayed-2029-ssp-platform-2
+    alt: >-
+      Wider view: Cutaway unbadged EV skateboard chassis on a plinth in an empty
+      expo hall, no logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Electric Audi A4 delayed until 2029 amid VW Group setbacks
-  url: https://www.autocar.co.uk/car-news/new-cars/electric-audi-a4-delayed-until-2029-amid-vw-group-setbacks
-  publisher: Autocar
-  date: '2026-11-13'
-- title: 'Audi A4 EV Delayed Amid VW Group Financial Troubles: Report'
-  url: https://insideevs.com/news/815433/audi-a4-ev-delayed-report/
-  publisher: InsideEVs
-  date: '2026-11-13'
-- title: Volkswagen is delaying another EV based on the SSP
-  url: https://electrek.co/2026/11/13/volkswagen-delaying-another-ev-ssp/
-  publisher: Electrek
-  date: '2026-11-13'
+  - title: Electric Audi A4 delayed until 2029 amid VW Group setbacks
+    url: >-
+      https://www.autocar.co.uk/car-news/new-cars/electric-audi-a4-delayed-until-2029-amid-vw-group-setbacks
+    publisher: Autocar
+    date: '2026-11-13'
+    kind: secondary
+  - title: 'Audi A4 EV Delayed Amid VW Group Financial Troubles: Report'
+    url: 'https://insideevs.com/news/815433/audi-a4-ev-delayed-report/'
+    publisher: InsideEVs
+    date: '2026-11-13'
+    kind: secondary
+  - title: Volkswagen is delaying another EV based on the SSP
+    url: 'https://electrek.co/2026/11/13/volkswagen-delaying-another-ev-ssp/'
+    publisher: Electrek
+    date: '2026-11-13'
+    kind: secondary
+verification: announced
 ---
-
 Audi's first fully electric A4 saloon will not go into production before 2029, [Autocar reports](https://www.autocar.co.uk/car-news/new-cars/electric-audi-a4-delayed-until-2029-amid-vw-group-setbacks), a year later than the 2028 start originally planned at the company's Ingolstadt plant. Audi has not announced the change itself.
 
 ## Why it is late

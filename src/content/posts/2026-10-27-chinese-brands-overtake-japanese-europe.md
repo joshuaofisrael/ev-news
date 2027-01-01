@@ -1,11 +1,20 @@
 ---
-title: "Chinese-branded cars topped Japanese brands in Europe for a quarter, on Dataforce figures Bloomberg reported"
-seoTitle: "Chinese car brands top Japanese in Europe for a quarter"
-date: 2026-10-27
-updatedAt: 2026-10-27
+title: >-
+  Chinese-branded cars topped Japanese brands in Europe for a quarter, on
+  Dataforce figures Bloomberg reported
+seoTitle: Chinese car brands top Japanese in Europe for a quarter
+date: 2026-10-27T00:00:00.000Z
+updatedAt: 2026-10-27T00:00:00.000Z
 category: Industry/Business
-summary: "A Bloomberg story reprinted by the Taipei Times says Chinese-branded cars were 12.7 percent of European sales in the three months through September, ahead of Japanese brands at 11.9 percent, with a September record of 14.5 percent. The Japan Times and Straits Times pages attach 12.7 percent to September. None of them defines Dataforce's Chinese-brand group."
-description: "A Bloomberg reprint puts Chinese-branded cars at 12.7% of European sales for the quarter through September, ahead of Japanese brands at 11.9%."
+summary: >-
+  A Bloomberg story reprinted by the Taipei Times says Chinese-branded cars were
+  12.7 percent of European sales in the three months through September, ahead of
+  Japanese brands at 11.9 percent, with a September record of 14.5 percent. The
+  Japan Times and Straits Times pages attach 12.7 percent to September. None of
+  them defines Dataforce's Chinese-brand group.
+description: >-
+  A Bloomberg reprint puts Chinese-branded cars at 12.7% of European sales for
+  the quarter through September, ahead of Japanese brands at 11.9%.
 tags:
   - europe
   - china
@@ -13,39 +22,48 @@ tags:
   - registrations
 hero:
   src: china-japan-eu-hero
-  alt: "Rows of white SUVs parked at a port, with a car-carrier ship at the dock"
+  alt: 'Rows of white SUVs parked at a port, with a car-carrier ship at the dock'
   width: 1280
   height: 720
 images:
   - src: china-japan-eu-street
-    alt: "A rainy British high street with a red bus, black cabs, and wet pavement"
+    alt: 'A rainy British high street with a red bus, black cabs, and wet pavement'
     after: 4
     width: 1280
     height: 720
   - src: china-japan-eu-showroom
-    alt: "Two dark SUVs in an empty showroom with a glossy floor and no readable signs"
+    alt: >-
+      Two dark SUVs in an empty showroom with a glossy floor and no readable
+      signs
     after: 8
     width: 1280
     height: 720
 sources:
-  - title: "Chinese carmakers overtake Japan in Europe for first time"
-    url: "https://www.japantimes.co.jp/business/2026/10/26/companies/china-carmakers-overtake-japan-europe-market/"
-    publisher: "The Japan Times"
-    date: 2026-10-26
-  - title: "Chinese carmakers overtake Japan in Europe for first time"
-    url: "https://www.straitstimes.com/business/chinese-carmakers-overtake-japan-in-europe-for-first-time"
-    publisher: "The Straits Times"
-    date: 2026-10-26
-  - title: "Chinese Carmakers Overtake Japan in Europe for First Time"
-    url: "https://www.bloomberg.com/news/articles/2026-10-26/chinese-carmakers-overtake-japan-europe-byd-chery-toyota-nissan"
-    publisher: "Bloomberg"
-    date: 2026-10-26
-  - title: "China beats Japan in Europe car sales"
-    url: "https://www.taipeitimes.com/News/biz/archives/2026/10/27/2003866660"
-    publisher: "Taipei Times"
-    date: 2026-10-27
+  - title: Chinese carmakers overtake Japan in Europe for first time
+    url: >-
+      https://www.japantimes.co.jp/business/2026/10/26/companies/china-carmakers-overtake-japan-europe-market/
+    publisher: The Japan Times
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+  - title: Chinese carmakers overtake Japan in Europe for first time
+    url: >-
+      https://www.straitstimes.com/business/chinese-carmakers-overtake-japan-in-europe-for-first-time
+    publisher: The Straits Times
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+  - title: Chinese Carmakers Overtake Japan in Europe for First Time
+    url: >-
+      https://www.bloomberg.com/news/articles/2026-10-26/chinese-carmakers-overtake-japan-europe-byd-chery-toyota-nissan
+    publisher: Bloomberg
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+  - title: China beats Japan in Europe car sales
+    url: 'https://www.taipeitimes.com/News/biz/archives/2026/10/27/2003866660'
+    publisher: Taipei Times
+    date: 2026-10-27T00:00:00.000Z
+    kind: secondary
+verification: reported
 ---
-
 Chinese-branded cars outsold Japanese brands in Europe for the first time over a full quarter, according to market researcher Dataforce as reported by Bloomberg. The [Bloomberg article](https://www.bloomberg.com/news/articles/2026-10-26/chinese-carmakers-overtake-japan-europe-byd-chery-toyota-nissan) did not load when this desk opened it on 27 October. An access block came back instead of the story. The figures below are from pages that credit Bloomberg and that did load, and they do not all print the same sentence.
 
 The clearest split between the quarter and the month is in the [Taipei Times](https://www.taipeitimes.com/News/biz/archives/2026/10/27/2003866660) of 27 October, on a business page credited to Bloomberg. It says registrations of Chinese-branded cars roughly doubled from a year earlier in the three months through September and made up 12.7 percent of total sales across the region, led by hybrids. It says that put them ahead of Japanese manufacturers, including Toyota, at 11.9 percent. It says the advance accelerated at the end of the quarter: Chinese brands' European share jumped to a record 14.5 percent last month, almost three percentage points higher than in August. "Last month" in a 27 October paper is September.

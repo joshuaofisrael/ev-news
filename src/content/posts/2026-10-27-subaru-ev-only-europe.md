@@ -1,54 +1,77 @@
 ---
-title: "Reports say Subaru will sell only electric cars in Europe as combustion models end by 2028"
-seoTitle: "Reports: Subaru to go EV-only in Europe by 2028"
-date: 2026-10-27
-updatedAt: 2026-10-27
+title: >-
+  Reports say Subaru will sell only electric cars in Europe as combustion models
+  end by 2028
+seoTitle: 'Reports: Subaru to go EV-only in Europe by 2028'
+date: 2026-10-27T00:00:00.000Z
+updatedAt: 2026-10-27T00:00:00.000Z
 category: Cars
-summary: "Auto motor und sport says Subaru Germany confirmed that new combustion-car sales in Europe will end by the close of 2027, leaving the Solterra, Uncharted, and E-Outback. Nikkei Asia's visible text says Subaru will go EV-only in Europe as early as 2028. Subaru Europe's July 2025 release still described those EVs as joining the boxer lineup."
-description: "Auto motor und sport says Subaru Germany confirmed new combustion sales in Europe end by late 2027. Nikkei reports an EV-only lineup as early as 2028."
+summary: >-
+  Auto motor und sport says Subaru Germany confirmed that new combustion-car
+  sales in Europe will end by the close of 2027, leaving the Solterra,
+  Uncharted, and E-Outback. Nikkei Asia's visible text says Subaru will go
+  EV-only in Europe as early as 2028. Subaru Europe's July 2025 release still
+  described those EVs as joining the boxer lineup.
+description: >-
+  Auto motor und sport says Subaru Germany confirmed new combustion sales in
+  Europe end by late 2027. Nikkei reports an EV-only lineup as early as 2028.
 tags:
   - subaru
   - europe
   - electric-cars
 hero:
   src: subaru-ev-hero
-  alt: "A dark green crossover on a wet mountain road in autumn, with red and gold trees and no readable badges"
+  alt: >-
+    A dark green crossover on a wet mountain road in autumn, with red and gold
+    trees and no readable badges
   width: 1280
   height: 720
 images:
   - src: subaru-ev-engine
-    alt: "A flat-four engine block mounted on a stand in a workshop, with no readable nameplates"
+    alt: >-
+      A flat-four engine block mounted on a stand in a workshop, with no
+      readable nameplates
     after: 4
     width: 1280
     height: 720
   - src: subaru-ev-charging
-    alt: "A dark estate car plugged into a charger beside a snowy forest road"
+    alt: A dark estate car plugged into a charger beside a snowy forest road
     after: 8
     width: 1280
     height: 720
 sources:
-  - title: "Keine Verbrenner mehr: Jetzt offiziell - bei Subaru endet die Boxer-Ära"
-    url: "https://www.auto-motor-und-sport.de/verkehr/keine-verbrenner-mehr-jetzt-offiziell-bei-subaru-endet-die-boxer-aera/"
-    publisher: "auto motor und sport"
-    date: 2026-10-16
-  - title: "Subaru plans to sell only EVs in Europe by the end of 2027"
-    url: "https://www.heise.de/en/news/Subaru-plans-to-sell-only-EVs-in-Europe-by-the-end-of-2027-11493903.html"
-    publisher: "heise online"
-    date: 2026-10-20
-  - title: "Subaru is killing off gas cars and will only sell EVs in Europe"
-    url: "https://electrek.co/2026/10/20/subaru-killing-off-gas-cars-europe-will-only-sell-evs/"
-    publisher: "Electrek"
-    date: 2026-10-20
-  - title: "Japan's Subaru to go EV-only in Europe by 2028"
-    url: "https://asia.nikkei.com/business/automobiles/japan-s-subaru-to-go-ev-only-in-europe-by-2028"
-    publisher: "Nikkei Asia"
-    date: 2026-10-26
-  - title: "Subaru Confirms New Electric Range for Europe"
-    url: "https://www.subaru.eu/media/subaru-confirms-new-electric-range-for-europe"
-    publisher: "Subaru Europe"
-    date: 2025-07-18
+  - title: 'Keine Verbrenner mehr: Jetzt offiziell - bei Subaru endet die Boxer-Ära'
+    url: >-
+      https://www.auto-motor-und-sport.de/verkehr/keine-verbrenner-mehr-jetzt-offiziell-bei-subaru-endet-die-boxer-aera/
+    publisher: auto motor und sport
+    date: 2026-10-16T00:00:00.000Z
+    kind: secondary
+  - title: Subaru plans to sell only EVs in Europe by the end of 2027
+    url: >-
+      https://www.heise.de/en/news/Subaru-plans-to-sell-only-EVs-in-Europe-by-the-end-of-2027-11493903.html
+    publisher: heise online
+    date: 2026-10-20T00:00:00.000Z
+    kind: secondary
+  - title: Subaru is killing off gas cars and will only sell EVs in Europe
+    url: >-
+      https://electrek.co/2026/10/20/subaru-killing-off-gas-cars-europe-will-only-sell-evs/
+    publisher: Electrek
+    date: 2026-10-20T00:00:00.000Z
+    kind: secondary
+  - title: Japan's Subaru to go EV-only in Europe by 2028
+    url: >-
+      https://asia.nikkei.com/business/automobiles/japan-s-subaru-to-go-ev-only-in-europe-by-2028
+    publisher: Nikkei Asia
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+  - title: Subaru Confirms New Electric Range for Europe
+    url: 'https://www.subaru.eu/media/subaru-confirms-new-electric-range-for-europe'
+    publisher: Subaru Europe
+    date: 2025-07-18T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Subaru is reported to be winding down combustion-car sales in Europe so that, from 2028, the brand's new-car lineup there is electric. The confirmation these reports rely on is [auto motor und sport's](https://www.auto-motor-und-sport.de/verkehr/keine-verbrenner-mehr-jetzt-offiziell-bei-subaru-endet-die-boxer-aera/) account that Subaru Germany told the magazine so. [Nikkei Asia](https://asia.nikkei.com/business/automobiles/japan-s-subaru-to-go-ev-only-in-europe-by-2028) says Subaru will exit gasoline sales in Europe and go EV-only as early as 2028. This is not a Subaru Europe press release announcing an EV-only range. The company's last Europe release on the electric lineup, from July 2025, still presented the electric models as additions beside the boxer cars.
 
 ## What auto motor und sport says Subaru Germany confirmed

@@ -3,46 +3,55 @@ title: BMW says a new i3 50 xDrive crossed Europe on 2 hours 46 minutes of charg
 date: '2026-11-11T18:00:00.000Z'
 updatedAt: '2026-11-11T18:00:00.000Z'
 category: Cars
-summary: BMW's newsroom said the i3 50 xDrive covered 5,886.7 km from Norway's North
-  Cape to Tarifa, Spain, with 2 hours, 45 minutes and 54 seconds of public DC charging
-  and average use of 12.5 kWh/100 km.
-description: BMW's newsroom said the i3 50 xDrive covered 5,886.7 km from Norway's
-  North Cape to Tarifa, Spain, with 2 hours, 45 minutes and 54 seconds of public DC
+summary: >-
+  BMW's newsroom said the i3 50 xDrive covered 5,886.7 km from Norway's North
+  Cape to Tarifa, Spain, with 2 hours, 45 minutes and 54 seconds of public DC
+  charging and average use of 12.5 kWh/100 km.
+description: >-
+  BMW's newsroom said the i3 50 xDrive covered 5,886.7 km from Norway's North
+  Cape to Tarifa, Spain, with 2 hours, 45 minutes and 54 seconds of public DC
   charging and average use of 12.5 kWh/100 km.
 tags:
-- bmw
-- i3
-- neue-klasse
-- charging
-- range
+  - bmw
+  - i3
+  - neue-klasse
+  - charging
+  - range
 author: EV News Desk
 hero:
   src: bmw-i3-paneuropeana-north-cape-tarifa-hero
-  alt: Unbadged electric hatchback emerging from a misty mountain tunnel, no logos
+  alt: >-
+    Unbadged electric hatchback emerging from a misty mountain tunnel, no logos
     or faces
   width: 1280
   height: 720
 images:
-- src: bmw-i3-paneuropeana-north-cape-tarifa-1
-  alt: 'Close crop: Unbadged electric hatchback emerging from a misty mountain tunnel,
-    no logos or faces'
-  after: 2
-  width: 1280
-  height: 720
-- src: bmw-i3-paneuropeana-north-cape-tarifa-2
-  alt: 'Wider view: Unbadged electric hatchback emerging from a misty mountain tunnel,
-    no logos or faces'
-  after: 4
-  width: 1280
-  height: 720
+  - src: bmw-i3-paneuropeana-north-cape-tarifa-1
+    alt: >-
+      Close crop: Unbadged electric hatchback emerging from a misty mountain
+      tunnel, no logos or faces
+    after: 2
+    width: 1280
+    height: 720
+  - src: bmw-i3-paneuropeana-north-cape-tarifa-2
+    alt: >-
+      Wider view: Unbadged electric hatchback emerging from a misty mountain
+      tunnel, no logos or faces
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: '2 hours 46 minutes of charging for 5,886.7 km: from the North Cape to Tarifa
-    in the new BMW i3 50 xDrive'
-  url: https://newsroom.bmwgroup.com/global/2-hours-46-minutes-of-charging-for-58867-km-from-the-north-cape-to-tarifa-in-the-new-bmw-i3-50-xdrive/
-  publisher: BMW Group Newsroom
-  date: '2026-11-10'
+  - title: >-
+      2 hours 46 minutes of charging for 5,886.7 km: from the North Cape to
+      Tarifa in the new BMW i3 50 xDrive
+    url: >-
+      https://newsroom.bmwgroup.com/global/2-hours-46-minutes-of-charging-for-58867-km-from-the-north-cape-to-tarifa-in-the-new-bmw-i3-50-xdrive/
+    publisher: BMW Group Newsroom
+    date: '2026-11-10'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 BMW said in a [10 November newsroom post](https://newsroom.bmwgroup.com/global/2-hours-46-minutes-of-charging-for-58867-km-from-the-north-cape-to-tarifa-in-the-new-bmw-i3-50-xdrive/) that a production-specification BMW i3 50 xDrive completed the Paneuropeana route from the North Cape in Norway to Tarifa in Spain, covering 5,886.7 km across eight countries with a total DC charging time of 2 hours, 45 minutes and 54 seconds.
 
 The company presented the run as a test of range, charging speed and long-distance usability on a route created by Rafael de Mestre. The key measure, BMW said, is the shortest total charging time between set checkpoints, not the fastest driving time. Charging stops were not pre-assigned, and the car used only publicly accessible points on national networks. BMW said one engineer drove the record car, accompanied by an identical i3 and a BMW iX3 50 xDrive as support vehicles, all in standard production hardware and software.

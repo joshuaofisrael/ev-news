@@ -1,47 +1,67 @@
 ---
-title: "Li Auto's release prices the 2026 i6 at RMB 249,800, and Xinhua reports a 239,800 yuan introductory price"
-seoTitle: "Li Auto 2026 i6 launch price: RMB 249,800"
-date: 2026-10-29
-publishAt: 2026-10-29T11:00:00Z
-updatedAt: 2026-10-29
+title: >-
+  Li Auto's release prices the 2026 i6 at RMB 249,800, and Xinhua reports a
+  239,800 yuan introductory price
+seoTitle: 'Li Auto 2026 i6 launch price: RMB 249,800'
+date: 2026-10-29T00:00:00.000Z
+publishAt: 2026-10-29T11:00:00.000Z
+updatedAt: 2026-10-29T00:00:00.000Z
 category: Cars
-summary: "Li Auto's English release on 28 October prices the 2026 i6 at RMB 249,800 and says deliveries start within a week. Xinhua and CnEVPost also report a 239,800 yuan introductory price through 30 November."
-description: "Li Auto prices the 2026 i6 at RMB 249,800. Xinhua and CnEVPost also report 239,800 yuan through 30 November."
+summary: >-
+  Li Auto's English release on 28 October prices the 2026 i6 at RMB 249,800 and
+  says deliveries start within a week. Xinhua and CnEVPost also report a 239,800
+  yuan introductory price through 30 November.
+description: >-
+  Li Auto prices the 2026 i6 at RMB 249,800. Xinhua and CnEVPost also report
+  239,800 yuan through 30 November.
 tags:
   - li-auto
   - i6
   - china
 hero:
   src: li-i6-launch-hero
-  alt: "A silver crossover parked on an empty asphalt lot under a cloudy sky, with no badges and no people"
+  alt: >-
+    A silver crossover parked on an empty asphalt lot under a cloudy sky, with
+    no badges and no people
   width: 1200
   height: 675
 images:
   - src: li-i6-launch-port
-    alt: "An open charging-port door on a silver car, showing a plain inlet with no badges or text"
+    alt: >-
+      An open charging-port door on a silver car, showing a plain inlet with no
+      badges or text
     after: 3
     width: 1200
     height: 675
   - src: li-i6-launch-cabin
-    alt: "Empty front seats and a blank dark screen in an unbranded electric SUV cabin, with no people"
+    alt: >-
+      Empty front seats and a blank dark screen in an unbranded electric SUV
+      cabin, with no people
     after: 7
     width: 1200
     height: 675
 sources:
-  - title: "Li Auto Inc. Launches 2026 Li i6, a Pioneering Five-Seat SUV"
-    url: "https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-2026-li-i6-pioneering-five-seat-suv/"
-    publisher: "Li Auto Inc."
-    date: 2026-10-28
-  - title: "2026款理想i6正式发布 售价24.98万元"
-    url: "http://www.news.cn/auto/20261029/0cd717d64411455f874c44e8712584e9/c.html"
-    publisher: "Xinhua"
-    date: 2026-10-29
-  - title: "Li Auto launches 2026 i6 with unchanged starting price, upgraded in-house chip and battery"
-    url: "https://cnevpost.com/2026/10/28/li-auto-launches-2026-i6/"
-    publisher: "CnEVPost"
-    date: 2026-10-28
+  - title: 'Li Auto Inc. Launches 2026 Li i6, a Pioneering Five-Seat SUV'
+    url: >-
+      https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-2026-li-i6-pioneering-five-seat-suv/
+    publisher: Li Auto Inc.
+    date: 2026-10-28T00:00:00.000Z
+    kind: secondary
+  - title: 2026款理想i6正式发布 售价24.98万元
+    url: 'http://www.news.cn/auto/20261029/0cd717d64411455f874c44e8712584e9/c.html'
+    publisher: Xinhua
+    date: 2026-10-29T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Li Auto launches 2026 i6 with unchanged starting price, upgraded in-house
+      chip and battery
+    url: 'https://cnevpost.com/2026/10/28/li-auto-launches-2026-i6/'
+    publisher: CnEVPost
+    date: 2026-10-28T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Li Auto's English press release, dated 28 October 2026, says the company launched the 2026 Li i6 that day. The [release](https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-2026-li-i6-pioneering-five-seat-suv/) calls it a five-seat SUV priced at RMB 249,800 for its standard configuration, with deliveries to commence within a week. It does not print an introductory price, a battery capacity, or a range figure.
 
 [Xinhua](http://www.news.cn/auto/20261029/0cd717d64411455f874c44e8712584e9/c.html), in a story dated 29 October 2026, says the launch was on 28 October, with a national retail price of 249,800 yuan and a first-sale price of 239,800 yuan. It says test drives, orders, and deliveries opened from that day. It says buyers who order before 30 November 2026 can choose, at no extra charge, one of three paints it prices at 6,000 yuan. The English release does not mention that paint offer.

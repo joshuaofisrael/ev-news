@@ -1,38 +1,55 @@
 ---
-title: "BYD is seeking permits to take its Camaçari plant to 600,000 vehicles a year, its Brazil chief told Reuters"
-seoTitle: "BYD seeks permits for 600,000 cars a year in Brazil"
-date: 2026-10-24
-updatedAt: 2026-10-25
+title: >-
+  BYD is seeking permits to take its Camaçari plant to 600,000 vehicles a year,
+  its Brazil chief told Reuters
+seoTitle: 'BYD seeks permits for 600,000 cars a year in Brazil'
+date: 2026-10-24T00:00:00.000Z
+updatedAt: 2026-10-25T00:00:00.000Z
 category: Industry/Business
-summary: "Alexandre Baldy told Reuters that BYD is seeking permits to double annual capacity at its Camaçari, Brazil plant to 600,000 vehicles. He gave no date for that step, and he described a nearer output target of 25,000 vehicles a month by the end of 2026."
-description: "Alexandre Baldy told Reuters that BYD is seeking permits to double its Camaçari plant to 600,000 vehicles a year. He gave no date for that step."
+summary: >-
+  Alexandre Baldy told Reuters that BYD is seeking permits to double annual
+  capacity at its Camaçari, Brazil plant to 600,000 vehicles. He gave no date
+  for that step, and he described a nearer output target of 25,000 vehicles a
+  month by the end of 2026.
+description: >-
+  Alexandre Baldy told Reuters that BYD is seeking permits to double its
+  Camaçari plant to 600,000 vehicles a year. He gave no date for that step.
 tags:
   - byd
   - manufacturing
   - brazil
 hero:
   src: byd-brazil-hero
-  alt: "A long white factory with a sawtooth roof behind palm trees, under a bright sky, with no people and no readable signs"
+  alt: >-
+    A long white factory with a sawtooth roof behind palm trees, under a bright
+    sky, with no people and no readable signs
   width: 1280
   height: 720
 images:
   - src: byd-brazil-welding
-    alt: "An orange robotic arm welding a car body on a factory line, with one worker in a high-visibility vest nearby and no readable badges"
+    alt: >-
+      An orange robotic arm welding a car body on a factory line, with one
+      worker in a high-visibility vest nearby and no readable badges
     after: 2
     width: 1280
     height: 720
   - src: byd-brazil-port
-    alt: "Rows of identical white electric crossovers parked on a dock beside a container ship, with no people and no readable badging"
+    alt: >-
+      Rows of identical white electric crossovers parked on a dock beside a
+      container ship, with no people and no readable badging
     after: 7
     width: 1280
     height: 720
 sources:
-  - title: "China’s BYD plans to double capacity at Brazilian plant"
-    url: "https://www.investing.com/news/stock-market-news/chinas-byd-plans-to-double-capacity-at-brazilian-plant-4968683"
-    publisher: "Reuters, as carried by Investing.com"
-    date: 2026-10-23
+  - title: China’s BYD plans to double capacity at Brazilian plant
+    url: >-
+      https://www.investing.com/news/stock-market-news/chinas-byd-plans-to-double-capacity-at-brazilian-plant-4968683
+    publisher: 'Reuters, as carried by Investing.com'
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 BYD is seeking permits to double annual production capacity at its Brazilian plant to 600,000 vehicles, Reuters reported on 23 October 2026. The [Reuters account carried by Investing.com](https://www.investing.com/news/stock-market-news/chinas-byd-plans-to-double-capacity-at-brazilian-plant-4968683) says the company is nearing completion of its stamping, welding, and paint facilities. The source is an interview with Alexandre Baldy, senior vice president and BYD's top executive in Brazil. This desk did not find a BYD press release stating the permit request. The figures below are what Reuters says Baldy told it.
 
 The plant is in Camaçari, in Bahia. Reuters says BYD opened it on 9 October 2025, on an industrial complex once owned by Ford, and that the opening was a year before this interview. Reuters describes Brazil as South America's largest car market. The factory currently employs about 9,000 people, Baldy said, and the company expects the workforce to grow to about 10,000 by the end of this year.

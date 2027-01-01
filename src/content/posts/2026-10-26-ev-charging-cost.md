@@ -1,64 +1,86 @@
 ---
-title: "What it costs to charge an electric car at home"
-seoTitle: "EV charging cost at home: U.S. and UK prices and speeds"
-date: 2026-10-26
-updatedAt: 2026-10-30
+title: What it costs to charge an electric car at home
+seoTitle: 'EV charging cost at home: U.S. and UK prices and speeds'
+date: 2026-10-26T00:00:00.000Z
+updatedAt: 2026-10-30T00:00:00.000Z
 category: Charging
 news: false
 disclaimer: financial
-summary: "EIA's August 2026 U.S. residential average was 18.16 cents per kWh, and Ofgem's October to December 2026 cap averages 26.32p per kWh in Great Britain. A FuelEconomy.gov example uses 13 cents and $45.50 a month. An Energy Department page puts DC fast charging near 100 to 200 or more miles in 30 minutes."
-description: "Home EV charging costs in the U.S. and UK: EIA's 18.16 cent per kWh August average, Ofgem's 26.32p cap rate, worked examples, and charging speeds."
+summary: >-
+  EIA's August 2026 U.S. residential average was 18.16 cents per kWh, and
+  Ofgem's October to December 2026 cap averages 26.32p per kWh in Great Britain.
+  A FuelEconomy.gov example uses 13 cents and $45.50 a month. An Energy
+  Department page puts DC fast charging near 100 to 200 or more miles in 30
+  minutes.
+description: >-
+  Home EV charging costs in the U.S. and UK: EIA's 18.16 cent per kWh August
+  average, Ofgem's 26.32p cap rate, worked examples, and charging speeds.
 tags:
   - explainer
   - charging
   - electricity-prices
 hero:
   src: charge-cost-hero
-  alt: "A white electric crossover parked beside a wall-mounted charger outside a brick apartment building at dusk, with no people in view"
+  alt: >-
+    A white electric crossover parked beside a wall-mounted charger outside a
+    brick apartment building at dusk, with no people in view
   width: 1280
   height: 720
 images:
   - src: charge-cost-plug
-    alt: "A close view of a charging connector seated in a dark vehicle's charge port, with no people in the frame"
+    alt: >-
+      A close view of a charging connector seated in a dark vehicle's charge
+      port, with no people in the frame
     after: 3
     width: 1280
     height: 720
   - src: charge-cost-wall
-    alt: "Wall-mounted charging units on a brick wall in an outdoor parking area at dusk, with no people in view"
+    alt: >-
+      Wall-mounted charging units on a brick wall in an outdoor parking area at
+      dusk, with no people in view
     after: 7
     width: 1280
     height: 720
 sources:
-  - title: "Electricity Monthly Update, with data for August 2026"
-    url: "https://www.eia.gov/electricity/monthly/update/print-version.php"
-    publisher: "U.S. Energy Information Administration"
-    date: 2026-10-23
-  - title: "Charging Your Plug-in Electric Car"
-    url: "https://www.fueleconomy.gov/feg/charging.shtml"
-    publisher: "FuelEconomy.gov"
-    date: 2026-10-27
-  - title: "Charging Electric Vehicles at Home"
-    url: "https://afdc.energy.gov/fuels/electricity-charging-home"
-    publisher: "Alternative Fuels Data Center, U.S. Department of Energy"
-    date: 2026-10-27
-  - title: "Electric Vehicle Charging Stations"
-    url: "https://afdc.energy.gov/fuels/electricity-stations"
-    publisher: "Alternative Fuels Data Center, U.S. Department of Energy"
-    date: 2026-10-27
-  - title: "Changes to energy price cap between 1 October and 31 December 2026"
-    url: "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026"
-    publisher: "Ofgem"
-    date: 2026-08-26
-  - title: "Energy price cap unit rates and standing charges"
-    url: "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-unit-rates-and-standing-charges"
-    publisher: "Ofgem"
-    date: 2026-10-30
-  - title: "Charging electric vehicles"
-    url: "https://energysavingtrust.org.uk/advice/charging-electric-vehicles/"
-    publisher: "Energy Saving Trust"
-    date: 2026-04-23
+  - title: 'Electricity Monthly Update, with data for August 2026'
+    url: 'https://www.eia.gov/electricity/monthly/update/print-version.php'
+    publisher: U.S. Energy Information Administration
+    date: 2026-10-23T00:00:00.000Z
+    kind: primary
+  - title: Charging Your Plug-in Electric Car
+    url: 'https://www.fueleconomy.gov/feg/charging.shtml'
+    publisher: FuelEconomy.gov
+    date: 2026-10-27T00:00:00.000Z
+    kind: primary
+  - title: Charging Electric Vehicles at Home
+    url: 'https://afdc.energy.gov/fuels/electricity-charging-home'
+    publisher: 'Alternative Fuels Data Center, U.S. Department of Energy'
+    date: 2026-10-27T00:00:00.000Z
+    kind: primary
+  - title: Electric Vehicle Charging Stations
+    url: 'https://afdc.energy.gov/fuels/electricity-stations'
+    publisher: 'Alternative Fuels Data Center, U.S. Department of Energy'
+    date: 2026-10-27T00:00:00.000Z
+    kind: primary
+  - title: Changes to energy price cap between 1 October and 31 December 2026
+    url: >-
+      https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026
+    publisher: Ofgem
+    date: 2026-08-26T00:00:00.000Z
+    kind: secondary
+  - title: Energy price cap unit rates and standing charges
+    url: >-
+      https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-unit-rates-and-standing-charges
+    publisher: Ofgem
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: Charging electric vehicles
+    url: 'https://energysavingtrust.org.uk/advice/charging-electric-vehicles/'
+    publisher: Energy Saving Trust
+    date: 2026-04-23T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 The U.S. Energy Information Administration's [Electricity Monthly Update](https://www.eia.gov/electricity/monthly/update/print-version.php) lists the August 2026 residential retail price at 18.16 cents per kilowatt-hour, 3.4 percent higher than August 2025. The page's release date is 23 October 2026, and the next release date it prints is 24 November 2026. EIA says it does not directly collect retail electricity rates. It calculates average retail revenue per kilowatt-hour from sales revenues and volumes, and it uses that average as a proxy for price.
 
 The same table lists commercial revenue at 14.47 cents per kilowatt-hour in August 2026, up 4.3 percent from a year earlier, and the all-sector average at 14.87 cents, up 5.1 percent. A home bill follows the residential line. On state averages for that month, the update says California, Massachusetts, and Rhode Island had the highest average revenues in the contiguous United States, at 29.02, 26.42, and 25.34 cents per kilowatt-hour. It says North Dakota, Louisiana, and New Mexico had the lowest, at 8.91, 9.86, and 10.08 cents per kilowatt-hour. A household pays its own tariff. The 18.16 cent figure is a national proxy for August 2026.

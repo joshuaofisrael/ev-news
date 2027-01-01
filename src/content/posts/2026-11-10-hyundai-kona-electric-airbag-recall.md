@@ -1,50 +1,58 @@
 ---
-title: Hyundai recalls 29,058 Kona Electric crossovers because airbags may not deploy
+title: 'Hyundai recalls 29,058 Kona Electric crossovers because airbags may not deploy'
 date: '2026-11-10'
 updatedAt: '2026-11-10'
 category: Cars
-summary: First generation Kona Electric models from 2019 to 2023 need a free airbag
+summary: >-
+  First generation Kona Electric models from 2019 to 2023 need a free airbag
   control unit software update at a Hyundai dealer.
-description: First generation Kona Electric models from 2019 to 2023 need a free airbag
+description: >-
+  First generation Kona Electric models from 2019 to 2023 need a free airbag
   control unit software update at a Hyundai dealer.
 tags:
-- hyundai
-- kona-electric
-- recall
-- nhtsa
-- safety
+  - hyundai
+  - kona-electric
+  - recall
+  - nhtsa
+  - safety
 author: EV News Desk
 hero:
   src: hyundai-kona-electric-airbag-recall-hero
-  alt: Mechanic seen from behind working under a lifted unbadged crossover in a service
-    bay
+  alt: >-
+    Mechanic seen from behind working under a lifted unbadged crossover in a
+    service bay
   width: 1280
   height: 720
 images:
-- src: hyundai-kona-electric-airbag-recall-1
-  alt: 'Close crop: Mechanic seen from behind working under a lifted unbadged crossover
-    in a service bay'
-  after: 2
-  width: 1280
-  height: 720
-- src: hyundai-kona-electric-airbag-recall-2
-  alt: 'Wider view: Mechanic seen from behind working under a lifted unbadged crossover
-    in a service bay'
-  after: 4
-  width: 1280
-  height: 720
+  - src: hyundai-kona-electric-airbag-recall-1
+    alt: >-
+      Close crop: Mechanic seen from behind working under a lifted unbadged
+      crossover in a service bay
+    after: 2
+    width: 1280
+    height: 720
+  - src: hyundai-kona-electric-airbag-recall-2
+    alt: >-
+      Wider view: Mechanic seen from behind working under a lifted unbadged
+      crossover in a service bay
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Hyundai Is Recalling Nearly 30,000 Kona EVs Because Their Airbags May Not
-    Deploy
-  url: https://insideevs.com/news/814850/hyundai-kona-electric-airbag-recall/
-  publisher: InsideEVs
-  date: '2026-11-10'
-- title: NHTSA recalls lookup
-  url: https://www.nhtsa.gov/recalls
-  publisher: NHTSA
-  date: '2026-11-10'
+  - title: >-
+      Hyundai Is Recalling Nearly 30,000 Kona EVs Because Their Airbags May Not
+      Deploy
+    url: 'https://insideevs.com/news/814850/hyundai-kona-electric-airbag-recall/'
+    publisher: InsideEVs
+    date: '2026-11-10'
+    kind: secondary
+  - title: NHTSA recalls lookup
+    url: 'https://www.nhtsa.gov/recalls'
+    publisher: NHTSA
+    date: '2026-11-10'
+    kind: primary
+verification: announced
 ---
-
 Hyundai is recalling 29,058 first generation Kona Electric crossovers in the United States because their airbags and seatbelt pretensioners may not work in a crash, [InsideEVs reported](https://insideevs.com/news/814850/hyundai-kona-electric-airbag-recall/) on Monday, citing the recall report filed with the National Highway Traffic Safety Administration.
 
 ## Which cars are affected

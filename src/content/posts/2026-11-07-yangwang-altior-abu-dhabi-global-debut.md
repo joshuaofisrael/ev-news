@@ -4,51 +4,62 @@ date: '2026-11-07'
 updatedAt: '2026-11-07'
 publishAt: '2026-11-07T18:45:00.000Z'
 category: Cars
-summary: Yangwang, BYD's luxury brand, debuted the Altior ultra-luxury electric executive
-  sedan in Abu Dhabi on 7 November 2026, with a 5.6-metre body, coach doors and over
-  1,000 km CLTC range claimed.
-description: BYD Yangwang unveiled the Altior flagship EV sedan in Abu Dhabi on 7
-  November 2026. Reports cite a 5.6 m length, coach doors and a limited edition opening
+summary: >-
+  Yangwang, BYD's luxury brand, debuted the Altior ultra-luxury electric
+  executive sedan in Abu Dhabi on 7 November 2026, with a 5.6-metre body, coach
+  doors and over 1,000 km CLTC range claimed.
+description: >-
+  BYD Yangwang unveiled the Altior flagship EV sedan in Abu Dhabi on 7 November
+  2026. Reports cite a 5.6 m length, coach doors and a limited edition opening
   for pre-order.
 tags:
-- byd
-- yangwang
-- altior
-- luxury-ev
+  - byd
+  - yangwang
+  - altior
+  - luxury-ev
 author: EV News Desk
 hero:
   src: yangwang-altior-abu-dhabi-global-debut-hero
-  alt: Rows of unbadged electric sedans in a wet night dealership lot under tall lights
+  alt: >-
+    Rows of unbadged electric sedans in a wet night dealership lot under tall
+    lights
   width: 1280
   height: 720
 images:
-- src: yangwang-altior-abu-dhabi-global-debut-1
-  alt: 'Close crop: Rows of unbadged electric sedans in a wet night dealership lot
-    under tall lights'
-  after: 2
-  width: 1280
-  height: 720
-- src: yangwang-altior-abu-dhabi-global-debut-2
-  alt: 'Wider view: Rows of unbadged electric sedans in a wet night dealership lot
-    under tall lights'
-  after: 4
-  width: 1280
-  height: 720
+  - src: yangwang-altior-abu-dhabi-global-debut-1
+    alt: >-
+      Close crop: Rows of unbadged electric sedans in a wet night dealership lot
+      under tall lights
+    after: 2
+    width: 1280
+    height: 720
+  - src: yangwang-altior-abu-dhabi-global-debut-2
+    alt: >-
+      Wider view: Rows of unbadged electric sedans in a wet night dealership lot
+      under tall lights
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Newspress on X: Yangwang Altior global debut in Abu Dhabi'
-  url: https://x.com/NewspressTweets/status/2119083000319074629
-  publisher: Newspress on X
-  date: '2026-11-07'
-- title: BYD Yangwang debuts Altior, targeting ultra-luxury executive sedan market
-  url: https://cnevpost.com/2026/11/07/byd-yangwang-debuts-altior/
-  publisher: CnEVPost
-  date: '2026-11-07'
-- title: BYD Yangwang Altior debuts with Rolls-Royce-style coach doors
-  url: https://carnewschina.com/2026/11/07/byd-yangwang-altior-debuts-with-rolls-royce-style-coach-doors-and-5-5-metre-body/
-  publisher: CarNewsChina
-  date: '2026-11-07'
+  - title: 'Newspress on X: Yangwang Altior global debut in Abu Dhabi'
+    url: 'https://x.com/NewspressTweets/status/2119083000319074629'
+    publisher: Newspress on X
+    date: '2026-11-07'
+    kind: secondary
+  - title: 'BYD Yangwang debuts Altior, targeting ultra-luxury executive sedan market'
+    url: 'https://cnevpost.com/2026/11/07/byd-yangwang-debuts-altior/'
+    publisher: CnEVPost
+    date: '2026-11-07'
+    kind: secondary
+  - title: BYD Yangwang Altior debuts with Rolls-Royce-style coach doors
+    url: >-
+      https://carnewschina.com/2026/11/07/byd-yangwang-altior-debuts-with-rolls-royce-style-coach-doors-and-5-5-metre-body/
+    publisher: CarNewsChina
+    date: '2026-11-07'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Yangwang, BYD's luxury brand, unveiled its Altior ultra-luxury executive sedan at a global debut in Abu Dhabi on 7 November 2026.
 
 Newspress [posted the debut line on X](https://x.com/NewspressTweets), tagging BYD Europe:

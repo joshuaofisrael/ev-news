@@ -1,46 +1,65 @@
 ---
-title: "Kelley Blue Book's later third-quarter file puts Rivian at 19,239 U.S. EV sales, second to Tesla, in a market of 262,649"
-seoTitle: "KBB puts Rivian second in U.S. Q3 EV sales"
-date: 2026-10-26
-updatedAt: 2026-10-26
+title: >-
+  Kelley Blue Book's later third-quarter file puts Rivian at 19,239 U.S. EV
+  sales, second to Tesla, in a market of 262,649
+seoTitle: KBB puts Rivian second in U.S. Q3 EV sales
+date: 2026-10-26T00:00:00.000Z
+updatedAt: 2026-10-26T00:00:00.000Z
 category: Industry/Business
-summary: "A Kelley Blue Book file headed estimates as of 13 October 2026 puts U.S. third-quarter EV sales at 262,649, down 39.5 percent, with Rivian at 19,239, up 45.7 percent. An earlier file the day before printed 266,630 battery-electric sales and a fuel-cell-inclusive total of 266,713."
-description: "Kelley Blue Book's 13 October file puts Rivian at 19,239 U.S. EV sales, second to Tesla. The quarter's EV total is 262,649."
+summary: >-
+  A Kelley Blue Book file headed estimates as of 13 October 2026 puts U.S.
+  third-quarter EV sales at 262,649, down 39.5 percent, with Rivian at 19,239,
+  up 45.7 percent. An earlier file the day before printed 266,630
+  battery-electric sales and a fuel-cell-inclusive total of 266,713.
+description: >-
+  Kelley Blue Book's 13 October file puts Rivian at 19,239 U.S. EV sales, second
+  to Tesla. The quarter's EV total is 262,649.
 tags:
   - rivian
   - sales
   - united-states
 hero:
   src: rivian-q3-hero
-  alt: "A dark pickup and a dark sport-utility vehicle parked at a dealership in sunset light, with no readable badges"
+  alt: >-
+    A dark pickup and a dark sport-utility vehicle parked at a dealership in
+    sunset light, with no readable badges
   width: 1280
   height: 720
 images:
   - src: rivian-q3-vans
-    alt: "White delivery vans parked beside depot chargers, with no readable logos"
+    alt: 'White delivery vans parked beside depot chargers, with no readable logos'
     after: 4
     width: 1280
     height: 720
   - src: rivian-q3-charging
-    alt: "Several cars parked at chargers in a shopping-center lot, in daylight, with no readable badges"
+    alt: >-
+      Several cars parked at chargers in a shopping-center lot, in daylight,
+      with no readable badges
     after: 8
     width: 1280
     height: 720
 sources:
-  - title: "Electric Vehicle Sales Report, Q3 2026, estimates as of 10/13/26"
-    url: "https://www.coxautoinc.com/wp-content/uploads/2026/10/Q3-2026-Kelley-Blue-Book-EV-Sales-Report-updated-as-of-10-13-26.pdf"
-    publisher: "Kelley Blue Book, via Cox Automotive"
-    date: 2026-10-13
-  - title: "Electric Vehicle Sales Report, Q3 2026, estimates as of 10/12/26"
-    url: "https://www.coxautoinc.com/wp-content/uploads/2026/10/Q3-2026-Kelley-Blue-Book-EV-Sales-Report-10-12-26.pdf"
-    publisher: "Kelley Blue Book, via Cox Automotive"
-    date: 2026-10-12
-  - title: "EV Sales in the U.S. Continue to Rise: Q3 2026 Hits Highest Volume in a Year"
-    url: "https://www.coxautoinc.com/insights/q3-2026-ev-sales-report-commentary/"
-    publisher: "Cox Automotive"
-    date: 2026-10-12
+  - title: 'Electric Vehicle Sales Report, Q3 2026, estimates as of 10/13/26'
+    url: >-
+      https://www.coxautoinc.com/wp-content/uploads/2026/10/Q3-2026-Kelley-Blue-Book-EV-Sales-Report-updated-as-of-10-13-26.pdf
+    publisher: 'Kelley Blue Book, via Cox Automotive'
+    date: 2026-10-13T00:00:00.000Z
+    kind: secondary
+  - title: 'Electric Vehicle Sales Report, Q3 2026, estimates as of 10/12/26'
+    url: >-
+      https://www.coxautoinc.com/wp-content/uploads/2026/10/Q3-2026-Kelley-Blue-Book-EV-Sales-Report-10-12-26.pdf
+    publisher: 'Kelley Blue Book, via Cox Automotive'
+    date: 2026-10-12T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      EV Sales in the U.S. Continue to Rise: Q3 2026 Hits Highest Volume in a
+      Year
+    url: 'https://www.coxautoinc.com/insights/q3-2026-ev-sales-report-commentary/'
+    publisher: Cox Automotive
+    date: 2026-10-12T00:00:00.000Z
+    kind: secondary
+verification: reported
 ---
-
 Rivian was the second-largest electric-vehicle brand in the United States in the third quarter of 2026, behind Tesla, in the Kelley Blue Book estimates Cox Automotive published. The [file headed estimates as of 13 October 2026](https://www.coxautoinc.com/wp-content/uploads/2026/10/Q3-2026-Kelley-Blue-Book-EV-Sales-Report-updated-as-of-10-13-26.pdf) puts Rivian at 19,239 sales, up 45.7 percent from 13,201 a year earlier, and Tesla at 144,094, down 19.7 percent from 179,525. The same file's battery-electric total is 262,649, down 39.5 percent from 434,279. A separate line that adds fuel-cell vehicles is 262,732, also down 39.5 percent from 434,392. Those are estimates. They are not a government registration report.
 
 An [earlier file, headed estimates as of 12 October](https://www.coxautoinc.com/wp-content/uploads/2026/10/Q3-2026-Kelley-Blue-Book-EV-Sales-Report-10-12-26.pdf), printed a different market total and the same Rivian count. Its battery-electric total was 266,630, down 38.6 percent from the same 434,279. Its fuel-cell-inclusive total was 266,713, also down 38.6 percent. Rivian was 19,239 in that file too, with the same 45.7 percent increase, the same year-to-date 41,009, and the same 26.8 percent year-to-date gain. The brand row that changed is Lexus. The 12 October file lists Lexus at 8,464 in the quarter, up 442.2 percent from 1,561. The 13 October file lists Lexus at 4,483, up 187.2 percent. The gap in the Lexus row is 3,981. The gap in the battery-electric total is also 3,981, and the year-to-date battery-electric total moves from 729,869 to 725,888, the same gap. That comparison is this desk's reading of the two files. Cox does not, in either file, spell out which figure it corrected.

@@ -1,11 +1,17 @@
 ---
-title: "Walmart invests in Base Power and will sell its home batteries in Texas stores"
-seoTitle: "Walmart backs Base Power home batteries in Texas"
-date: 2026-10-31
-updatedAt: 2026-10-31
+title: Walmart invests in Base Power and will sell its home batteries in Texas stores
+seoTitle: Walmart backs Base Power home batteries in Texas
+date: 2026-10-31T00:00:00.000Z
+updatedAt: 2026-10-31T00:00:00.000Z
 category: Batteries
-summary: "Walmart has made an undisclosed strategic investment in Austin-based Base Power and, from November, will let shoppers at participating Texas Walmart and Sam's Club stores sign up for Base's home batteries with 20% off the standard upfront installation fee. Base says it has more than 35,000 members in Texas."
-description: "Walmart backs Base Power and brings 20%-off home battery sign-ups to Texas Walmart and Sam's Club stores from November."
+summary: >-
+  Walmart has made an undisclosed strategic investment in Austin-based Base
+  Power and, from November, will let shoppers at participating Texas Walmart and
+  Sam's Club stores sign up for Base's home batteries with 20% off the standard
+  upfront installation fee. Base says it has more than 35,000 members in Texas.
+description: >-
+  Walmart backs Base Power and brings 20%-off home battery sign-ups to Texas
+  Walmart and Sam's Club stores from November.
 tags:
   - walmart
   - base-power
@@ -14,31 +20,42 @@ tags:
   - energy-storage
 hero:
   src: home-battery-exterior-wall
-  alt: "A plain white home battery cabinet mounted on the side wall of a suburban house next to an electricity meter, with a lawn and no people"
+  alt: >-
+    A plain white home battery cabinet mounted on the side wall of a suburban
+    house next to an electricity meter, with a lawn and no people
   width: 1200
   height: 675
 images:
   - src: retail-store-home-battery-kiosk
-    alt: "A grey sign-up kiosk with a blank screen standing inside the entrance of a large retail store, with rows of shopping carts behind and no people"
+    alt: >-
+      A grey sign-up kiosk with a blank screen standing inside the entrance of a
+      large retail store, with rows of shopping carts behind and no people
     after: 2
     width: 1200
     height: 675
   - src: ionity-bess-cabinets
-    alt: "Four plain gray metal cabinets on a concrete pad, with vents and no labels or people"
+    alt: >-
+      Four plain gray metal cabinets on a concrete pad, with vents and no labels
+      or people
     after: 5
     width: 1200
     height: 675
 sources:
-  - title: "Walmart and Base Power Announce a Strategic Agreement to Bring Affordable Home Backup Power and Energy Savings to Customers"
-    url: "https://corporate.walmart.com/news/2026/10/Walmart-Base-Power-Agreement"
-    publisher: "Walmart"
-    date: 2026-10-30
-  - title: "Walmart Invests in Texas Battery Company Base Power"
-    url: "https://www.marketwatch.com/story/walmart-invests-in-texas-battery-company-base-power-ee7bd5a5"
-    publisher: "MarketWatch"
-    date: 2026-10-30
+  - title: >-
+      Walmart and Base Power Announce a Strategic Agreement to Bring Affordable
+      Home Backup Power and Energy Savings to Customers
+    url: 'https://corporate.walmart.com/news/2026/10/Walmart-Base-Power-Agreement'
+    publisher: Walmart
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+  - title: Walmart Invests in Texas Battery Company Base Power
+    url: >-
+      https://www.marketwatch.com/story/walmart-invests-in-texas-battery-company-base-power-ee7bd5a5
+    publisher: MarketWatch
+    date: 2026-10-30T00:00:00.000Z
+    kind: secondary
+verification: reported
 ---
-
 Walmart has made a strategic investment in Base Power, a Texas home battery company, and will start selling Base's service in its Texas stores in November. Shoppers who sign up through participating Walmart and Sam's Club stores will get 20% off Base's standard upfront installation fee, according to [Walmart's announcement](https://corporate.walmart.com/news/2026/10/Walmart-Base-Power-Agreement) on 30 October. Neither company disclosed the size of the investment.
 
 ## What shoppers in Texas will be offered

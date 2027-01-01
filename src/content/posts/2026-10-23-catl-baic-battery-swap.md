@@ -1,43 +1,58 @@
 ---
-title: "CATL and BAIC sign a battery-swap pact aimed at one million vehicles"
-seoTitle: "CATL and BAIC sign a battery-swap pact"
-date: 2026-10-23
-updatedAt: 2026-10-25
+title: CATL and BAIC sign a battery-swap pact aimed at one million vehicles
+seoTitle: CATL and BAIC sign a battery-swap pact
+date: 2026-10-23T00:00:00.000Z
+updatedAt: 2026-10-25T00:00:00.000Z
 category: Batteries
-summary: "CATL's 22 October statement says BAIC will connect multi-brand models to its chocolate battery-swap ecosystem and that the two companies are pushing toward one million swap vehicles. The statement sets no date for that figure."
-description: "CATL's 22 October statement says BAIC will connect models to its battery-swap network and push toward one million swap vehicles, with no date given."
+summary: >-
+  CATL's 22 October statement says BAIC will connect multi-brand models to its
+  chocolate battery-swap ecosystem and that the two companies are pushing toward
+  one million swap vehicles. The statement sets no date for that figure.
+description: >-
+  CATL's 22 October statement says BAIC will connect models to its battery-swap
+  network and push toward one million swap vehicles, with no date given.
 tags:
   - catl
   - baic
   - battery-swap
 hero:
   src: battery-swap-hero
-  alt: "An electric sedan parked inside a battery-swap station, seen from the side, with no people in the frame"
-  caption: "AI-generated image"
+  alt: >-
+    An electric sedan parked inside a battery-swap station, seen from the side,
+    with no people in the frame
+  caption: AI-generated image
   width: 1280
   height: 720
 images:
   - src: battery-swap-pack
-    alt: "A rectangular battery pack resting on a stand in a clean workshop, with no people in the frame"
-    caption: "AI-generated image"
+    alt: >-
+      A rectangular battery pack resting on a stand in a clean workshop, with no
+      people in the frame
+    caption: AI-generated image
     width: 1280
     height: 720
   - src: battery-swap-bay
-    alt: "The side of an electric sedan above a service platform inside a battery-swap bay, with no people in the frame"
-    caption: "AI-generated image"
+    alt: >-
+      The side of an electric sedan above a service platform inside a
+      battery-swap bay, with no people in the frame
+    caption: AI-generated image
     width: 1280
     height: 720
 sources:
-  - title: "北汽集团与宁德时代达成战略合作，共建百万辆级换电生态"
-    url: "https://www.catl.com/news/10335.html"
-    publisher: "CATL (Contemporary Amperex Technology)"
-    date: 2026-10-22
-  - title: "China's CATL, BAIC target 1 million cars with new battery swap network"
-    url: "https://www.businesstimes.com.sg/international/chinas-catl-baic-target-1-million-cars-new-battery-swap-network"
-    publisher: "The Business Times"
-    date: 2026-10-23
+  - title: 北汽集团与宁德时代达成战略合作，共建百万辆级换电生态
+    url: 'https://www.catl.com/news/10335.html'
+    publisher: CATL (Contemporary Amperex Technology)
+    date: 2026-10-22T00:00:00.000Z
+    kind: primary
+  - title: 'China''s CATL, BAIC target 1 million cars with new battery swap network'
+    url: >-
+      https://www.businesstimes.com.sg/international/chinas-catl-baic-target-1-million-cars-new-battery-swap-network
+    publisher: The Business Times
+    date: 2026-10-23T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 CATL and BAIC Group signed a battery-swap agreement in Beijing on 22 October 2026, and CATL's own statement sets the scale at one million vehicles. The [statement on CATL's site](https://www.catl.com/news/10335.html), dated that day, says the companies will work on vehicle development, supply of swap batteries, the swap network, a battery bank, and new business models, with the stated aim of pushing the business toward shared standards and larger scale. The headline calls the goal a million-vehicle-level swap ecosystem. In the body, CATL says BAIC will bring compatible models from multiple brands into its chocolate battery-swap ecosystem and that the two will sprint toward a target of one million swap vehicles.
 
 [The Business Times](https://www.businesstimes.com.sg/international/chinas-catl-baic-target-1-million-cars-new-battery-swap-network), in a report published on 23 October, describes the same Thursday announcement. It says BAIC will bring compatible models from multiple brands into the network CATL calls Choco-Swap, and that the aim is a system servicing one million vehicles. It also says the companies did not disclose a timeline for that target. CATL's statement, as posted, likewise gives no year, no station count, and no list of model names.

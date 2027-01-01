@@ -1,11 +1,17 @@
 ---
-title: "BYD puts the third-generation Qin Plus DM-i on sale in China from 76,900 yuan"
-seoTitle: "Third-generation BYD Qin Plus DM-i from 76,900 yuan"
-date: 2026-10-27
-updatedAt: 2026-10-27
+title: 'BYD puts the third-generation Qin Plus DM-i on sale in China from 76,900 yuan'
+seoTitle: 'Third-generation BYD Qin Plus DM-i from 76,900 yuan'
+date: 2026-10-27T00:00:00.000Z
+updatedAt: 2026-10-27T00:00:00.000Z
 category: Cars
-summary: "CnEVPost reports that BYD has launched the third-generation Qin Plus DM-i plug-in hybrid in China, with limited-time prices from 76,900 to 97,900 yuan. It lists 16.2 and 24.3 kWh LFP packs, 140 and 220 km of CLTC electric range, a larger body, and optional lidar."
-description: "CnEVPost says BYD's third-generation Qin Plus DM-i starts at 76,900 yuan in China, with 16.2 and 24.3 kWh packs and up to 220 km CLTC."
+summary: >-
+  CnEVPost reports that BYD has launched the third-generation Qin Plus DM-i
+  plug-in hybrid in China, with limited-time prices from 76,900 to 97,900 yuan.
+  It lists 16.2 and 24.3 kWh LFP packs, 140 and 220 km of CLTC electric range, a
+  larger body, and optional lidar.
+description: >-
+  CnEVPost says BYD's third-generation Qin Plus DM-i starts at 76,900 yuan in
+  China, with 16.2 and 24.3 kWh packs and up to 220 km CLTC.
 tags:
   - byd
   - qin-plus
@@ -13,31 +19,42 @@ tags:
   - china
 hero:
   src: qin-plus-hero
-  alt: "A light-blue fastback sedan parked outside a glass dealership at dusk, with no readable badges"
+  alt: >-
+    A light-blue fastback sedan parked outside a glass dealership at dusk, with
+    no readable badges
   width: 1280
   height: 720
 images:
   - src: qin-plus-charging
-    alt: "A silver sedan plugged into a wall-mounted charger beside a white garage door"
+    alt: >-
+      A silver sedan plugged into a wall-mounted charger beside a white garage
+      door
     after: 4
     width: 1280
     height: 720
   - src: qin-plus-cabin
-    alt: "A car dashboard with a wide touchscreen showing abstract blue graphics, and empty front seats"
+    alt: >-
+      A car dashboard with a wide touchscreen showing abstract blue graphics,
+      and empty front seats
     after: 8
     width: 1280
     height: 720
 sources:
-  - title: "BYD launches third-gen Qin Plus DM-i with larger body and longer electric range"
-    url: "https://cnevpost.com/2026/10/27/byd-launches-3rd-gen-qin-plus-dm-i/"
-    publisher: "CnEVPost"
-    date: 2026-10-27
-  - title: "2026款秦PLUS DM-i"
-    url: "https://www.byd.com/cn/dynasty-home/models/qin/26-qin-plus-dm-i"
-    publisher: "BYD"
-    date: 2026-10-27
+  - title: >-
+      BYD launches third-gen Qin Plus DM-i with larger body and longer electric
+      range
+    url: 'https://cnevpost.com/2026/10/27/byd-launches-3rd-gen-qin-plus-dm-i/'
+    publisher: CnEVPost
+    date: 2026-10-27T00:00:00.000Z
+    kind: secondary
+  - title: 2026款秦PLUS DM-i
+    url: 'https://www.byd.com/cn/dynasty-home/models/qin/26-qin-plus-dm-i'
+    publisher: BYD
+    date: 2026-10-27T00:00:00.000Z
+    kind: primary
+verification: announced
+disclaimer: financial
 ---
-
 BYD has launched the third-generation Qin Plus DM-i plug-in hybrid sedan in China, [CnEVPost reported](https://cnevpost.com/2026/10/27/byd-launches-3rd-gen-qin-plus-dm-i/) on 27 October 2026. The story, by Lei Kang, says the car went on sale on Tuesday in three variants. Limited-time prices run from 76,900 yuan, which CnEVPost converts to $11,450, to 97,900 yuan. Official guide prices run from 79,900 yuan to 100,900 yuan. CnEVPost prints the conversion rate as 6.7171 yuan to the dollar.
 
 The prices and the battery, range, and size figures below are CnEVPost's account of the launch. [BYD's China page for the 2026 Qin Plus DM-i](https://www.byd.com/cn/dynasty-home/models/qin/26-qin-plus-dm-i) was online when this desk opened it on 27 October. The page shows no publication date, so that date is the day the URL was recorded. The text that loaded was the model name and a customer-service line. It did not print prices, battery sizes, or range. This story does not treat that page as confirmation of the specification table.

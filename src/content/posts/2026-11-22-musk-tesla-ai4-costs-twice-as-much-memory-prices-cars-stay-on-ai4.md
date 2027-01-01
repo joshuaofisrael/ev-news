@@ -1,48 +1,66 @@
 ---
-title: Musk says the computer in every new Tesla now costs twice as much, and cars are not getting the next chip
+title: >-
+  Musk says the computer in every new Tesla now costs twice as much, and cars
+  are not getting the next chip
 date: '2026-11-22T14:05:00.000Z'
 updatedAt: '2026-11-22T14:05:00.000Z'
 category: Cars
-summary: Elon Musk says Tesla's AI4 self-driving computer now costs twice as much because of higher memory and storage prices. In a separate reply, he said the next-generation AI5 chip is going to Optimus and that cars will remain on AI4.
-description: Elon Musk says Tesla's AI4 self-driving computer now costs twice as much because of higher memory and storage prices. In a separate reply, he said the next-generation AI5 chip is going to Optimus and that cars will remain on AI4.
+summary: >-
+  Elon Musk says Tesla's AI4 self-driving computer now costs twice as much
+  because of higher memory and storage prices. In a separate reply, he said the
+  next-generation AI5 chip is going to Optimus and that cars will remain on AI4.
+description: >-
+  Elon Musk says Tesla's AI4 self-driving computer now costs twice as much
+  because of higher memory and storage prices. In a separate reply, he said the
+  next-generation AI5 chip is going to Optimus and that cars will remain on AI4.
 tags:
-- tesla
-- ai4
-- hardware
-- elon-musk
-- fsd
+  - tesla
+  - ai4
+  - hardware
+  - elon-musk
+  - fsd
 author: EV News Desk
 hero:
   src: musk-tesla-ai4-costs-twice-as-much-memory-prices-cars-stay-on-ai4-hero
-  alt: Macro close-up of a processor chip on a green circuit board, no people, logos or readable text
+  alt: >-
+    Macro close-up of a processor chip on a green circuit board, no people,
+    logos or readable text
   width: 1280
   height: 720
 images:
-- src: musk-tesla-ai4-costs-twice-as-much-memory-prices-cars-stay-on-ai4-1
-  alt: 'Close crop: Macro close-up of a processor chip on a green circuit board, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: musk-tesla-ai4-costs-twice-as-much-memory-prices-cars-stay-on-ai4-2
-  alt: 'Wider view: Macro close-up of a processor chip on a green circuit board, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: musk-tesla-ai4-costs-twice-as-much-memory-prices-cars-stay-on-ai4-1
+    alt: >-
+      Close crop: Macro close-up of a processor chip on a green circuit board,
+      no people, logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: musk-tesla-ai4-costs-twice-as-much-memory-prices-cars-stay-on-ai4-2
+    alt: >-
+      Wider view: Macro close-up of a processor chip on a green circuit board,
+      no people, logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Elon Musk on X: It''s going to Optimus. Cars will remain at AI4'
-  url: https://x.com/elonmusk/status/2124475458150334900
-  publisher: Elon Musk on X
-  date: '2026-11-22'
-- title: 'Tesla Owners on X: Musk says AI5 is going to Optimus'
-  url: https://x.com/TeslaZoa/status/2124483169919611165
-  publisher: X post
-  date: '2026-11-22'
-- title: Tesla's AI4 Computer Now Costs Twice as Much, Musk Says
-  url: https://teslanorth.com/2026/11/22/tesla-ai4-computer-costs-double/
-  publisher: TeslaNorth
-  date: '2026-11-22'
+  - title: 'Elon Musk on X: It''s going to Optimus. Cars will remain at AI4'
+    url: 'https://x.com/elonmusk/status/2124475458150334900'
+    publisher: Elon Musk on X
+    date: '2026-11-22'
+    kind: secondary
+  - title: 'Tesla Owners on X: Musk says AI5 is going to Optimus'
+    url: 'https://x.com/TeslaZoa/status/2124483169919611165'
+    publisher: X post
+    date: '2026-11-22'
+    kind: secondary
+  - title: 'Tesla''s AI4 Computer Now Costs Twice as Much, Musk Says'
+    url: 'https://teslanorth.com/2026/11/22/tesla-ai4-computer-costs-double/'
+    publisher: TeslaNorth
+    date: '2026-11-22'
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 The chip shortage hitting the AI industry has reached Tesla's cars. "AI4 costs twice as much now due to memory and storage price hikes," Elon Musk wrote on X on Sunday, [according to TeslaNorth](https://teslanorth.com/2026/11/22/tesla-ai4-computer-costs-double/).
 
 He also answered the question many owners have been asking about the next chip. "It's going to Optimus. Cars will remain at AI4. That's enough to solve superhuman driving," [Musk posted](https://x.com/elonmusk/status/2124475458150334900), replying to a driver who asked when AI5 would reach new cars.

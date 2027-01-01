@@ -1,36 +1,48 @@
 ---
-title: "Thailand Approves Higher Excise Tax on Imported EVs"
-date: 2026-11-03
-updatedAt: 2026-11-03
+title: Thailand Approves Higher Excise Tax on Imported EVs
+date: 2026-11-03T00:00:00.000Z
+updatedAt: 2026-11-03T00:00:00.000Z
 category: Cars
-summary: "Thailand’s cabinet approved higher excise-tax rates for imported battery-electric and range-extended vehicles."
-description: "Thailand’s cabinet approved higher excise-tax rates for imported battery-electric and range-extended vehicles."
+summary: >-
+  Thailand’s cabinet approved higher excise-tax rates for imported
+  battery-electric and range-extended vehicles.
+description: >-
+  Thailand’s cabinet approved higher excise-tax rates for imported
+  battery-electric and range-extended vehicles.
 tags:
   - thailand
   - ev-sales
 hero:
   src: thailand-imported-ev-excise-tax-november-2026-hero
-  alt: "A grey electric SUV plugged into a kerbside charger on a palm-lined street in warm afternoon light"
+  alt: >-
+    A grey electric SUV plugged into a kerbside charger on a palm-lined street
+    in warm afternoon light
   width: 1280
   height: 720
 images:
   - src: thailand-imported-ev-excise-tax-november-2026-1
-    alt: "Close crop: a grey electric SUV plugged into a kerbside charger on a palm-lined street in warm afternoon light"
+    alt: >-
+      Close crop: a grey electric SUV plugged into a kerbside charger on a
+      palm-lined street in warm afternoon light
     after: 2
     width: 1280
     height: 720
   - src: thailand-imported-ev-excise-tax-november-2026-2
-    alt: "Close crop: a grey electric SUV plugged into a kerbside charger on a palm-lined street in warm afternoon light"
+    alt: >-
+      Close crop: a grey electric SUV plugged into a kerbside charger on a
+      palm-lined street in warm afternoon light
     after: 5
     width: 1280
     height: 720
 sources:
-  - title: "The Nation Thailand report"
-    url: "https://www.nationthailand.com/business/automobile/40073061"
-    publisher: "The Nation Thailand"
-    date: 2026-11-03
+  - title: The Nation Thailand report
+    url: 'https://www.nationthailand.com/business/automobile/40073061'
+    publisher: The Nation Thailand
+    date: 2026-11-03T00:00:00.000Z
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Thailand’s cabinet agreed on November 3 to raise excise tax on imported battery-electric vehicles from 10% to 35%, according to [The Nation Thailand](https://www.nationthailand.com/business/automobile/40073061). The rate for imported range-extended electric vehicles is set to rise from 15% to 35%. The report says import quotas and implementation details remain important issues. The headline tax-rate increase does not automatically translate into the same percentage change in showroom prices.
 
 The decision is consequential for manufacturers choosing between importing finished cars and investing in local production. Buyers may face different prices depending on how taxes interact with existing incentives, manufacturer pricing and inventory. The policy also illustrates how governments can support electrification while pursuing industrial goals that favor domestic assembly and supply chains.

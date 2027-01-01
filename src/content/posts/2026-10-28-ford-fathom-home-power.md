@@ -1,11 +1,17 @@
 ---
-title: "Ford says the 2027 Fathom can power a home without a wall inverter"
-seoTitle: "Ford says the 2027 Fathom can power a home"
-date: 2026-10-28
-updatedAt: 2026-10-28
+title: Ford says the 2027 Fathom can power a home without a wall inverter
+seoTitle: Ford says the 2027 Fathom can power a home
+date: 2026-10-28T00:00:00.000Z
+updatedAt: 2026-10-28T00:00:00.000Z
 category: Charging
-summary: "Ford says the 2027 Fathom starts at $28,350 and can send over a projected 10 kW of AC power to a home without a wall-mounted inverter. TechCrunch and The Verge print different hardware prices, and Ford has not set a final dollar price in its own post."
-description: "Ford says the 2027 Fathom starts at $28,350 and can power a home without a wall inverter. Hardware prices still differ."
+summary: >-
+  Ford says the 2027 Fathom starts at $28,350 and can send over a projected 10
+  kW of AC power to a home without a wall-mounted inverter. TechCrunch and The
+  Verge print different hardware prices, and Ford has not set a final dollar
+  price in its own post.
+description: >-
+  Ford says the 2027 Fathom starts at $28,350 and can power a home without a
+  wall inverter. Hardware prices still differ.
 tags:
   - ford
   - fathom
@@ -13,35 +19,50 @@ tags:
   - home-charging
 hero:
   src: ford-fathom-hero
-  alt: "A dark green pickup truck plugged into a plain wall unit inside a residential garage, with no badges and no people"
+  alt: >-
+    A dark green pickup truck plugged into a plain wall unit inside a
+    residential garage, with no badges and no people
   width: 1200
   height: 675
 images:
   - src: ford-fathom-panel
-    alt: "An open residential electrical panel with blank breakers and a thick black cable, with no readable labels"
+    alt: >-
+      An open residential electrical panel with blank breakers and a thick black
+      cable, with no readable labels
     after: 4
     width: 1200
     height: 675
   - src: ford-fathom-lamp
-    alt: "A dark garage at night with a pickup in the doorway and one work lamp lit on a bench, with no people"
+    alt: >-
+      A dark garage at night with a pickup in the doorway and one work lamp lit
+      on a bench, with no people
     after: 8
     width: 1200
     height: 675
 sources:
-  - title: "Your Truck Can Power Your Home. Ford Fathom Makes It More Affordable."
-    url: "https://www.fromtheroad.ford.com/us/en/articles/2026/fathom-ev-bidirectional-home-power"
-    publisher: "Ford, From the Road"
-    date: 2026-10-27
-  - title: "Ford Fathom will be the cheapest American EV capable of powering a house"
-    url: "https://techcrunch.com/2026/10/27/ford-fathom-will-be-the-cheapest-american-ev-capable-of-powering-a-house/"
-    publisher: "TechCrunch"
-    date: 2026-10-27
-  - title: "Ford's sub-$30K electric truck puts the home backup inverter right inside the vehicle"
-    url: "https://www.theverge.com/transportation/1018784/ford-fathom-bidirectional-charging-inverter-power-station-cost"
-    publisher: "The Verge"
-    date: 2026-10-27
+  - title: Your Truck Can Power Your Home. Ford Fathom Makes It More Affordable.
+    url: >-
+      https://www.fromtheroad.ford.com/us/en/articles/2026/fathom-ev-bidirectional-home-power
+    publisher: 'Ford, From the Road'
+    date: 2026-10-27T00:00:00.000Z
+    kind: primary
+  - title: Ford Fathom will be the cheapest American EV capable of powering a house
+    url: >-
+      https://techcrunch.com/2026/10/27/ford-fathom-will-be-the-cheapest-american-ev-capable-of-powering-a-house/
+    publisher: TechCrunch
+    date: 2026-10-27T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Ford's sub-$30K electric truck puts the home backup inverter right inside
+      the vehicle
+    url: >-
+      https://www.theverge.com/transportation/1018784/ford-fathom-bidirectional-charging-inverter-power-station-cost
+    publisher: The Verge
+    date: 2026-10-27T00:00:00.000Z
+    kind: secondary
+verification: confirmed
+disclaimer: financial
 ---
-
 Ford says the 2027 Fathom electric truck will be able to send power into a house without a separate wall-mounted inverter. In a [From the Road post](https://www.fromtheroad.ford.com/us/en/articles/2026/fathom-ev-bidirectional-home-power) dated 27 October 2026, Ford says the truck starts at an MSRP of $28,350 and can supply over a projected 10 kW of alternating-current power to a home. Ford says the truck will be available in 2027.
 
 The post describes bidirectional power as electricity that can flow both ways. Ford says the vehicle takes power in to charge its battery and can send that power back to the home. Ford says electric-vehicle batteries store power as direct current, homes use alternating current, and converting between the two has usually required external equipment such as a home inverter. Ford says that cost has kept the technology with premium vehicles and early adopters.

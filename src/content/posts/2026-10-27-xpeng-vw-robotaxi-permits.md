@@ -1,11 +1,20 @@
 ---
-title: "Xpeng has a Guangzhou robotaxi demonstration permit; Volkswagen Group China has an L3 test licence in Hefei"
-seoTitle: "Xpeng robotaxi permit in Guangzhou, VW L3 licence in Hefei"
-date: 2026-10-27
-updatedAt: 2026-10-27
+title: >-
+  Xpeng has a Guangzhou robotaxi demonstration permit; Volkswagen Group China
+  has an L3 test licence in Hefei
+seoTitle: 'Xpeng robotaxi permit in Guangzhou, VW L3 licence in Hefei'
+date: 2026-10-27T00:00:00.000Z
+updatedAt: 2026-10-27T00:00:00.000Z
 category: Industry/Business
-summary: "Xpeng says Guangzhou has cleared citywide Level 4 robotaxi demonstration operations for its Yoyo service, with invitation codes in the first phase. The South China Morning Post describes that licence as one that allows paying passengers. Volkswagen Group China says it has a Level 3 road-test licence in Hefei."
-description: "Xpeng says Guangzhou cleared citywide robotaxi demonstrations. The Post says the licence allows paying passengers. VW reports an L3 test licence in Hefei."
+summary: >-
+  Xpeng says Guangzhou has cleared citywide Level 4 robotaxi demonstration
+  operations for its Yoyo service, with invitation codes in the first phase. The
+  South China Morning Post describes that licence as one that allows paying
+  passengers. Volkswagen Group China says it has a Level 3 road-test licence in
+  Hefei.
+description: >-
+  Xpeng says Guangzhou cleared citywide robotaxi demonstrations. The Post says
+  the licence allows paying passengers. VW reports an L3 test licence in Hefei.
 tags:
   - xpeng
   - volkswagen
@@ -13,43 +22,61 @@ tags:
   - china
 hero:
   src: xpeng-robotaxi-hero
-  alt: "A white minivan with a roof sensor pod on a palm-lined boulevard at dusk, with empty lanes and no readable badges"
+  alt: >-
+    A white minivan with a roof sensor pod on a palm-lined boulevard at dusk,
+    with empty lanes and no readable badges
   width: 1280
   height: 720
 images:
   - src: xpeng-robotaxi-lidar
-    alt: "A roof sensor pod with several cameras on a white vehicle, seen from above against palm trees"
+    alt: >-
+      A roof sensor pod with several cameras on a white vehicle, seen from above
+      against palm trees
     after: 4
     width: 1280
     height: 720
   - src: xpeng-robotaxi-cabin
-    alt: "Empty front seats in a minivan, with a wide screen showing a street map and no one at the wheel"
+    alt: >-
+      Empty front seats in a minivan, with a wide screen showing a street map
+      and no one at the wheel
     after: 8
     width: 1280
     height: 720
 sources:
-  - title: "XPENG Robotaxi Granted L4 Demonstration Operation Qualification in Guangzhou, Accelerating Physical AI Commercialization"
-    url: "https://www.xpeng.com/pressroom/news/01a1780feba5a12024aa8a02829e04fd"
-    publisher: "XPeng"
-    date: 2026-10-26
-  - title: "小鹏Robotaxi获批L4级示范运营资质，物理AI商业化再进一步"
-    url: "https://www.xiaopeng.com/news/company_news/5605.html"
-    publisher: "XPeng"
-    date: 2026-10-26
-  - title: "Xpeng wins Guangzhou robotaxi trial approval in step toward public service"
-    url: "https://cnevpost.com/2026/10/26/xpeng-wins-guangzhou-robotaxi-trial-approval/"
-    publisher: "CnEVPost"
-    date: 2026-10-26
-  - title: "China grants permits to VW joint venture and Xpeng as autonomous driving race intensifies"
-    url: "https://www.scmp.com/business/china-evs/article/3372153/china-grants-permits-vw-joint-venture-xpeng-autonomous-driving-race-intensifies"
-    publisher: "South China Morning Post"
-    date: 2026-10-27
-  - title: "大众汽车集团（中国）在合肥获得L3级自动驾驶道路测试牌照 目标于2027年实现L3技术就绪"
-    url: "https://www.volkswagengroupchina.com.cn/news/Detail?ArticleID=D667898FCB8A4FC5934B10A7A4C4E738"
-    publisher: "Volkswagen Group China"
-    date: 2026-10-26
+  - title: >-
+      XPENG Robotaxi Granted L4 Demonstration Operation Qualification in
+      Guangzhou, Accelerating Physical AI Commercialization
+    url: 'https://www.xpeng.com/pressroom/news/01a1780feba5a12024aa8a02829e04fd'
+    publisher: XPeng
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+  - title: 小鹏Robotaxi获批L4级示范运营资质，物理AI商业化再进一步
+    url: 'https://www.xiaopeng.com/news/company_news/5605.html'
+    publisher: XPeng
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+  - title: Xpeng wins Guangzhou robotaxi trial approval in step toward public service
+    url: >-
+      https://cnevpost.com/2026/10/26/xpeng-wins-guangzhou-robotaxi-trial-approval/
+    publisher: CnEVPost
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      China grants permits to VW joint venture and Xpeng as autonomous driving
+      race intensifies
+    url: >-
+      https://www.scmp.com/business/china-evs/article/3372153/china-grants-permits-vw-joint-venture-xpeng-autonomous-driving-race-intensifies
+    publisher: South China Morning Post
+    date: 2026-10-27T00:00:00.000Z
+    kind: secondary
+  - title: 大众汽车集团（中国）在合肥获得L3级自动驾驶道路测试牌照 目标于2027年实现L3技术就绪
+    url: >-
+      https://www.volkswagengroupchina.com.cn/news/Detail?ArticleID=D667898FCB8A4FC5934B10A7A4C4E738
+    publisher: Volkswagen Group China
+    date: 2026-10-26T00:00:00.000Z
+    kind: secondary
+verification: announced
 ---
-
 Xpeng says Guangzhou has approved it for citywide Level 4 robotaxi demonstration operations. The [South China Morning Post](https://www.scmp.com/business/china-evs/article/3372153/china-grants-permits-vw-joint-venture-xpeng-autonomous-driving-race-intensifies) describes that licence as one that allows the robotaxis to carry paying passengers. Xpeng's own notices do not use that phrase. They say the first phase still opens through invitation codes. Separately, [Volkswagen Group China](https://www.volkswagengroupchina.com.cn/news/Detail?ArticleID=D667898FCB8A4FC5934B10A7A4C4E738) says it has received a Level 3 autonomous-driving road-test licence in Hefei and has started testing.
 
 The permissions are different. Xpeng's is a robotaxi demonstration qualification in Guangzhou. Volkswagen Group China's notice is a Level 3 road-test licence in Hefei, with a stated aim of Level 3 technical readiness in 2027. The Post's 27 October story reports them together. This desk keeps each wording separate.

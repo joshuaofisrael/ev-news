@@ -1,40 +1,55 @@
 ---
-title: Polestar 4 owners get Vehicle-to-Load, Camping mode and Android 15 in the biggest update yet
+title: >-
+  Polestar 4 owners get Vehicle-to-Load, Camping mode and Android 15 in the
+  biggest update yet
 date: '2026-11-19T14:10:00.000Z'
 updatedAt: '2026-11-19T14:10:00.000Z'
 category: Cars
-summary: The free P4.3.0 over-the-air update adds up to 3.3 kW of Vehicle-to-Load power, Camping and Valet modes and an Android phone key. Vehicle-to-Load will not be offered in the US, Canada or South Korea.
-description: The free P4.3.0 over-the-air update adds up to 3.3 kW of Vehicle-to-Load power, Camping and Valet modes and an Android phone key. Vehicle-to-Load will not be offered in the US, Canada or South Korea.
+summary: >-
+  The free P4.3.0 over-the-air update adds up to 3.3 kW of Vehicle-to-Load
+  power, Camping and Valet modes and an Android phone key. Vehicle-to-Load will
+  not be offered in the US, Canada or South Korea.
+description: >-
+  The free P4.3.0 over-the-air update adds up to 3.3 kW of Vehicle-to-Load
+  power, Camping and Valet modes and an Android phone key. Vehicle-to-Load will
+  not be offered in the US, Canada or South Korea.
 tags:
-- polestar
-- polestar-4
-- ota-update
-- vehicle-to-load
-- software
+  - polestar
+  - polestar-4
+  - ota-update
+  - vehicle-to-load
+  - software
 author: EV News Desk
 hero:
   src: polestar-4-p4-3-0-update-vehicle-to-load-camping-mode-android-15-hero
-  alt: Unbadged electric SUV on a coastal road at golden hour, no people, logos or readable text
+  alt: >-
+    Unbadged electric SUV on a coastal road at golden hour, no people, logos or
+    readable text
   width: 1280
   height: 720
 images:
-- src: polestar-4-p4-3-0-update-vehicle-to-load-camping-mode-android-15-1
-  alt: 'Close crop: Unbadged electric SUV on a coastal road at golden hour, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: polestar-4-p4-3-0-update-vehicle-to-load-camping-mode-android-15-2
-  alt: 'Wider view: Unbadged electric SUV on a coastal road at golden hour, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: polestar-4-p4-3-0-update-vehicle-to-load-camping-mode-android-15-1
+    alt: >-
+      Close crop: Unbadged electric SUV on a coastal road at golden hour, no
+      people, logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: polestar-4-p4-3-0-update-vehicle-to-load-camping-mode-android-15-2
+    alt: >-
+      Wider view: Unbadged electric SUV on a coastal road at golden hour, no
+      people, logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Polestar 4 update adds Android 15, Vehicle-to-Load, digital key
-  url: https://theevreport.com/polestar-4-ota-update-android-15-vehicle-to-load
-  publisher: The EV Report
-  date: '2026-11-18'
+  - title: 'Polestar 4 update adds Android 15, Vehicle-to-Load, digital key'
+    url: 'https://theevreport.com/polestar-4-ota-update-android-15-vehicle-to-load'
+    publisher: The EV Report
+    date: '2026-11-18'
+    kind: secondary
+verification: reported
 ---
-
 Polestar is sending its P4.3.0 over-the-air update to every Polestar 4, adding Vehicle-to-Load (V2L) power, a Camping mode, a Valet mode and Android Automotive OS 15, [The EV Report says](https://theevreport.com/polestar-4-ota-update-android-15-vehicle-to-load), citing Polestar's 18 November announcement. Polestar UK managing director Matt Galvin called it the company's biggest over-the-air software release.
 
 ## Power out of the battery

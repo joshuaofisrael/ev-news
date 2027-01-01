@@ -1,47 +1,69 @@
 ---
-title: Tesla invites select buyers to order a Cybercab for personal use at $29,990, plus a required $299 a month
+title: >-
+  Tesla invites select buyers to order a Cybercab for personal use at $29,990,
+  plus a required $299 a month
 date: '2026-11-15T14:00:00.000Z'
 updatedAt: '2026-11-15T14:00:00.000Z'
 category: Cars
-summary: The steering-wheel-free two-seater can be ordered by invitation with a $1,000 deposit and estimated December delivery in Austin, but it only operates inside Tesla's Robotaxi service areas and needs an Autonomy Subscription to move.
-description: The steering-wheel-free two-seater can be ordered by invitation with a $1,000 deposit and estimated December delivery in Austin, but it only operates inside Tesla's Robotaxi service areas and needs an Autonomy Subscription to move.
+summary: >-
+  The steering-wheel-free two-seater can be ordered by invitation with a $1,000
+  deposit and estimated December delivery in Austin, but it only operates inside
+  Tesla's Robotaxi service areas and needs an Autonomy Subscription to move.
+description: >-
+  The steering-wheel-free two-seater can be ordered by invitation with a $1,000
+  deposit and estimated December delivery in Austin, but it only operates inside
+  Tesla's Robotaxi service areas and needs an Autonomy Subscription to move.
 tags:
-- tesla
-- cybercab
-- robotaxi
-- autonomous
+  - tesla
+  - cybercab
+  - robotaxi
+  - autonomous
 author: EV News Desk
 hero:
   src: tesla-cybercab-personal-orders-29990-299-subscription-hero
-  alt: Home wall EV charger glowing at night under a porch light, no logos or readable text
+  alt: >-
+    Home wall EV charger glowing at night under a porch light, no logos or
+    readable text
   width: 1280
   height: 720
 images:
-- src: tesla-cybercab-personal-orders-29990-299-subscription-1
-  alt: 'Close crop: Home wall EV charger glowing at night under a porch light, no logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: tesla-cybercab-personal-orders-29990-299-subscription-2
-  alt: 'Wider view: Home wall EV charger glowing at night under a porch light, no logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: tesla-cybercab-personal-orders-29990-299-subscription-1
+    alt: >-
+      Close crop: Home wall EV charger glowing at night under a porch light, no
+      logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: tesla-cybercab-personal-orders-29990-299-subscription-2
+    alt: >-
+      Wider view: Home wall EV charger glowing at night under a porch light, no
+      logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Tesla Opens $29,990 Cybercab Orders For 'Select Customers'
-  url: https://insideevs.com/news/815473/tesla-cybercab-pricing-sales-announced/
-  publisher: InsideEVs
-  date: '2026-11-13'
-- title: Tesla Cybercab orders open at $29,990 + $299/mo, only in Robotaxi zones
-  url: https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/
-  publisher: Electrek
-  date: '2026-11-13'
-- title: Tesla opens Cybercab pre-orders 'for personal use,' with geo restrictions and a $299 monthly fee
-  url: https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/
-  publisher: TechCrunch
-  date: '2026-11-14'
+  - title: 'Tesla Opens $29,990 Cybercab Orders For ''Select Customers'''
+    url: 'https://insideevs.com/news/815473/tesla-cybercab-pricing-sales-announced/'
+    publisher: InsideEVs
+    date: '2026-11-13'
+    kind: secondary
+  - title: 'Tesla Cybercab orders open at $29,990 + $299/mo, only in Robotaxi zones'
+    url: >-
+      https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/
+    publisher: Electrek
+    date: '2026-11-13'
+    kind: secondary
+  - title: >-
+      Tesla opens Cybercab pre-orders 'for personal use,' with geo restrictions
+      and a $299 monthly fee
+    url: >-
+      https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/
+    publisher: TechCrunch
+    date: '2026-11-14'
+    kind: secondary
+verification: announced
+disclaimer: financial
 ---
-
 Tesla has started selling its Cybercab to individuals, at least by invitation. The company's Robotaxi account said on Friday that "select customers" are being invited to buy the two-seater for personal use, [InsideEVs reports](https://insideevs.com/news/815473/tesla-cybercab-pricing-sales-announced/), and that initial availability is limited.
 
 ## The price and the catch

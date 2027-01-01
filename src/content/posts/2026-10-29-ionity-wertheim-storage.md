@@ -1,39 +1,54 @@
 ---
-title: "Ionity tells electrive a battery system is running at Wertheim, with about 50 more planned for 2027"
-seoTitle: "Ionity's first site battery runs at Wertheim"
-date: 2026-10-29
-publishAt: 2026-10-29T15:00:00Z
-updatedAt: 2026-10-29
+title: >-
+  Ionity tells electrive a battery system is running at Wertheim, with about 50
+  more planned for 2027
+seoTitle: Ionity's first site battery runs at Wertheim
+date: 2026-10-29T00:00:00.000Z
+publishAt: 2026-10-29T15:00:00.000Z
+updatedAt: 2026-10-29T00:00:00.000Z
 category: Charging
-summary: "electrive reported on 27 October that Ionity's first site battery, in Wertheim, had been running for a few days. Ionity described about 50 systems and more than 20 megawatt-hours in 2027."
-description: "electrive says Ionity's first site battery is running in Wertheim, with about 50 systems planned for 2027."
+summary: >-
+  electrive reported on 27 October that Ionity's first site battery, in
+  Wertheim, had been running for a few days. Ionity described about 50 systems
+  and more than 20 megawatt-hours in 2027.
+description: >-
+  electrive says Ionity's first site battery is running in Wertheim, with about
+  50 systems planned for 2027.
 tags:
   - ionity
   - charging
   - germany
 hero:
   src: ionity-bess-hero
-  alt: "White charging posts and gray outdoor cabinets beside a wet highway lot, with no logos and no people"
+  alt: >-
+    White charging posts and gray outdoor cabinets beside a wet highway lot,
+    with no logos and no people
   width: 1200
   height: 675
 images:
   - src: ionity-bess-cabinets
-    alt: "Four plain gray metal cabinets on a concrete pad, with vents and no labels or people"
+    alt: >-
+      Four plain gray metal cabinets on a concrete pad, with vents and no labels
+      or people
     after: 3
     width: 1200
     height: 675
   - src: ionity-bess-stall
-    alt: "A white charging pedestal with a holstered black cable on wet asphalt, screen blank, with no logos or people"
+    alt: >-
+      A white charging pedestal with a holstered black cable on wet asphalt,
+      screen blank, with no logos or people
     after: 6
     width: 1200
     height: 675
 sources:
-  - title: "Ionity plans battery storage systems at 50 charging parks"
-    url: "https://www.electrive.com/2026/10/27/ionity-plans-battery-storage-systems-at-50-charging-parks/"
-    publisher: "electrive"
-    date: 2026-10-27
+  - title: Ionity plans battery storage systems at 50 charging parks
+    url: >-
+      https://www.electrive.com/2026/10/27/ionity-plans-battery-storage-systems-at-50-charging-parks/
+    publisher: electrive
+    date: 2026-10-27T00:00:00.000Z
+    kind: secondary
+verification: reported
 ---
-
 Ionity has put a battery storage system at a charging park for the first time, [electrive reported](https://www.electrive.com/2026/10/27/ionity-plans-battery-storage-systems-at-50-charging-parks/) on 27 October 2026. The story, by Florian Treiss, says the company explained the plan in answer to an electrive query. It says battery storage is a key part of how Ionity wants to expand: at selected sites, to add charging points and use the available energy more efficiently, and, where there are solar panels, to store that power for later charging.
 
 electrive says the first park with the storage had been operational for a few days in Wertheim, Baden-Württemberg. It places the site between an exit of the A3, a McDonald's, and the Wertheim Village outlet centre. It says the park previously had four charging points and now has six, all Alpitronic HYC400 units, because of the battery system. It says two further points are to follow soon, on an ABB charger with a peak of 350 kilowatts. Those counts and the hardware names are electrive's.

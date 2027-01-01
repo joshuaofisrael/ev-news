@@ -1,6 +1,7 @@
 node_modules/
 _site/
 _site-preview/
+_site-legal-gate/
 _site-invalid/
 _site-dev/
 .DS_Store

@@ -1,40 +1,53 @@
 ---
-title: "Tesla Shanghai-Built EV Sales Rise Year Over Year in October"
-date: 2026-11-03
-updatedAt: 2026-11-03
+title: Tesla Shanghai-Built EV Sales Rise Year Over Year in October
+date: 2026-11-03T00:00:00.000Z
+updatedAt: 2026-11-03T00:00:00.000Z
 category: Cars
-summary: "October sales of Tesla vehicles made in China increased from a year earlier but fell sharply from September."
-description: "October sales of Tesla vehicles made in China increased from a year earlier but fell sharply from September."
+summary: >-
+  October sales of Tesla vehicles made in China increased from a year earlier
+  but fell sharply from September.
+description: >-
+  October sales of Tesla vehicles made in China increased from a year earlier
+  but fell sharply from September.
 tags:
   - tesla
   - ev-sales
 hero:
   src: tesla-china-built-ev-sales-october-2026-hero
-  alt: "Rows of new white electric SUVs parked at a port terminal with cranes and a car carrier ship behind at dusk"
+  alt: >-
+    Rows of new white electric SUVs parked at a port terminal with cranes and a
+    car carrier ship behind at dusk
   width: 1280
   height: 720
 images:
   - src: tesla-china-built-ev-sales-october-2026-1
-    alt: "Close crop: rows of new white electric SUVs parked at a port terminal with cranes and a car carrier ship behind at dusk"
+    alt: >-
+      Close crop: rows of new white electric SUVs parked at a port terminal with
+      cranes and a car carrier ship behind at dusk
     after: 2
     width: 1280
     height: 720
   - src: tesla-china-built-ev-sales-october-2026-2
-    alt: "Close crop: rows of new white electric SUVs parked at a port terminal with cranes and a car carrier ship behind at dusk"
+    alt: >-
+      Close crop: rows of new white electric SUVs parked at a port terminal with
+      cranes and a car carrier ship behind at dusk
     after: 5
     width: 1280
     height: 720
 sources:
-  - title: "Reuters via Investing.com report"
-    url: "https://www.investing.com/news/economic-indicators/teslas-chinamade-ev-sales-rise-103-yy-in-october-4994214"
-    publisher: "Reuters via Investing.com"
-    date: 2026-11-03
-  - title: "CnEVPost report"
-    url: "https://cnevpost.com/2026/11/03/tesla-china-oct-2026-wholesale/"
-    publisher: "CnEVPost"
-    date: 2026-11-03
+  - title: Reuters via Investing.com report
+    url: >-
+      https://www.investing.com/news/economic-indicators/teslas-chinamade-ev-sales-rise-103-yy-in-october-4994214
+    publisher: Reuters via Investing.com
+    date: 2026-11-03T00:00:00.000Z
+    kind: secondary
+  - title: CnEVPost report
+    url: 'https://cnevpost.com/2026/11/03/tesla-china-oct-2026-wholesale/'
+    publisher: CnEVPost
+    date: 2026-11-03T00:00:00.000Z
+    kind: secondary
+verification: reported
 ---
-
 Tesla sales of China-made electric vehicles reached 67,829 in October, a 10.3% increase from the same month last year, [Reuters](https://www.investing.com/news/economic-indicators/teslas-chinamade-ev-sales-rise-103-yy-in-october-4994214) reported November 3 citing the China Passenger Car Association. The total covers Model 3 and Model Y vehicles made at Tesla’s Shanghai factory, including vehicles exported to other markets. The figure was 28.9% below September, underscoring the difference between annual and monthly comparisons.
 
 The figures matter because Shanghai serves both China and overseas customers. A change in shipments from the plant does not necessarily mean an equivalent change in retail demand inside China. Seasonal production, exports and inventory flows can affect the monthly result. October marked the twelfth consecutive month of year-over-year growth in the reported measure, although that streak does not eliminate competitive pressure.

@@ -1,39 +1,59 @@
 ---
-title: Battery maker Our Next Energy agrees to go public through a SPAC deal valuing it at about $1 billion
+title: >-
+  Battery maker Our Next Energy agrees to go public through a SPAC deal valuing
+  it at about $1 billion
 date: '2026-11-17T14:10:00.000Z'
 updatedAt: '2026-11-17T14:10:00.000Z'
 category: Industry/Business
-summary: The Michigan LFP cell maker would list on Nasdaq as ONEE after combining with Wen Acquisition Corp. The deal includes up to $400 million in gross proceeds and is expected to close in the first half of 2027.
-description: The Michigan LFP cell maker would list on Nasdaq as ONEE after combining with Wen Acquisition Corp. The deal includes up to $400 million in gross proceeds and is expected to close in the first half of 2027.
+summary: >-
+  The Michigan LFP cell maker would list on Nasdaq as ONEE after combining with
+  Wen Acquisition Corp. The deal includes up to $400 million in gross proceeds
+  and is expected to close in the first half of 2027.
+description: >-
+  The Michigan LFP cell maker would list on Nasdaq as ONEE after combining with
+  Wen Acquisition Corp. The deal includes up to $400 million in gross proceeds
+  and is expected to close in the first half of 2027.
 tags:
-- our-next-energy
-- lfp
-- batteries
-- spac
+  - our-next-energy
+  - lfp
+  - batteries
+  - spac
 author: EV News Desk
 hero:
   src: our-next-energy-wen-acquisition-spac-lfp-battery-nasdaq-hero
-  alt: Battery pack and cells on a robotic factory line, no people, logos or readable text
+  alt: >-
+    Battery pack and cells on a robotic factory line, no people, logos or
+    readable text
   width: 1280
   height: 720
 images:
-- src: our-next-energy-wen-acquisition-spac-lfp-battery-nasdaq-1
-  alt: 'Close crop: Battery pack and cells on a robotic factory line, no people, logos or readable text'
-  after: 2
-  width: 1280
-  height: 720
-- src: our-next-energy-wen-acquisition-spac-lfp-battery-nasdaq-2
-  alt: 'Wider view: Battery pack and cells on a robotic factory line, no people, logos or readable text'
-  after: 4
-  width: 1280
-  height: 720
+  - src: our-next-energy-wen-acquisition-spac-lfp-battery-nasdaq-1
+    alt: >-
+      Close crop: Battery pack and cells on a robotic factory line, no people,
+      logos or readable text
+    after: 2
+    width: 1280
+    height: 720
+  - src: our-next-energy-wen-acquisition-spac-lfp-battery-nasdaq-2
+    alt: >-
+      Wider view: Battery pack and cells on a robotic factory line, no people,
+      logos or readable text
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: Our Next Energy (ONE), America's Independent LFP Battery Maker, to Go Public via Business Combination with Wen Acquisition Corp (press release, SEC exhibit 99.1)
-  url: https://www.sec.gov/Archives/edgar/data/2057043/000121390026120194/ea031236801ex99-1.htm
-  publisher: Our Next Energy / Wen Acquisition Corp (SEC filing)
-  date: '2026-11-16'
+  - title: >-
+      Our Next Energy (ONE), America's Independent LFP Battery Maker, to Go
+      Public via Business Combination with Wen Acquisition Corp (press release,
+      SEC exhibit 99.1)
+    url: >-
+      https://www.sec.gov/Archives/edgar/data/2057043/000121390026120194/ea031236801ex99-1.htm
+    publisher: Our Next Energy / Wen Acquisition Corp (SEC filing)
+    date: '2026-11-16'
+    kind: primary
+verification: announced
+disclaimer: financial
 ---
-
 Our Next Energy (ONE), the Michigan battery company, has agreed to go public by combining with Wen Acquisition Corp, a special purpose acquisition company listed on Nasdaq as WENN. The two companies announced the definitive agreement on 16 November in a [press release filed with the SEC](https://www.sec.gov/Archives/edgar/data/2057043/000121390026120194/ea031236801ex99-1.htm). The combined company is expected to trade on Nasdaq as ONEE.
 
 ## The deal terms

@@ -35,7 +35,7 @@ test("body images land after the requested paragraphs and stay lazy", () => {
   assert.doesNotMatch(ready, /AI-generated photograph/);
   assert.match(ready, /<a class="figure-source" href="\/image-policy\/">Source<\/a>/);
   assert.doesNotMatch(ready, /fetchpriority/);
-  assert.doesNotMatch(ready, /class="ai-label"/);
+  assert.match(ready, /<span class="ai-label">AI-generated<\/span>/);
   assert.doesNotMatch(out, /class="ai-label"/);
 
   const captioned = renderAiFigure(

@@ -1,15 +1,23 @@
 ---
-title: Zoox starts driving its robotaxi in Atlanta, with rides limited to employees for now
+title: >-
+  Zoox starts driving its robotaxi in Atlanta, with rides limited to employees
+  for now
 date: '2026-11-14T13:55:00Z'
 updatedAt: '2026-11-21'
 category: Industry/Business
-summary: Amazon-owned Zoox says its purpose-built robotaxi is now on the road in northwest Atlanta. Employees, family and friends ride first, with a public waitlist promised and an early rider programme planned for 2027.
-description: Amazon-owned Zoox says its purpose-built robotaxi is now on the road in northwest Atlanta. Employees, family and friends ride first, with a public waitlist promised and an early rider programme planned for 2027.
+summary: >-
+  Amazon-owned Zoox says its purpose-built robotaxi is now on the road in
+  northwest Atlanta. Employees, family and friends ride first, with a public
+  waitlist promised and an early rider programme planned for 2027.
+description: >-
+  Amazon-owned Zoox says its purpose-built robotaxi is now on the road in
+  northwest Atlanta. Employees, family and friends ride first, with a public
+  waitlist promised and an early rider programme planned for 2027.
 tags:
-- zoox
-- robotaxi
-- atlanta
-- autonomous
+  - zoox
+  - robotaxi
+  - atlanta
+  - autonomous
 author: EV News Desk
 hero:
   src: zoox-robotaxi-atlanta-employee-rides-hero
@@ -17,31 +25,35 @@ hero:
   width: 1280
   height: 720
 images:
-- src: zoox-robotaxi-atlanta-employee-rides-1
-  alt: 'Close crop: Unbadged electric car on a rainy multilane road at dusk'
-  after: 2
-  width: 1280
-  height: 720
-- src: zoox-robotaxi-atlanta-employee-rides-2
-  alt: 'Wider view: Unbadged electric car on a rainy multilane road at dusk'
-  after: 4
-  width: 1280
-  height: 720
+  - src: zoox-robotaxi-atlanta-employee-rides-1
+    alt: 'Close crop: Unbadged electric car on a rainy multilane road at dusk'
+    after: 2
+    width: 1280
+    height: 720
+  - src: zoox-robotaxi-atlanta-employee-rides-2
+    alt: 'Wider view: Unbadged electric car on a rainy multilane road at dusk'
+    after: 4
+    width: 1280
+    height: 720
 sources:
-- title: 'Zoox on X: Hey Atlanta, the Zoox robotaxi is here'
-  url: https://x.com/zoox/status/2121242216140275753
-  publisher: X
-  date: '2026-11-13'
-- title: 'Zoox Journal: Atlanta expansion'
-  url: https://zoox.com/journal/atlanta-expansion-robotaxi
-  publisher: Zoox
-  date: '2026-11-13'
-- title: Zoox brings robotaxis to Atlanta, with public rides still to come
-  url: https://www.cbsnews.com/atlanta/news/zoox-brings-robotaxis-to-atlanta-with-public-rides-still-to-come/
-  publisher: CBS News Atlanta
-  date: '2026-11-13'
+  - title: 'Zoox on X: Hey Atlanta, the Zoox robotaxi is here'
+    url: 'https://x.com/zoox/status/2121242216140275753'
+    publisher: X
+    date: '2026-11-13'
+    kind: secondary
+  - title: 'Zoox Journal: Atlanta expansion'
+    url: 'https://zoox.com/journal/atlanta-expansion-robotaxi'
+    publisher: Zoox
+    date: '2026-11-13'
+    kind: secondary
+  - title: 'Zoox brings robotaxis to Atlanta, with public rides still to come'
+    url: >-
+      https://www.cbsnews.com/atlanta/news/zoox-brings-robotaxis-to-atlanta-with-public-rides-still-to-come/
+    publisher: CBS News Atlanta
+    date: '2026-11-13'
+    kind: secondary
+verification: announced
 ---
-
 Zoox's purpose-built robotaxi is now driving in Atlanta. "Hey Atlanta, the Zoox robotaxi is here," the Amazon-owned company [posted on X](https://x.com/zoox/status/2121242216140275753) on Friday morning, adding that it has started driving around northwest Atlanta and will expand its geofence later this year.
 
 ## Who can ride

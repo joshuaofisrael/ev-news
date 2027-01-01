@@ -1,9 +1,15 @@
 ---
-title: "BYD Launches Second-Gen Seal 07 in China From 139,900 Yuan With Longer Range"
-description: "BYD launched the second-generation Seal 07 in China on 5 November 2026 with guide prices from 139,900 to 172,900 yuan; EV trims claim 775 km CLTC and DM-i plug-ins claim 330 km electric range, per CnEVPost."
-summary: "BYD's second-gen Seal 07 goes on sale in China from 139,900 yuan on 5 Nov 2026; all-electric trims list 775 km CLTC range and DM-i variants list 330 km electric range, according to CnEVPost."
-date: 2026-11-05
-updatedAt: 2026-11-05
+title: 'BYD Launches Second-Gen Seal 07 in China From 139,900 Yuan With Longer Range'
+description: >-
+  BYD launched the second-generation Seal 07 in China on 5 November 2026 with
+  guide prices from 139,900 to 172,900 yuan; EV trims claim 775 km CLTC and DM-i
+  plug-ins claim 330 km electric range, per CnEVPost.
+summary: >-
+  BYD's second-gen Seal 07 goes on sale in China from 139,900 yuan on 5 Nov
+  2026; all-electric trims list 775 km CLTC range and DM-i variants list 330 km
+  electric range, according to CnEVPost.
+date: 2026-11-05T00:00:00.000Z
+updatedAt: 2026-11-05T00:00:00.000Z
 category: Cars
 tags:
   - byd
@@ -11,31 +17,36 @@ tags:
   - seal
 hero:
   src: byd-second-gen-seal-07-china-launch-november-2026-hero
-  alt: "Unbranded silver electric sedan in a modern showroom with soft daylight"
+  alt: Unbranded silver electric sedan in a modern showroom with soft daylight
   width: 1280
   height: 720
 images:
   - src: byd-second-gen-seal-07-china-launch-november-2026-1
-    alt: "Close crop: unbranded silver electric sedan in a modern showroom"
+    alt: 'Close crop: unbranded silver electric sedan in a modern showroom'
     after: 2
     width: 1280
     height: 720
   - src: byd-second-gen-seal-07-china-launch-november-2026-2
-    alt: "Wide crop: unbranded silver electric sedan in a modern showroom"
+    alt: 'Wide crop: unbranded silver electric sedan in a modern showroom'
     after: 5
     width: 1280
     height: 720
 sources:
-  - title: "BYD launches second-gen Seal 07 in China with lower prices and longer range"
-    url: "https://cnevpost.com/2026/11/05/byd-launches-2nd-gen-seal-07/"
-    publisher: "CnEVPost"
-    date: 2026-11-05
-  - title: "BYD to launch second-gen Seal 07 sedan on November 5"
-    url: "https://cnevpost.com/2026/11/01/byd-to-launch-2nd-gen-seal-07-nov-5/"
-    publisher: "CnEVPost"
-    date: 2026-11-01
+  - title: >-
+      BYD launches second-gen Seal 07 in China with lower prices and longer
+      range
+    url: 'https://cnevpost.com/2026/11/05/byd-launches-2nd-gen-seal-07/'
+    publisher: CnEVPost
+    date: 2026-11-05T00:00:00.000Z
+    kind: secondary
+  - title: BYD to launch second-gen Seal 07 sedan on November 5
+    url: 'https://cnevpost.com/2026/11/01/byd-to-launch-2nd-gen-seal-07-nov-5/'
+    publisher: CnEVPost
+    date: 2026-11-01T00:00:00.000Z
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 BYD launched the second-generation Seal 07 in China on 5 November 2026, refreshing both the all-electric and DM-i plug-in hybrid lines with a lower starting guide price and longer listed range. [CnEVPost reported](https://cnevpost.com/2026/11/05/byd-launches-2nd-gen-seal-07/) guide prices from 139,900 yuan (about $20,830 at the outlet's conversion) to 172,900 yuan across five trims—two DM-i and three all-electric.
 
 ## Prices and range

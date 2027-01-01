@@ -1,11 +1,19 @@
 ---
-title: "BloombergNEF counts 158,000 medium- and heavy-duty electric trucks sold in the first half of 2026, up 75 percent"
-seoTitle: "Electric truck sales up 75% in H1 2026, BNEF says"
-date: 2026-10-25
-updatedAt: 2026-10-25
+title: >-
+  BloombergNEF counts 158,000 medium- and heavy-duty electric trucks sold in the
+  first half of 2026, up 75 percent
+seoTitle: 'Electric truck sales up 75% in H1 2026, BNEF says'
+date: 2026-10-25T00:00:00.000Z
+updatedAt: 2026-10-25T00:00:00.000Z
 category: Industry/Business
-summary: "BloombergNEF says global sales of medium- and heavy-duty electric trucks reached 158,000 in the first half of 2026, up 75 percent. The Commercial ZEV Factbook puts fuel-cell trucks at around 530 units and says electric trucks are likely to exceed 9 percent of 2026 truck sales."
-description: "BloombergNEF says medium- and heavy-duty electric truck sales hit 158,000 in the first half of 2026, up 75 percent. Fuel-cell trucks were near 530."
+summary: >-
+  BloombergNEF says global sales of medium- and heavy-duty electric trucks
+  reached 158,000 in the first half of 2026, up 75 percent. The Commercial ZEV
+  Factbook puts fuel-cell trucks at around 530 units and says electric trucks
+  are likely to exceed 9 percent of 2026 truck sales.
+description: >-
+  BloombergNEF says medium- and heavy-duty electric truck sales hit 158,000 in
+  the first half of 2026, up 75 percent. Fuel-cell trucks were near 530.
 tags:
   - trucks
   - bloombergnef
@@ -13,35 +21,52 @@ tags:
   - batteries
 hero:
   src: etrucks-hero
-  alt: "A white cab-over truck on a multi-lane highway in daylight, with no readable badges or lettering"
+  alt: >-
+    A white cab-over truck on a multi-lane highway in daylight, with no readable
+    badges or lettering
   width: 1280
   height: 720
 images:
   - src: etrucks-depot
-    alt: "White box trucks parked beside pedestal chargers at a depot at dusk, with no people in the frame"
+    alt: >-
+      White box trucks parked beside pedestal chargers at a depot at dusk, with
+      no people in the frame
     after: 4
     width: 1280
     height: 720
   - src: etrucks-charging
-    alt: "A gloved hand seating a heavy charging connector into a port on the side of a white truck"
+    alt: >-
+      A gloved hand seating a heavy charging connector into a port on the side
+      of a white truck
     after: 7
     width: 1280
     height: 720
 sources:
-  - title: "The Electric Trucking Market's Record Rise: Three Things to Know"
-    url: "https://about.bnef.com/insights/clean-energy/the-electric-trucking-markets-record-rise-three-things-to-know/"
-    publisher: "BloombergNEF"
-    date: 2026-09-29
-  - title: "Zero-Emission Commercial Vehicles: Building Momentum, 2026 Factbook for Investors"
-    url: "https://www.h2-mobile.fr/uploads/doc_20260923181336.pdf"
-    publisher: "BloombergNEF, with Smart Freight Centre, the Dutch Ministry of Infrastructure and Water Management, and Traton"
-    date: 2026-09-17
-  - title: "Zero-Emission Commercial Vehicles, Building Momentum - 2026 Factbook for Investors"
-    url: "https://smartfreightcentre.org/news/13440852"
-    publisher: "Smart Freight Centre"
-    date: 2026-09-21
+  - title: 'The Electric Trucking Market''s Record Rise: Three Things to Know'
+    url: >-
+      https://about.bnef.com/insights/clean-energy/the-electric-trucking-markets-record-rise-three-things-to-know/
+    publisher: BloombergNEF
+    date: 2026-09-29T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Zero-Emission Commercial Vehicles: Building Momentum, 2026 Factbook for
+      Investors
+    url: 'https://www.h2-mobile.fr/uploads/doc_20260923181336.pdf'
+    publisher: >-
+      BloombergNEF, with Smart Freight Centre, the Dutch Ministry of
+      Infrastructure and Water Management, and Traton
+    date: 2026-09-17T00:00:00.000Z
+    kind: secondary
+  - title: >-
+      Zero-Emission Commercial Vehicles, Building Momentum - 2026 Factbook for
+      Investors
+    url: 'https://smartfreightcentre.org/news/13440852'
+    publisher: Smart Freight Centre
+    date: 2026-09-21T00:00:00.000Z
+    kind: secondary
+verification: reported
+disclaimer: financial
 ---
-
 Global sales of medium- and heavy-duty electric trucks reached a record 158,000 vehicles in the first half of 2026, up 75 percent from a year earlier, and practically all of them were battery-electric, [BloombergNEF](https://about.bnef.com/insights/clean-energy/the-electric-trucking-markets-record-rise-three-things-to-know/) wrote on 29 September 2026. The same 158,000, and the same 75 percent, appear as the lead callout in the [2026 Commercial ZEV Factbook](https://www.h2-mobile.fr/uploads/doc_20260923181336.pdf), dated 17 September 2026 on its cover and titled "Zero-Emission Commercial Vehicles: Building Momentum." The factbook says it was produced by BloombergNEF with the Smart Freight Centre, the Dutch Ministry of Infrastructure and Water Management, and Traton. The [Smart Freight Centre page](https://smartfreightcentre.org/news/13440852) announcing that factbook is dated 21 September 2026 and describes the same partnership. That news page does not itself print the 158,000. The copy of the factbook this desk opened is the PDF at the address above.
 
 The factbook uses two phrasings for the half-year total. The callout, under the heading for global sales of zero-emission medium- and heavy-duty trucks, prints 158,000 electric trucks in the first half, up 75 percent year on year. A later section says global low- and zero-emission truck sales reached almost 158,000 units in the first half, up 75 percent from a year earlier and more than eight times the first-half 2023 level. BloombergNEF's 29 September article uses the record of 158,000 and does not print the "almost" wording or the comparison with 2023.
